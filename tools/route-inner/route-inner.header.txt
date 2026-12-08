@@ -1,0 +1,50 @@
+/*
+ * Northlight — Sherrard Sound: everything that happens ONLY on this route (English).
+ *
+ * THIS ROUTE'S FILES (a change to this route stays inside them):
+ *   content/route-inner.js        scenes, dialogues, notes, prompts, photos (this file)
+ *   content/route-inner.zh.js     the same ids in Simplified Chinese
+ *   src/art/route-inner.art.js    scenery of this route
+ *   src/audio/route-inner.recordings.js   recordings of this route (files under assets/audio/route-inner/)
+ * The other route (Outer Pelagic: route-outer) has the same four files. Shared story, rules and code are NOT edited from here:
+ * tests/route_boundaries.py checks it, and on a branch named `route-inner/...` refuses any other changed file.
+ *
+ * IDS  Every scene, dialogue, note and prompt id in this file starts with `d24_inner` (the opening that existed before
+ *      the split) or `inner_`. An id that also exists in another content file is an error (pack.js reports it).
+ *
+ * [Inner V1.4 · Sherrard Sound Days 24–25, playable] GENERATED from the Inner V1.4 handoff package (19 beats, SS-D24-00 …
+ * SS-D25-08): the bilingual string table (NL_SS_… ids) and, for the lines it reuses, the V3.3 catalogue with the
+ * approved corrections of 2026-11-24 (NL_D24_… / NL_D25_…; see tools/route-inner/README.md). Every catalogue line carries `src: '<string id>'`; its text is
+ * the catalogue text with the corrections of 2026-11-24 (Wheelhouse as the place, “grey”, typographic quotation marks,
+ * no stage directions or developer codes). Do not reword these lines here.
+ *   STATE. This file keeps no state and sets no flag except `inner_sam_photo_talk_d24` (the talk with Sam at Cape Wren
+ *   happened). A line that depends on the voyage carries `if: 'state:<name>'`, a read-only selector of the shared day flow
+ *   (src/gameplay/dayflow.js lists them; the Sherrard Sound ones: route, gull, gullphase, gullcan.<ACTION>, gullmain,
+ *   gullchange, gullwaited, transited, cape, capephoto, deck, deckacc, water, waterok.<MODE>, watermode, lradio.<ID>,
+ *   board.<TASK>, handed26, stageday.<TASK>.<STAGE>). The passage, the local radio log, the freshwater confirmation and
+ *   the Day 26 handoff are shared actions (dayGull, dayLocalRadio, dayWater, dayHandoff26); the rules are campaign-state.js
+ *   §11–12. Live figures in a line (`{{…}}`) come from the state; their words are this file's `inner_val_…` prompts.
+ *   FLOW (each scene's entry list begins with its checkpoint; the two settlements run just before theirs):
+ *     d24_inner → inner_d24_dawn SS-D24-00 → inner_d24_handover SS-D24-02 → inner_d24_walk_bridge SS-D24-03 (Foredeck,
+ *     Mess, Engine room; the chart table opens the board) → inner_d24_board SS-D24-04 → inner_d24_1400 SS-D24-05 →
+ *     inner_d24_results SS-D24-06 → inner_d24_gull SS-D24-07 (Gull Cut: proceed / wait / review / hold) →
+ *     inner_d24_summary SS-D24-08 → inner_d24_dusk (Cape Wren) or inner_d24_dusk_plain SS-D24-09 → inner_d24_night
+ *     SS-D24-10 → inner_d25_morning SS-D25-01 (after a held night: the 07:30 review) → inner_d25_walk_bridge SS-D25-02 →
+ *     inner_d25_board SS-D25-03 → inner_d25_1400 SS-D25-04 → inner_d25_results SS-D25-05 / 06 → inner_d25_evening_bridge
+ *     SS-D25-07 → inner_d25_log SS-D25-08 (the Day 26 handoff record, then the end of this build).
+ *   CAPE WREN. Two different things (decision 12-07): the Cape is SEEN wherever the ship actually is at W0 (`cape`,
+ *     also on Day 25 after a recovered crossing), and the Day 24 dusk PHOTOGRAPH exists only on Day 24 at W0
+ *     (`capephoto`). Nothing here grants it later or speaks of a Day 24 photograph that was not taken.
+ *   NOT PLAYED, AND WHY
+ *     SS-D24-01 (Northern Star 06:30) and the 13:15 coastal event of SS-D24-05: DEC-05 and COAST-01 are not approved.
+ *     NL_D24_02_010 (“used our only reassignment”): amendment 12-01, reassignment is never a resource.
+ *     Recovery (R1 / R2, NL_SS_D24_04_014 / 015, NL_SS_REC_…, NL_SS_D25_08_010): no Incident story is approved.
+ *     NL_SS_D24_05_021 / 022, NL_SS_D25_04_006: with the approved stage times the inspection and the filter are done by 14:00.
+ *     NL_D24_00_002 / 003 / 004 and NL_D24_03_001: the opening plays straight through.
+ *   PLACEHOLDER WORDING TO REVIEW (not in the package): the result cards of the route's own tasks (inner_res_…), the
+ *     record headings and texts (notes; the radio record quotes the runtime config's broadcasts), the record labels
+ *     (inner_rec_…), the live-value phrasing (inner_val_…), photo captions for spots #1 and #2, the end card.
+ *   STAND-INS / PLACEHOLDER ART: Foredeck = the route's sea view with the shared rail; Gull Cut = the paper schematic
+ *     (inner_gull, no location marker); Cape Wren = a neutral lighthouse (inner_cape); Engine room = a plain
+ *     silhouette (inner_engine). Night = the evening Wheelhouse. No route recordings exist.
+ */

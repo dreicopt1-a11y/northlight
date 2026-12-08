@@ -1,0 +1,4712 @@
+{
+  "version": "Inner Route V1.4 Implementation Baseline",
+  "alignedOuterVersion": "3.3",
+  "route": "SHERRARD_SOUND",
+  "alignedOuterCatalog": "Northlight_D23Bridge_D24_D25_Bilingual_Strings_V3_3.json",
+  "note": "Localization only. Active conditions in contract/IMPLEMENTATION_RULES.md; shared refs resolve unchanged Outer V3.3.",
+  "reusedOuterStringCount": 108,
+  "newInnerStringCount": 288,
+  "reusedOuterStringIds": [
+    {
+      "id": "NL_D23_BRIDGE_H2_CHALK_001",
+      "innerScenes": [
+        "D23-H2-BRIDGE"
+      ],
+      "outerScene": "D23-H2-BRIDGE",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_00_002",
+      "innerScenes": [
+        "SS-D24-00"
+      ],
+      "outerScene": "D24-00",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_00_003",
+      "innerScenes": [
+        "SS-D24-00"
+      ],
+      "outerScene": "D24-00",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_00_004",
+      "innerScenes": [
+        "SS-D24-00",
+        "SS-D24-05",
+        "SS-D24-06",
+        "SS-D25-04",
+        "SS-D25-05",
+        "SS-D25-06"
+      ],
+      "outerScene": "D24-00",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_01_001",
+      "innerScenes": [
+        "SS-D24-01"
+      ],
+      "outerScene": "D24-01",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_01_003",
+      "innerScenes": [
+        "SS-D24-01"
+      ],
+      "outerScene": "D24-01",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_01_004",
+      "innerScenes": [
+        "SS-D24-01"
+      ],
+      "outerScene": "D24-01",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_01_005",
+      "innerScenes": [
+        "SS-D24-01"
+      ],
+      "outerScene": "D24-01",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_01_006",
+      "innerScenes": [
+        "SS-D24-01"
+      ],
+      "outerScene": "D24-01",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_02_002",
+      "innerScenes": [
+        "SS-D24-02"
+      ],
+      "outerScene": "D24-02",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_02_005",
+      "innerScenes": [
+        "SS-D24-02"
+      ],
+      "outerScene": "D24-02",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_02_007",
+      "innerScenes": [
+        "SS-D24-02"
+      ],
+      "outerScene": "D24-02",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_02_008",
+      "innerScenes": [
+        "SS-D24-02"
+      ],
+      "outerScene": "D24-02",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_02_009",
+      "innerScenes": [
+        "SS-D24-02"
+      ],
+      "outerScene": "D24-02",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_02_010",
+      "innerScenes": [
+        "SS-D24-02"
+      ],
+      "outerScene": "D24-02",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_02_011",
+      "innerScenes": [
+        "SS-D24-02"
+      ],
+      "outerScene": "D24-02",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_02_013",
+      "innerScenes": [
+        "SS-D24-02"
+      ],
+      "outerScene": "D24-02",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_02_014",
+      "innerScenes": [
+        "SS-D24-02"
+      ],
+      "outerScene": "D24-02",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_02_015",
+      "innerScenes": [
+        "SS-D24-02"
+      ],
+      "outerScene": "D24-02",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_02_017",
+      "innerScenes": [
+        "SS-D24-02"
+      ],
+      "outerScene": "D24-02",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_02_019",
+      "innerScenes": [
+        "SS-D24-02"
+      ],
+      "outerScene": "D24-02",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_02_020",
+      "innerScenes": [
+        "SS-D24-02"
+      ],
+      "outerScene": "D24-02",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_03_001",
+      "innerScenes": [
+        "SS-D24-03"
+      ],
+      "outerScene": "D24-03",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_03_002",
+      "innerScenes": [
+        "SS-D24-03"
+      ],
+      "outerScene": "D24-03",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_03_003",
+      "innerScenes": [
+        "SS-D24-03",
+        "SS-D25-02"
+      ],
+      "outerScene": "D24-03",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_03_005",
+      "innerScenes": [
+        "SS-D24-09",
+        "SS-D25-02"
+      ],
+      "outerScene": "D24-03",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_03_006",
+      "innerScenes": [
+        "SS-D24-03",
+        "SS-D24-09",
+        "SS-D25-02"
+      ],
+      "outerScene": "D24-03",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_03_012",
+      "innerScenes": [
+        "SS-D24-03"
+      ],
+      "outerScene": "D24-03",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_03_013",
+      "innerScenes": [
+        "SS-D24-03"
+      ],
+      "outerScene": "D24-03",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_03_014",
+      "innerScenes": [
+        "SS-D24-03"
+      ],
+      "outerScene": "D24-03",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_04_001",
+      "innerScenes": [
+        "SS-D24-04",
+        "SS-D25-03"
+      ],
+      "outerScene": "D24-04",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_04_002",
+      "innerScenes": [
+        "SS-D24-04",
+        "SS-D25-03"
+      ],
+      "outerScene": "D24-04",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_04_003",
+      "innerScenes": [
+        "SS-D24-04",
+        "SS-D25-03"
+      ],
+      "outerScene": "D24-04",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_04_004",
+      "innerScenes": [
+        "SS-D24-04",
+        "SS-D25-03"
+      ],
+      "outerScene": "D24-04",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_04_005",
+      "innerScenes": [
+        "SS-D24-04",
+        "SS-D25-03"
+      ],
+      "outerScene": "D24-04",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_04_006",
+      "innerScenes": [
+        "SS-D24-04",
+        "SS-D25-03"
+      ],
+      "outerScene": "D24-04",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_04_007",
+      "innerScenes": [
+        "SS-D24-04",
+        "SS-D25-03"
+      ],
+      "outerScene": "D24-04",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_04_012",
+      "innerScenes": [
+        "SS-D24-04",
+        "SS-D25-03"
+      ],
+      "outerScene": "D24-04",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_08_001",
+      "innerScenes": [
+        "SS-D24-06"
+      ],
+      "outerScene": "D24-08",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_08_002",
+      "innerScenes": [
+        "SS-D24-06"
+      ],
+      "outerScene": "D24-08",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_08_004",
+      "innerScenes": [
+        "SS-D24-06"
+      ],
+      "outerScene": "D24-08",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_08_005",
+      "innerScenes": [
+        "SS-D24-06"
+      ],
+      "outerScene": "D24-08",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_08_006",
+      "innerScenes": [
+        "SS-D24-06"
+      ],
+      "outerScene": "D24-08",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_08_008",
+      "innerScenes": [
+        "SS-D24-06"
+      ],
+      "outerScene": "D24-08",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_08_009",
+      "innerScenes": [
+        "SS-D24-06"
+      ],
+      "outerScene": "D24-08",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_08_010",
+      "innerScenes": [
+        "SS-D24-06"
+      ],
+      "outerScene": "D24-08",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_08_011",
+      "innerScenes": [
+        "SS-D24-06"
+      ],
+      "outerScene": "D24-08",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_08_012",
+      "innerScenes": [
+        "SS-D24-06"
+      ],
+      "outerScene": "D24-08",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_08_013",
+      "innerScenes": [
+        "SS-D24-06"
+      ],
+      "outerScene": "D24-08",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_08_014",
+      "innerScenes": [
+        "SS-D24-06"
+      ],
+      "outerScene": "D24-08",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_08_015",
+      "innerScenes": [
+        "SS-D24-06"
+      ],
+      "outerScene": "D24-08",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_08_018",
+      "innerScenes": [
+        "SS-D24-06"
+      ],
+      "outerScene": "D24-08",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_08_020",
+      "innerScenes": [
+        "SS-D24-06"
+      ],
+      "outerScene": "D24-08",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_08_021",
+      "innerScenes": [
+        "SS-D24-06"
+      ],
+      "outerScene": "D24-08",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_08_023",
+      "innerScenes": [
+        "SS-D24-06"
+      ],
+      "outerScene": "D24-08",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_08_024",
+      "innerScenes": [
+        "SS-D24-06"
+      ],
+      "outerScene": "D24-08",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_10_002",
+      "innerScenes": [
+        "SS-D24-09"
+      ],
+      "outerScene": "D24-10",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_10_003",
+      "innerScenes": [
+        "SS-D24-09"
+      ],
+      "outerScene": "D24-10",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_10_006",
+      "innerScenes": [
+        "SS-D24-09"
+      ],
+      "outerScene": "D24-10",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_10_007",
+      "innerScenes": [
+        "SS-D24-09"
+      ],
+      "outerScene": "D24-10",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_10_008",
+      "innerScenes": [
+        "SS-D24-09"
+      ],
+      "outerScene": "D24-10",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_10_009",
+      "innerScenes": [
+        "SS-D24-09"
+      ],
+      "outerScene": "D24-10",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_10_010",
+      "innerScenes": [
+        "SS-D24-09"
+      ],
+      "outerScene": "D24-10",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_10_014",
+      "innerScenes": [
+        "SS-D24-09"
+      ],
+      "outerScene": "D24-10",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_10_015",
+      "innerScenes": [
+        "SS-D24-09"
+      ],
+      "outerScene": "D24-10",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_11_001",
+      "innerScenes": [
+        "SS-D24-10"
+      ],
+      "outerScene": "D24-11",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_11_002",
+      "innerScenes": [
+        "SS-D24-10"
+      ],
+      "outerScene": "D24-11",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_11_003",
+      "innerScenes": [
+        "SS-D24-10"
+      ],
+      "outerScene": "D24-11",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_11_004",
+      "innerScenes": [
+        "SS-D24-10"
+      ],
+      "outerScene": "D24-11",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_UI_CORE_001",
+      "innerScenes": [
+        "SS-D24-06"
+      ],
+      "outerScene": "D24-08",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_UI_CORE_002",
+      "innerScenes": [
+        "SS-D24-06"
+      ],
+      "outerScene": "D24-08",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D24_UI_CORE_003",
+      "innerScenes": [
+        "SS-D24-06"
+      ],
+      "outerScene": "D24-08",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D25_01_002",
+      "innerScenes": [
+        "SS-D25-01"
+      ],
+      "outerScene": "D25-01",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D25_01_003",
+      "innerScenes": [
+        "SS-D25-01"
+      ],
+      "outerScene": "D25-01",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D25_01_004",
+      "innerScenes": [
+        "SS-D25-01"
+      ],
+      "outerScene": "D25-01",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D25_01_005",
+      "innerScenes": [
+        "SS-D25-01"
+      ],
+      "outerScene": "D25-01",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D25_01_006",
+      "innerScenes": [
+        "SS-D25-01"
+      ],
+      "outerScene": "D25-01",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D25_01_010",
+      "innerScenes": [
+        "SS-D25-01"
+      ],
+      "outerScene": "D25-01",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D25_01_011",
+      "innerScenes": [
+        "SS-D25-01"
+      ],
+      "outerScene": "D25-01",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D25_02_001",
+      "innerScenes": [
+        "SS-D25-02"
+      ],
+      "outerScene": "D25-02",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D25_02_002",
+      "innerScenes": [
+        "SS-D25-02"
+      ],
+      "outerScene": "D25-02",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D25_02_004",
+      "innerScenes": [
+        "SS-D25-02"
+      ],
+      "outerScene": "D25-02",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D25_02_005",
+      "innerScenes": [
+        "SS-D25-02"
+      ],
+      "outerScene": "D25-02",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D25_02_007",
+      "innerScenes": [
+        "SS-D25-02"
+      ],
+      "outerScene": "D25-02",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D25_03_001",
+      "innerScenes": [
+        "SS-D25-03"
+      ],
+      "outerScene": "D25-03",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D25_03_002",
+      "innerScenes": [
+        "SS-D25-03"
+      ],
+      "outerScene": "D25-03",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D25_03_003",
+      "innerScenes": [
+        "SS-D25-03"
+      ],
+      "outerScene": "D25-03",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D25_03_004",
+      "innerScenes": [
+        "SS-D25-03"
+      ],
+      "outerScene": "D25-03",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D25_06_001",
+      "innerScenes": [
+        "SS-D25-05"
+      ],
+      "outerScene": "D25-06",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D25_06_002",
+      "innerScenes": [
+        "SS-D25-05"
+      ],
+      "outerScene": "D25-06",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D25_06_003",
+      "innerScenes": [
+        "SS-D25-05"
+      ],
+      "outerScene": "D25-06",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D25_06_004",
+      "innerScenes": [
+        "SS-D25-05"
+      ],
+      "outerScene": "D25-06",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D25_06_005",
+      "innerScenes": [
+        "SS-D25-05"
+      ],
+      "outerScene": "D25-06",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D25_06_006",
+      "innerScenes": [
+        "SS-D25-05"
+      ],
+      "outerScene": "D25-06",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D25_06_007",
+      "innerScenes": [
+        "SS-D25-05"
+      ],
+      "outerScene": "D25-06",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D25_06_009",
+      "innerScenes": [
+        "SS-D25-05"
+      ],
+      "outerScene": "D25-06",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D25_07_001",
+      "innerScenes": [
+        "SS-D25-07"
+      ],
+      "outerScene": "D25-07",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D25_07_002",
+      "innerScenes": [
+        "SS-D25-07"
+      ],
+      "outerScene": "D25-07",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D25_07_004",
+      "innerScenes": [
+        "SS-D25-07"
+      ],
+      "outerScene": "D25-07",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D25_07_006",
+      "innerScenes": [
+        "SS-D25-07"
+      ],
+      "outerScene": "D25-07",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D25_07_008",
+      "innerScenes": [
+        "SS-D25-07"
+      ],
+      "outerScene": "D25-07",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D25_07_009",
+      "innerScenes": [
+        "SS-D25-07"
+      ],
+      "outerScene": "D25-07",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D25_07_010",
+      "innerScenes": [
+        "SS-D25-07"
+      ],
+      "outerScene": "D25-07",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D25_07_011",
+      "innerScenes": [
+        "SS-D25-07"
+      ],
+      "outerScene": "D25-07",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D25_07_012",
+      "innerScenes": [
+        "SS-D25-07"
+      ],
+      "outerScene": "D25-07",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D25_07_013",
+      "innerScenes": [
+        "SS-D25-07"
+      ],
+      "outerScene": "D25-07",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D25_08_011",
+      "innerScenes": [
+        "SS-D25-08"
+      ],
+      "outerScene": "D25-08",
+      "reuseMode": "REFERENCE_ONLY"
+    },
+    {
+      "id": "NL_D25_08_012",
+      "innerScenes": [
+        "SS-D25-08"
+      ],
+      "outerScene": "D25-08",
+      "reuseMode": "REFERENCE_ONLY"
+    }
+  ],
+  "strings": [
+    {
+      "id": "NL_SS_D24_00_001",
+      "scene": "SS-D24-00",
+      "speaker": "Narrator",
+      "zh": "昨晚十八点，你让 Cormorant（鸬鹚号） 收进 Sherrard Sound。一夜过去，外海的长涌落在船尾，取而代之的是近在咫尺的暗色岩岸与低垂的雾带。前面几段水道弯折得很紧，岸线看着近，山角后面藏着什么却一点也看不透。",
+      "en": "At eighteen hundred last night, you brought the Cormorant into Sherrard Sound. Overnight, the long offshore swell dropped astern, replaced by close dark rock and low bands of mist. Ahead, the channel bends tightly—the shoreline sits close enough to touch, yet whatever waits past the next headland stays completely out of sight.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-00"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_01_001",
+      "scene": "SS-D24-01",
+      "speaker": "Northern Star (Radio)",
+      "zh": "“Cormorant，这里是 Northern Star，按约定六点半回呼。{{northernStarApprovedInnerReport}} 完毕。”",
+      "en": "\"Cormorant, this is Northern Star on our zero-six-thirty check-in. {{northernStarApprovedInnerReport}} Over.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [
+        "northernStarApprovedInnerReport"
+      ],
+      "scenes": [
+        "SS-D24-01"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_02_001",
+      "scene": "SS-D24-02",
+      "speaker": "Jonas",
+      "zh": "“早，船长。刚才还能看见后面那道坡，转过弯以后全让前面的岬角挡住了。主机声音一夜都稳。”",
+      "en": "\"Morning, Captain. Could still make out that far slope a few minutes back, then we came around the bend and the headland cut it right off. Engine ran steady all night.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-02"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_02_002",
+      "scene": "SS-D24-02",
+      "speaker": "Captain",
+      "zh": "“雾有没有变厚？”",
+      "en": "\"Fog thickening up?\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-02"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_02_003",
+      "scene": "SS-D24-02",
+      "speaker": "Jonas",
+      "zh": "“这边看着跟半小时前差不多。转过岬角那一段，等船头探过去再说。”",
+      "en": "\"Looks about the same right here as it did half an hour ago. As for what's behind the point—we'll know when the bow clears it.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-02"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_02_011",
+      "scene": "SS-D24-02",
+      "speaker": "Narrator",
+      "zh": "Jonas 在记录旁补上交班时间，把笔放回夹子里。",
+      "en": "Jonas adds the handover time in the margin and clips his pen back to the board.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-02"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_02_004",
+      "scene": "SS-D24-02",
+      "speaker": "Claire",
+      "zh": "“天亮后电台一直很静。进了水道，两岸山体把远处的信号挡得差不多了。”",
+      "en": "\"Radio's been quiet since daylight. Once you get inside the sound, the hills cut off most of the distant traffic.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-02"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_02_005",
+      "scene": "SS-D24-02",
+      "speaker": "Sam",
+      "zh": "“昨天咱们还没来得及下二号货舱做正式检查。水道里虽然不如外海晃，但后面转向多，货箱和支架到底什么底数还是摸清比较好。”",
+      "en": "\"We didn't get down into Hold 2 for a formal inspection yesterday. The sound's flatter than open water, sure, but we've got plenty of tight turns ahead—better to know what shape the crates and supports are actually in.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-02"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_02_006",
+      "scene": "SS-D24-02",
+      "speaker": "Sam",
+      "zh": "“昨天查出二号货舱支架有 6 毫米横向松动，还没用工具加固。内海水面看着平，可后面几段窄道转向不少，松着总让人不踏实。”",
+      "en": "\"Yesterday's inspection turned up six millimeters of lateral looseness in the Hold 2 support frame, and it still hasn't been tool-secured. Water looks calm in here, but with narrow turns coming up I'd rather not leave it loose.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-02"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_02_007",
+      "scene": "SS-D24-02",
+      "speaker": "Sam",
+      "zh": "“二号货舱昨天还没正经检查过，我不想拖到靠岸前才发现底下有问题。”",
+      "en": "\"Hold 2 still hasn't had a proper inspection. I'd rather not find out there's a problem right before we make port.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-02"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_02_008",
+      "scene": "SS-D24-02",
+      "speaker": "Sam",
+      "zh": "“支架还松着，后面还要过几段窄水道，我不想等真碰上转向才后悔没先管它。”",
+      "en": "\"That frame's still loose. With narrow channel turns ahead, I don't want to wish we'd handled it first.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-02"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_02_009",
+      "scene": "SS-D24-02",
+      "speaker": "Marek",
+      "zh": "“底舱那两件旧维修都签结了，船长。今天可以给我安排别的活。”",
+      "en": "\"Both of those old jobs below decks are signed off, Captain. I'm free for whatever else you need today.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-02"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_02_010",
+      "scene": "SS-D24-02",
+      "speaker": "Claire",
+      "zh": "“还有，前甲板那批备用采样架已经固定好了，就是大小件混在一起。靠泊准备前把常用器材归位、标清取用位置。今天沿岸有些地标时隐时现，有空可以把船位和观察对一对。”",
+      "en": "\"One more thing. The spare sampling frames on deck are secure, but the small pieces are mixed in with the big ones. Let’s sort the gear and mark where it goes before arrival prep. Some landmarks keep coming and going today; if we have a hand free, match the observations to our positions.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-02"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_03_001",
+      "scene": "SS-D24-03",
+      "speaker": "Narrator",
+      "zh": "远处岬角后露出几间浅色屋顶，下面被岸坡遮住。Sam 扶着栏杆看了一会儿。",
+      "en": "A few pale roofs appear beyond the headland, their lower walls hidden by the slope. Sam watches from the rail.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-03"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_03_002",
+      "scene": "SS-D24-03",
+      "speaker": "Sam",
+      "zh": "“刚才好像还有一间。”",
+      "en": "\"I thought there was another one a moment ago.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-03"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_03_003",
+      "scene": "SS-D24-03",
+      "speaker": "UI / Choice",
+      "zh": "“被前面挡住了？”",
+      "en": "\"Hidden behind the point?\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-03"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_03_004",
+      "scene": "SS-D24-03",
+      "speaker": "Sam",
+      "zh": "“嗯。再往前，可能又出来了。”",
+      "en": "\"Maybe. Might come back into view a little farther on.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-03"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_03_005",
+      "scene": "SS-D24-03",
+      "speaker": "UI / Choice",
+      "zh": "把这一张留下（共用相纸余 {{sharedFilmRemaining}} 张）",
+      "en": "Keep this one (Shared film left: {{sharedFilmRemaining}})",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [
+        "sharedFilmRemaining"
+      ],
+      "scenes": [
+        "SS-D24-03"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_03_006",
+      "scene": "SS-D24-03",
+      "speaker": "Narrator",
+      "zh": "快门轻响，相机吐出一张相纸。Sam 没有去碰正在显影的画面，只把它平放到避风处。",
+      "en": "The shutter clicks and a print slides out. Sam doesn't touch the developing image, setting it flat out of the wind.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-03"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_03_007",
+      "scene": "SS-D24-03",
+      "speaker": "Sam",
+      "zh": "“这回拍到了。比刚才少半间屋。”",
+      "en": "\"Got it this time. Half a roof less than before.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-03"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_03_008",
+      "scene": "SS-D24-03",
+      "speaker": "UI / Choice",
+      "zh": "“先看看，不拍了。”",
+      "en": "\"Just looking—skip the photo.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-03"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_03_009",
+      "scene": "SS-D24-03",
+      "speaker": "Narrator",
+      "zh": "湿凉的晨风翻动着压在栏杆上的小螺旋速写本。铅笔线条勾到一半，远处那道暗绿色云杉山坡已经让一缕低雾遮去半截。",
+      "en": "Damp morning air tugs at the pages of a small spiral sketchbook weighted against the rail. Halfway through her pencil outline, a band of low mist erases the upper half of the dark spruce slope.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-03"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_03_010",
+      "scene": "SS-D24-03",
+      "speaker": "Claire",
+      "zh": "“刚画好山脊线，一转弯它又躲到岬角后面去了。进内海以后，陆地看着离得近，倒比海平线还难定稿。”",
+      "en": "\"Just got the ridgeline down, and we rounded a bend and hid it behind the headland. Funny—land looks right next to us in here, and it's still harder to pin down than open water.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-03"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_03_011",
+      "scene": "SS-D24-03",
+      "speaker": "Captain",
+      "zh": "“画完寄回哈利法克斯？”",
+      "en": "\"Going on a postcard to Halifax?\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-03"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_03_012",
+      "scene": "SS-D24-03",
+      "speaker": "Claire",
+      "zh": "“也许吧。明信片上总不能每回都写‘今天海面很灰’，写多了家里人都不信了。画片山坡上去，至少像真到了北方。”",
+      "en": "\"Maybe. I can't write 'the sea was gray today' on every postcard—after a while the family won't believe a word of it. A hillside at least proves we made it north.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-03"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_03_014",
+      "scene": "SS-D24-03",
+      "speaker": "Narrator",
+      "zh": "软木板上钉着这几天拍下的即时照片。",
+      "en": "Instant prints from the voyage are pinned to the corkboard.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-03"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_03_013",
+      "scene": "SS-D24-03",
+      "speaker": "Narrator",
+      "zh": "保温壶里还剩半壶早起煮的浓咖啡，杯架稳稳卡在木台凹槽里，舷窗外暗绿色的近岸岩坡正缓缓向船尾退去。",
+      "en": "Half a carafe of strong early-morning coffee sits in the insulated pot, mugs snug in the wooden fiddles while dark green rocky slopes slide steadily past the porthole.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-03"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_04_001",
+      "scene": "SS-D24-04",
+      "speaker": "Captain",
+      "zh": "“先把今天谁做什么定下来。”",
+      "en": "\"Let's get today's board settled first.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-04"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_04_002",
+      "scene": "SS-D24-04",
+      "speaker": "UI / Task Card Title",
+      "zh": "甲板非必要器材整理（24-C3 · Day 26 到期）",
+      "en": "Non-Essential Deck Gear Stowing (24-C3 · Due Day 26)",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-04"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_04_003",
+      "scene": "SS-D24-04",
+      "speaker": "UI / Task Card Body",
+      "zh": "指定备用器材已满足基本系固与通行安全。整理、标记并优化取用位置，Day 26 到期。发现即时危险须另行报告和处置。",
+      "en": "The designated spare gear is already secured and clear of passageways. Sort, label and improve access by Day 26. Report and address any immediate hazard separately.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-04"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_04_004",
+      "scene": "SS-D24-04",
+      "speaker": "UI / Task Card Title",
+      "zh": "岸线与局部能见度记录（24-D1 · 仅今日）",
+      "en": "Shoreline & Local Visibility Log (24-D1 · Today Only)",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-04"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_04_005",
+      "scene": "SS-D24-04",
+      "speaker": "UI / Task Card Body",
+      "zh": "沿岸地标被岬角与局部雾带频繁遮挡。连续对照船位、时间与岸线可见范围，为下午过窄水道留出参考记录。",
+      "en": "Headlands and localized fog bands keep cutting landmarks in and out. Run continuous position, timestamp, and visibility observations to support this afternoon's channel passage.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-04"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_04_006",
+      "scene": "SS-D24-04",
+      "speaker": "UI / Task Card Title",
+      "zh": "近岸观察器材检查（24-O1 · 运营候选）",
+      "en": "Coastal Observation Gear Check (24-O1 · Operational Candidate)",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-04"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_04_007",
+      "scene": "SS-D24-04",
+      "speaker": "UI / Task Card Body",
+      "zh": "内海沿岸观察频次增加，现有清单无法说明指定观察器材的可用与备用状态，需逐项清点检查并标明可用范围。",
+      "en": "Coastal watch demands are up, and current inventory doesn't confirm whether designated optics and spares are serviceable. Inspect, verify, and log usable vs. backup sets.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-04"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_04_008",
+      "scene": "SS-D24-04",
+      "speaker": "UI / Task Card Title",
+      "zh": "备用维修物资定位（24-O2 · 运营候选）",
+      "en": "Spare Maintenance Supplies Locator (24-O2 · Operational Candidate)",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-04"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_04_009",
+      "scene": "SS-D24-04",
+      "speaker": "UI / Task Card Body",
+      "zh": "船上仍有未解决维修，相关备用物资的实际存放位置、数量与标记尚未核实，需定位清点并做好取用标记。",
+      "en": "Unresolved maintenance remains on the board, and exact locations, counts, and markings for required spare parts haven't been verified. Locate, count, and label.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-04"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_04_010",
+      "scene": "SS-D24-04",
+      "speaker": "UI / Task Card Title",
+      "zh": "交接记录时间核对（24-O3 · 运营候选）",
+      "en": "Handover Log Timestamp Audit (24-O3 · Operational Candidate)",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-04"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_04_011",
+      "scene": "SS-D24-04",
+      "speaker": "UI / Task Card Body",
+      "zh": "已有两份记录存在时间或来源缺项，需追溯原始记录并补齐来源，确认哪些差异已可解释。",
+      "en": "Two logged records have missing timestamps or source entries. Trace the original sheets, fill in provenance, and note which discrepancies are explained.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-04"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_04_012",
+      "scene": "SS-D24-04",
+      "speaker": "UI / Task Card Title",
+      "zh": "指定小件防潮整理（24-O4 · 运营候选）",
+      "en": "Designated Small-Items Moisture Stowing (24-O4 · Operational Candidate)",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-04"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_04_013",
+      "scene": "SS-D24-04",
+      "speaker": "UI / Task Card Body",
+      "zh": "近岸湿气偏重，一批明确待整理的标签、包装及小件附件需要重新归位防潮并登记存放位置。",
+      "en": "Coastal dampness is setting in; a specific batch of paper tags, wrappings, and small attachments needs dry stowing and updated location notes.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-04"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_04_014",
+      "scene": "SS-D24-04",
+      "speaker": "UI / Task Card Title",
+      "zh": "把昨天的话说开（R1 · 长期有效）— 绑定事件：{{incidentSummary}}",
+      "en": "Clear the Air (R1 · Long-Lived Recovery) — Bound incident: {{incidentSummary}}",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [
+        "incidentSummary"
+      ],
+      "scenes": [
+        "SS-D24-04",
+        "SS-D25-03"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_04_015",
+      "scene": "SS-D24-04",
+      "speaker": "UI / Task Card Title",
+      "zh": "换个角度听你说（R2 · 长期有效）— 绑定事件：{{incidentSummary}}",
+      "en": "Hear the Other Side (R2 · Long-Lived Recovery) — Bound incident: {{incidentSummary}}",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [
+        "incidentSummary"
+      ],
+      "scenes": [
+        "SS-D24-04",
+        "SS-D25-03"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_05_001",
+      "scene": "SS-D24-05",
+      "speaker": "Narrator",
+      "zh": "前方近岸浅水边缘出现一艘低矮的本地作业船，船尾拖着一串橙色浮标，正贴着东侧岸线缓慢移动。驾驶台高频台传来一段简短的本地作业通报：{{coastalActivitySummary}}。",
+      "en": "Near the shallow eastern bank, a low local workboat creeps along towing a string of orange floats. A brief local working notice crackles across the bridge VHF: {{coastalActivitySummary}}.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [
+        "coastalActivitySummary"
+      ],
+      "scenes": [
+        "SS-D24-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_05_002",
+      "scene": "SS-D24-05",
+      "speaker": "Captain",
+      "zh": "“看清楚它的航向和浮标范围，别急着抢道。”",
+      "en": "\"Get a clear read on their heading and where that float line ends before we crowd them.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_05_003",
+      "scene": "SS-D24-05",
+      "speaker": "UI / Choice",
+      "zh": "略微减慢船速，靠西侧深水边让出安全余量通过",
+      "en": "Ease back slightly and favor the deeper western edge for extra clearance",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_05_004",
+      "scene": "SS-D24-05",
+      "speaker": "Narrator",
+      "zh": "你微调车钟，让 Cormorant 贴着西侧主航道稳稳滑过。对方驾驶室里有人抬手挥了一下，浮标线稳稳留在右舷外侧。",
+      "en": "You pull the telegraph back a notch and slide the Cormorant smoothly along the western side of the fairway. Someone in the workboat's wheelhouse lifts a hand in acknowledgment as the floats stay well clear to starboard.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_05_005",
+      "scene": "SS-D24-05",
+      "speaker": "UI / Choice",
+      "zh": "保持现速，拉响短笛确认对方作业边界后沿主航道通过",
+      "en": "Hold speed, sound a short whistle to confirm their boundary, and pass on the main track",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_05_006",
+      "scene": "SS-D24-05",
+      "speaker": "Narrator",
+      "zh": "一声短促的汽笛在两岸岩壁间弹了一下。本地作业船向浅水侧略收了半个船位，Cormorant 顺着主航道顺利驶过。",
+      "en": "A short blast of the whistle bounces once off the rock walls. The workboat edges half a boat-length closer to the shallows, and the Cormorant clears cleanly down the center line.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_05_007",
+      "scene": "SS-D24-05",
+      "speaker": "Narrator",
+      "zh": "对讲机里传来几声短促的金属敲击，随即安静下来。",
+      "en": "A couple of sharp metallic taps come through the intercom, then quiet.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_05_008",
+      "scene": "SS-D24-05",
+      "speaker": "Marek (Intercom)",
+      "zh": "“船长，上午先查清了——第三排支撑架有六毫米左右的横向松动。现在正按步打楔，还没收尾，做完报你。”",
+      "en": "\"Captain, I checked Hold 2 this morning—the third support bay has about six millimeters of lateral looseness. Driving wedges now, not wrapped yet; I'll call when it's done.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_05_021",
+      "scene": "SS-D24-05",
+      "speaker": "Marek (Intercom)",
+      "zh": "“船长，二号货舱刚清完通道正在逐排查支架，具体情况等查完一并报你。”",
+      "en": "\"Captain, just cleared access in Hold 2 and I'm checking the support bays now—I'll report once the inspection's done.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_05_009",
+      "scene": "SS-D24-05",
+      "speaker": "Marek (Intercom)",
+      "zh": "“船长，二号货舱这边按早上的计划在打楔加固。水道里船稳，干活顺手不少，收尾前再叫你。”",
+      "en": "\"Captain, bracing's underway in Hold 2 as planned. Steady deck in the sound makes it easier work—I'll call before I sign off.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_05_010",
+      "scene": "SS-D24-05",
+      "speaker": "Captain",
+      "zh": "“收到，做完给我一声。”",
+      "en": "\"Copy that. Let me know when it's done.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_05_011",
+      "scene": "SS-D24-05",
+      "speaker": "Narrator",
+      "zh": "机舱背景声持续而均匀。Marek 翻过一页轮机日志，接通了对讲机。",
+      "en": "The engine-room hum holds steady behind the line. Marek turns a page in the engine log before keying the intercom.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_05_012",
+      "scene": "SS-D24-05",
+      "speaker": "Marek (Intercom)",
+      "zh": "“滤网之前清好复装了，不用再拆。现在在跑冷却水流核查，等读数稳住再给你签结。”",
+      "en": "\"Filter was cleaned and buttoned up earlier, so no need to pull it again. Running the cooling-flow check now—I'll sign off once it settles.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_05_013",
+      "scene": "SS-D24-05",
+      "speaker": "Marek (Intercom)",
+      "zh": "“滤网刚清完复装好，马上接冷却水流核查。两步都跑完才给你签结。”",
+      "en": "\"Just finished clearing the filter and reassembling the housing; moving straight into the cooling-flow check next. I'll sign off once both stages are through.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_05_022",
+      "scene": "SS-D24-05",
+      "speaker": "Marek (Intercom)",
+      "zh": "“滤网外壳拆开正在清理，还没复装，后面再接冷却水流核查。有结果我再报你。”",
+      "en": "\"Filter housing's open and cleaning is still underway—haven't buttoned it back up yet, cooling-flow check comes after. I'll call when there's a result.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_05_014",
+      "scene": "SS-D24-05",
+      "speaker": "Captain",
+      "zh": "“有异常随时报。”",
+      "en": "\"Call up if anything looks off.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_05_015",
+      "scene": "SS-D24-05",
+      "speaker": "Marek (Intercom)",
+      "zh": "“目前外壳和读数都正常，做完再签。”",
+      "en": "\"Housing and gauges look clean so far. I'll sign when it's through.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_05_016",
+      "scene": "SS-D24-05",
+      "speaker": "Marek (Intercom)",
+      "zh": "“另一张维修单还在桌上压着，今天腾不出手，只能留到明早。”",
+      "en": "\"The other work sheet is still sitting on the desk. Won't have hands for it today—that'll be tomorrow morning.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_05_017",
+      "scene": "SS-D24-05",
+      "speaker": "UI / Choice",
+      "zh": "“先把你手上的收干净。”",
+      "en": "\"Finish the one in front of you first.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_05_018",
+      "scene": "SS-D24-05",
+      "speaker": "UI / Choice",
+      "zh": "“顺口念一下另一张单子还剩哪几步。”",
+      "en": "\"Read me what's still open on the other sheet.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_05_019",
+      "scene": "SS-D24-05",
+      "speaker": "Marek (Intercom)",
+      "zh": "“日志上写着呢——没动过的部分原样留着，明天一早我直接接手。”",
+      "en": "\"It's all in the log—everything untouched stays as written, and I'll pick it up first thing tomorrow.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_05_020",
+      "scene": "SS-D24-05",
+      "speaker": "Narrator",
+      "zh": "午后两点的水道格外安静。各岗按早间安排各自推进，驾驶台时钟稳步滑向下午。",
+      "en": "Two o'clock passes quietly in the sound. Each station works through the morning board as the bridge clock ticks into the afternoon.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_06_001",
+      "scene": "SS-D24-06",
+      "speaker": "Marek",
+      "zh": "“木楔打实了，横撑螺栓也上紧。支架这项可以签结，箱子里面那套仪器没拆过，还是按原记录留白。”",
+      "en": "\"Wedges are seated and the cross-brace is bolted down. The structural job's signed off—nobody's opened the crate itself, so the instruments inside stay logged as unknown.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_06_047",
+      "scene": "SS-D24-06",
+      "speaker": "Narrator",
+      "zh": "Marek 擦干净手从下舱走上驾驶台，红保温杯夹在胳膊下，把签好字的维修单平放在海图桌上。",
+      "en": "Marek wipes his hands and climbs onto the bridge, red thermos tucked under one arm, laying the signed work sheet flat on the chart table.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_06_048",
+      "scene": "SS-D24-06",
+      "speaker": "Marek",
+      "zh": "“二号货舱撑牢签结了，船长。照着 Sam 的检查记录，木楔和横撑都打实了。仪器箱没开，里面还得等接货的人查。等 Sam 手上的活结束，告诉他一声。”",
+      "en": "\"Hold 2’s braced and signed off, Captain. Worked from Sam’s inspection note. Wedges and cross-brace are solid. Crate stayed sealed; the receiving crew will have to check inside. Let Sam know when he’s finished his shift.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_06_002",
+      "scene": "SS-D24-06",
+      "speaker": "Marek",
+      "zh": "“下去细查了一遍，支撑支架确实有六毫米横向松动。木楔和横撑我都打实签结了；仪器箱没拆，内部情况按未知留着。开饭前我去喝口热的。”",
+      "en": "\"Went down and checked it—the support frame did have six millimeters of lateral looseness. Wedges and cross-brace are bolted down and signed off. Crate stayed sealed, so the interior stays logged as unknown. Now I'm going to get something warm before dinner.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_06_003",
+      "scene": "SS-D24-06",
+      "speaker": "Narrator",
+      "zh": "你下舱核对了货舱现场与待处理范围，把记录归进日志。支架本身仍需 Marek 带工具加固。",
+      "en": "You head below to verify the bay and working scope and enter your notes in the log. Structural bracing still requires Marek's tools.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_06_004",
+      "scene": "SS-D24-06",
+      "speaker": "Claire",
+      "zh": "“我把报告时间、货舱位置和前后几次观察差异都对了一遍。记录清清楚楚了，工具加固还得等 Marek 腾出手。”",
+      "en": "\"I've cross-checked the timestamps, bay positions, and earlier observation notes. The paper trail's clean now, though tool bracing still waits on Marek.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_06_049",
+      "scene": "SS-D24-06",
+      "speaker": "Marek",
+      "zh": "“二号货舱今天先推进到这里，船长。已经核清的部分记进日志了，工具加固没签完，明天得接着收。”",
+      "en": "\"That's as far as Hold 2 got today, Captain. What's verified is in the log, but tool bracing isn't signed off yet—it stays open for tomorrow.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_06_005",
+      "scene": "SS-D24-06",
+      "speaker": "Marek",
+      "zh": "“昨天清好的滤网没毛病，今天把冷却水流跑稳了。两阶段都签结，船长。”",
+      "en": "\"Yesterday's filter job held fine, and the cooling flow ran steady today. Both stages are signed off, Captain.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_06_050",
+      "scene": "SS-D24-06",
+      "speaker": "Marek",
+      "zh": "“机舱里不再挂着半截活，干起活来到底舒坦些。开饭前我去倒杯热的。”",
+      "en": "\"Feels better when the engine room isn't carrying half-finished work. I'm going to go get a hot cup before dinner.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_06_006",
+      "scene": "SS-D24-06",
+      "speaker": "Marek",
+      "zh": "“滤网清理、复装、冷却水流核查，今天一并收完签结了，船长。”",
+      "en": "\"Filter cleaning, reassembly, and cooling-flow check are all wrapped and signed off together, Captain.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_06_051",
+      "scene": "SS-D24-06",
+      "speaker": "Marek",
+      "zh": "“海底阀箱今天把滤网清完复装了，冷却水流核查留到明天签结，日志我都按实际阶段记清了。”",
+      "en": "\"Got the sea-chest filter cleared and buttoned back up today, Captain. Cooling-flow check stays open for tomorrow—logged by stage.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_06_007",
+      "scene": "SS-D24-06",
+      "speaker": "Narrator",
+      "zh": "相关运行记录与观察已归档，机舱专业维护仍待 Marek 完成并签结。",
+      "en": "Operating logs and observations are filed; professional engine-room maintenance still awaits Marek's sign-off.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_06_008",
+      "scene": "SS-D24-06",
+      "speaker": "Sam",
+      "zh": "“常用的缆具和防滑垫我放在舱口伸手就能拿的地方，余下的全按箱收紧了。标签朝外贴着，谁来拿都不用先把上面的箱子搬开。”",
+      "en": "\"Everyday lines and mats are right by the hatch within arm's reach, and the rest is boxed and lashed tight. Labels face out so nobody has to unstack three crates just to read what's inside.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_06_009",
+      "scene": "SS-D24-06",
+      "speaker": "Marek",
+      "zh": "“全固定稳了。系泊和绞盘周围都留出操作空档，用完顺手按地上标的位置放回去就行。”",
+      "en": "\"All lashed down solid. Left clean working clearance around the winches and mooring bits—just drop things back on the deck marks when you're done.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_06_010",
+      "scene": "SS-D24-06",
+      "speaker": "Narrator",
+      "zh": "你按接下来两天的工作顺序把指定器材清出工作区、绑紧归位。几件不常用的工具叠得略深，你在舱单旁补了简短的取用说明。",
+      "en": "You clear the designated gear out of the working zone in order of the next two days' tasks and lash it down. A few less-used tools sit deep in the stack, so you add a brief retrieval note beside the manifest.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_06_011",
+      "scene": "SS-D24-06",
+      "speaker": "Claire",
+      "zh": "“每件都清点、贴号、按箱记进表里了。干得比预期慢点，拿东西时得多扫一眼标签，但肯定不会找错地方。”",
+      "en": "\"Everything's counted, tagged, and logged by crate. Took a little longer than I'd hoped—you'll need to glance at the labels before grabbing something, but nothing's misplaced.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_06_012",
+      "scene": "SS-D24-06",
+      "speaker": "{{deckActor}}",
+      "zh": "“前段这块收妥了，舷侧后面那片还没腾完。我把剩下要收的范围在单子上划出来了，明天接着清。”",
+      "en": "\"Forward section's cleared and lashed, but the aft side isn't finished yet. I marked the remaining scope on the sheet so we can pick up right there tomorrow.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-06"
+      ],
+      "speakerPlaceholders": [
+        "deckActor"
+      ]
+    },
+    {
+      "id": "NL_SS_D24_06_013",
+      "scene": "SS-D24-06",
+      "speaker": "Narrator",
+      "zh": "窗外的近岸礁石依然清晰，远处那道原本能望见的山脊地标却不知什么时候隐没了。",
+      "en": "The near rocky shore outside the bridge glass stays crisp, while a distant ridgeline landmark that was plain twenty minutes ago has quietly vanished.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_06_014",
+      "scene": "SS-D24-06",
+      "speaker": "Claire",
+      "zh": "“这道坡先被岬角挡住，后来又露出来了。我把船位和时间对在这儿。后面这一处还没对上，先别混在一起。到水道还得重新核对现况。”",
+      "en": "\"This slope disappeared behind the headland, then came back into view. I matched the position and time here. This later observation is still unresolved—keep them separate. We’ll need a fresh check at the channel.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_06_015",
+      "scene": "SS-D24-06",
+      "speaker": "Narrator",
+      "zh": "你将几次记录与船位对上，圈出当前航行要用的地标。尚未核实的范围留空。",
+      "en": "You match the observations to the ship’s position and circle the landmarks needed for the passage. Unverified stretches remain blank.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_06_016",
+      "scene": "SS-D24-06",
+      "speaker": "Sam",
+      "zh": "“这个角转过去，后面的坡又露出来了。我画的是看见的样子，距离没敢凭眼睛填。这几次能对上时间，这处只记了先后。”",
+      "en": "\"Once we rounded that point, the slope came back. I drew what I saw; didn’t guess the distance. These have times, but this one only has the order.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_06_017",
+      "scene": "SS-D24-06",
+      "speaker": "Marek",
+      "zh": "“看见和看不见的时间都记了。这几处原因没核清。”",
+      "en": "\"Times and what vanished are in the log. I haven’t pinned down the cause for these bearings.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_06_018",
+      "scene": "SS-D24-06",
+      "speaker": "Narrator",
+      "zh": "今天没有额外安排连续岸线观测；驾驶台仍通过常规值守记录掌握基本航行信息。",
+      "en": "No continuous shoreline watch was assigned today; the bridge continues working off standard navigational watch reports.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_OP_D24_O1_INTRO",
+      "scene": "SS-D24-06",
+      "speaker": "Narrator",
+      "zh": "沿岸观测频次上来后，望远镜、备用夜视镜与测距配件的可用状态一直没细盘过。",
+      "en": "With coastal watch picking up, the binoculars, night-glass spares, and range accessories need a proper serviceability check.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_OP_D24_O1_CAP",
+      "scene": "SS-D24-06",
+      "speaker": "Narrator",
+      "zh": "你按内海实际观察需要逐件检查了整套配置，把能直接上手的、备用的和镜片受潮需留意的分格标清，放回驾驶台手边。",
+      "en": "You inspect the full kit against what the sound actually demands, sorting ready-to-use sets, backups, and lenses showing dampness right beside the bridge rack.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_OP_D24_O1_CLA",
+      "scene": "SS-D24-06",
+      "speaker": "Claire",
+      "zh": "“器材状态和编号清单我都核完整了。具体怎么摆顺手没怎么动，都在柜子里按号排着。”",
+      "en": "\"Condition notes and serial inventory are complete. I left the locker layout mostly as-is, ordered by number.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_OP_D24_O1_MAR",
+      "scene": "SS-D24-06",
+      "speaker": "Marek",
+      "zh": "“密封圈和调焦阻尼我挨个试了一遍，有两处轻微松动的顺手紧好了。清单我只记了能不能用。”",
+      "en": "\"Checked seals and focus tension across the lot and tightened two loose mounts. Just marked pass or hold on the sheet.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_OP_D24_O1_SAM",
+      "scene": "SS-D24-06",
+      "speaker": "Sam",
+      "zh": "“我把最常用的那两副挑出来擦净挂在门边，拿起来最顺手。纸面记录写得简略了些。”",
+      "en": "\"Cleaned the two best pairs and hung them right by the bridge door where anyone can grab them. Kept the written notes brief.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_OP_D24_O2_INTRO",
+      "scene": "SS-D24-06",
+      "speaker": "Narrator",
+      "zh": "船上仍有未完维修，物料间里的备用垫片、木楔与紧固件堆得杂，需要核清位置与数量。",
+      "en": "With maintenance still open, spare gaskets, pine wedges, and fasteners in the storeroom need exact locations and counts verified.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_OP_D24_O2_CLA",
+      "scene": "SS-D24-06",
+      "speaker": "Claire",
+      "zh": "“清点完了。物料清单、货架号、数量和标签现在一一对得上，明天开工不用满舱翻。”",
+      "en": "\"Counted and tagged. Parts list, shelf numbers, quantities, and labels all match now—no hunting around when work starts.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_OP_D24_O2_MAR",
+      "scene": "SS-D24-06",
+      "speaker": "Marek",
+      "zh": "“对照维修单把能顶用的规格全挑出来摆在前排了，尺寸和代用件的技术备注写在箱盖上。”",
+      "en": "\"Pulled every usable size that matches the open work sheets to the front shelf and penciled substitute specs on the bin lids.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_OP_D24_O2_SAM",
+      "scene": "SS-D24-06",
+      "speaker": "Sam",
+      "zh": "“找齐了，按取用顺序挪到好搬的位置，外头贴了大字标牌。维修本身还得等真正派工。”",
+      "en": "\"Everything's located, staged in reach, and labeled in big marker. Actual repairs still wait on a shift.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_OP_D24_O2_CAP",
+      "scene": "SS-D24-06",
+      "speaker": "Narrator",
+      "zh": "你把维修单上指明的主要备件找齐归堆，记下了大体货架位置，细项存放留待开工时再取。",
+      "en": "You track down the main spares listed on the work sheets and note the general bays, leaving finer sorting for when tools come out.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_OP_D24_O3_INTRO",
+      "scene": "SS-D24-06",
+      "speaker": "Narrator",
+      "zh": "翻看前两天的航行与机舱记录时，有两处交接时间和来源对不上，需要查清原底稿。",
+      "en": "Two entries from the last couple of days show mismatched handover times or missing sources and need tracing back to the originals.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_OP_D24_O3_CAP",
+      "scene": "SS-D24-06",
+      "speaker": "Narrator",
+      "zh": "你顺着这两天的航行顺序把两份记录重新排了一遍，前后因果和换班时差立刻对上了，把解释补在了页边。",
+      "en": "Laying both logs along the voyage sequence clarifies the watch offset immediately; you note the explanation cleanly in the margin.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_OP_D24_O3_CLA",
+      "scene": "SS-D24-06",
+      "speaker": "Claire",
+      "zh": "“原始抄本找到了。一处只是换班记录晚写了二十分钟，另一处来源我也补全了，还有一条拿不准的继续标着待核。”",
+      "en": "\"Found the original sheets. One was just logged twenty minutes late at watch change, the second source is filled in now, and the one genuinely uncertain entry stays flagged.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_OP_D24_O3_MAR",
+      "scene": "SS-D24-06",
+      "speaker": "Marek",
+      "zh": "“机舱这边的时间和仪表读数我都对准了，没问题。驾驶台那边怎么记的我没多插手。”",
+      "en": "\"Engine-room timestamps and gauge logs line up fine. I left the bridge-side entries alone.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_OP_D24_O3_SAM",
+      "scene": "SS-D24-06",
+      "speaker": "Sam",
+      "zh": "“我把当时现场发生的先后经过理清楚了，看着挺顺。就是具体到几分几秒的原始来源没全翻出来。”",
+      "en": "\"Got the actual sequence of what happened on deck straightened out. Didn't dig up every original minute-by-minute slip, though.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_OP_D24_O4_INTRO",
+      "scene": "SS-D24-06",
+      "speaker": "Narrator",
+      "zh": "内海湿气重，舱口附近那批纸质标签、密封袋和零散附件再不防潮归位，字迹很快会洇开。",
+      "en": "Coastal damp is creeping in; a specific batch of paper tags, wrappings, and small attachments needs dry stowing before the ink runs.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_OP_D24_O4_CAP",
+      "scene": "SS-D24-06",
+      "speaker": "Narrator",
+      "zh": "你按接下来几天的取用优先级把这批小件分装进干燥箱，最要紧的放在最上层，顺手登清了位置。",
+      "en": "You pack the batch into dry boxes by how soon each item will be needed, top-loading the essentials and logging the new spots.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_OP_D24_O4_SAM",
+      "scene": "SS-D24-06",
+      "speaker": "Sam",
+      "zh": "“按怕潮程度分开装好了，平时常拿的那几包留了开口卡扣，不耽误干活。没碰货舱支架那边。”",
+      "en": "\"Sorted them by how badly they hate dampness and put quick-latch bags on the everyday bits. Left the Hold 2 framing untouched.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_OP_D24_O4_CLA",
+      "scene": "SS-D24-06",
+      "speaker": "Claire",
+      "zh": "“标签全部补抄防潮、清点入盒了。箱子封得比较严，拿的时候要多拆一层胶带，但绝不会受潮。”",
+      "en": "\"Every tag's copied onto waterproof stock and boxed tight. Takes an extra strip of tape to open, but nothing's getting wet.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_OP_D24_O4_MAR",
+      "scene": "SS-D24-06",
+      "speaker": "Marek",
+      "zh": "“都挪到干燥稳妥的铁柜里了，防潮肯定没问题。分类我按大小归的，算不上太细。”",
+      "en": "\"Moved the lot into the dry steel locker—moisture won't touch it. Grouped them rough by size.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_07_001",
+      "scene": "SS-D24-07",
+      "speaker": "Narrator",
+      "zh": "船抵达预定待航水域。Claire 把最新核查放在海图旁。",
+      "en": "The ship reaches the designated holding area. Claire lays the latest check beside the chart.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-07"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_07_002",
+      "scene": "SS-D24-07",
+      "speaker": "Claire",
+      "zh": "“今天的岸线记录在这儿。已经核实的遮挡和未解释的观察分开了。到入口还得重新核对。”",
+      "en": "\"Today’s shoreline notes are here. Verified obstruction and unresolved observations are separate. We still need a fresh check at the entrance.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-07"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_07_023",
+      "scene": "SS-D24-07",
+      "speaker": "Claire",
+      "zh": "“今天的岸线笔记能帮着认地标。进水道前还得看现在的情况。”",
+      "en": "\"Today’s shoreline notes help identify landmarks. We still need the current conditions before entering.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-07"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_07_003",
+      "scene": "SS-D24-07",
+      "speaker": "Claire",
+      "zh": "“常规值班的记录在这儿，没有额外岸线报告。”",
+      "en": "\"The routine watch records are here. No supplementary shoreline report today.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-07"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_07_004",
+      "scene": "SS-D24-07",
+      "speaker": "UI",
+      "zh": "船时：{{currentShipTimeDisplay}}｜已确认：{{gullCutConfirmedConditions}}｜未知：{{gullCutUnknowns}}｜下次复核：{{gullCutNextInfoSource}}｜等待：{{gullCutWaitDuration}}｜接近及通航：{{gullCutMainDuration}}",
+      "en": "Ship time: {{currentShipTimeDisplay}} | Confirmed: {{gullCutConfirmedConditions}} | Unknown: {{gullCutUnknowns}} | Next review: {{gullCutNextInfoSource}} | Wait: {{gullCutWaitDuration}} | Approach and transit: {{gullCutMainDuration}}",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [
+        "currentShipTimeDisplay",
+        "gullCutConfirmedConditions",
+        "gullCutMainDuration",
+        "gullCutNextInfoSource",
+        "gullCutUnknowns",
+        "gullCutWaitDuration"
+      ],
+      "scenes": [
+        "SS-D24-07"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_07_005",
+      "scene": "SS-D24-07",
+      "speaker": "Choice",
+      "zh": "按计划进。",
+      "en": "Proceed as planned.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-07"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_07_006",
+      "scene": "SS-D24-07",
+      "speaker": "Choice",
+      "zh": "再等二十分钟。",
+      "en": "Wait another twenty minutes.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-07"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_07_008",
+      "scene": "SS-D24-07",
+      "speaker": "Captain",
+      "zh": "“好，进水道。”",
+      "en": "\"All right. Let’s go in.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-07"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_07_009",
+      "scene": "SS-D24-07",
+      "speaker": "Narrator",
+      "zh": "驾驶台安静下来，船向入口驶去。",
+      "en": "The bridge falls quiet as the ship heads toward the entrance.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-07"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_07_010",
+      "scene": "SS-D24-07",
+      "speaker": "Narrator",
+      "zh": "船实际通过水道，远处岸线从侧窗向后退去。你记下通过时刻。",
+      "en": "The ship clears the channel. The far shore slips astern, and you log the passage time.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-07"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_07_011",
+      "scene": "SS-D24-07",
+      "speaker": "Narrator",
+      "zh": "值班照常继续，你记下这轮等待的时间。",
+      "en": "The watch continues; you log this interval of waiting.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-07"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_07_012",
+      "scene": "SS-D24-07",
+      "speaker": "Claire",
+      "zh": "“现在对上了，可以按更新后的计划进。”",
+      "en": "\"The latest observations line up. We can enter on the updated plan.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-07"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_07_020",
+      "scene": "SS-D24-07",
+      "speaker": "Choice",
+      "zh": "按预定夜间待航安排留下，明早重新核查。",
+      "en": "Remain under the overnight holding plan; review again tomorrow morning.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-07"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_07_014",
+      "scene": "SS-D24-07",
+      "speaker": "Claire",
+      "zh": "“跟刚才差不多，没多出新的限制。原来的计划还适用。”",
+      "en": "\"Much the same as before. No new restriction. The original plan still applies.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-07"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_07_021",
+      "scene": "SS-D24-07",
+      "speaker": "Narrator",
+      "zh": "你将实际待航位置和延期记入日志。必要监测照常进行。",
+      "en": "You log the actual holding position and delay. Required monitoring continues.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-07"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_08_001",
+      "scene": "SS-D24-08",
+      "speaker": "Claire",
+      "zh": "“旧维修都签结了，甲板也腾清归位。明早 Marek 可以接别的活，咱们也能专心把后段航程和淡水算清楚。”",
+      "en": "\"Old repairs are signed off and the foredeck's cleared. Marek's free tomorrow, and we can put our heads into the freshwater numbers and the next stretch.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-08"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_08_002",
+      "scene": "SS-D24-08",
+      "speaker": "Claire",
+      "zh": "“底舱的旧账总算清干净了，明天 Marek 能腾出手。不过甲板那片器材还在清单上，得在 Day 26 靠泊前收完。”",
+      "en": "\"Below decks is finally clear, so Marek has open hands tomorrow. The deck gear's still on the board, though—needs wrapping before Day 26.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-08"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_08_003",
+      "scene": "SS-D24-08",
+      "speaker": "Claire",
+      "zh": "“甲板腾清了，明天取东西能省不少劲。底舱剩下的维修明天到第三天了，一早得先排给 Marek。”",
+      "en": "\"Clearing the deck today will save us time tomorrow. The remaining repair hits day three in the morning, so Marek's spoken for first thing.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-08"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_08_004",
+      "scene": "SS-D24-08",
+      "speaker": "Claire",
+      "zh": "“明天 Marek 一早就得先顶剩下的维修，甲板整理也还没收尾，加上新到的事，明天人手会紧一些。”",
+      "en": "\"Marek has to take the remaining repair first thing tomorrow, deck gear's still open, and new work's coming onto the board. Tomorrow's going to be tight.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-08"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_08_005",
+      "scene": "SS-D24-08",
+      "speaker": "UI / Choice",
+      "zh": "去甲板看看傍晚的 Cape Wren",
+      "en": "Step out on deck for Cape Wren at dusk",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-08"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_08_006",
+      "scene": "SS-D24-08",
+      "speaker": "UI / Choice",
+      "zh": "先去餐厅歇一会儿，准备夜班交接",
+      "en": "Step into the mess before night-watch handover",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-08"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_09_001",
+      "scene": "SS-D24-09",
+      "speaker": "Narrator",
+      "zh": "灯塔从山坡侧面露出来。",
+      "en": "The lighthouse comes into view beyond the slope.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-09"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_09_002",
+      "scene": "SS-D24-09",
+      "speaker": "UI / Choice",
+      "zh": "观望并拍摄 Cape Wren 灯塔",
+      "en": "Watch & Photograph Cape Wren Lighthouse",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-09"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_09_003",
+      "scene": "SS-D24-09",
+      "speaker": "Sam",
+      "zh": "“现在能把塔和后面的坡分开了。要留一张吗？”",
+      "en": "\"The tower’s clear of the slope now. Shall we keep a picture?\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-09"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_09_004",
+      "scene": "SS-D24-09",
+      "speaker": "Narrator",
+      "zh": "他看了一眼手里那台拍立得相机，又看向岸线，没有伸手替你决定。",
+      "en": "He glances down at the instant camera, then back at the shore, leaving the call to you.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-09"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_09_005",
+      "scene": "SS-D24-09",
+      "speaker": "Sam",
+      "zh": "“拍的时候看着挺大，出来就这么一点。我得趁现在写上地点。”",
+      "en": "\"Looked big when I took it. Tiny on the print. I’d better write the place down now.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-09"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_09_006",
+      "scene": "SS-D24-09",
+      "speaker": "Sam",
+      "zh": "“没有新的了。餐厅那几张倒是够看一阵。”",
+      "en": "\"All out. The ones in the mess ought to hold us for a while, anyway.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-09"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_09_007",
+      "scene": "SS-D24-09",
+      "speaker": "UI / Choice",
+      "zh": "再看一会儿，不拍",
+      "en": "Watch a minute longer, skip the photo",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-09"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_09_008",
+      "scene": "SS-D24-09",
+      "speaker": "Sam",
+      "zh": "“也行。不是每个地方都得带走一张。”",
+      "en": "\"Fair enough. Don't have to take every place home in a pocket.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-09"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_09_009",
+      "scene": "SS-D24-09",
+      "speaker": "Sam",
+      "zh": "“货舱稳住了，傍晚站这儿看灯塔也不用老惦记底下的绑带。”",
+      "en": "\"With the hold braced, it's nice watching a lighthouse come up without thinking about straps down below.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-09"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_09_010",
+      "scene": "SS-D24-09",
+      "speaker": "Sam",
+      "zh": "“脑子里还在惦记楼下那个松动的支架，抬头却看着这么安静的一座灯塔。真奇妙，两件事居然能塞在同一天里。”",
+      "en": "\"Half my head's still down on that loose frame, and then you look up and there's a quiet lighthouse like that. Funny how both fit in the same day.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-09"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_09_011",
+      "scene": "SS-D24-09",
+      "speaker": "Sam",
+      "zh": "“楼下二号货舱还没正经查过，心里总悬着点。可站在甲板上看着岸边亮起来的灯，又觉得挺踏实的。”",
+      "en": "\"Still feels a bit unsettled not having formally checked Hold 2 yet—then the shore lights come on out here and everything slows down.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-09"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_09_012",
+      "scene": "SS-D24-09",
+      "speaker": "Narrator",
+      "zh": "暮色压了下来，Cormorant 仍在 Gull Cut 外侧待航。甲板上安静得很，只有餐厅舷窗透出一点暖光。",
+      "en": "Dusk settles while the Cormorant holds outside Gull Cut. The deck is quiet, with warm light spilling from the mess porthole.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-09"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_10_001",
+      "scene": "SS-D24-10",
+      "speaker": "Narrator",
+      "zh": "Cape Wren 的灯塔光束落在右舷后方，隔几秒扫过一次深色水面。驾驶台切回暗红夜灯，Jonas 接过舵轮。",
+      "en": "Cape Wren's light drops astern to starboard, sweeping across the dark water every few seconds. The bridge settles under red night lamps as Jonas steps up to the wheel.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-10"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_10_002",
+      "scene": "SS-D24-10",
+      "speaker": "Narrator",
+      "zh": "水道被夜色收紧，两岸黑影静静压在舷外。驾驶台切回暗红夜灯，Jonas 接过值守。",
+      "en": "Night closes in around the channel, dark shore shadows pressing close outside the glass. The bridge settles under red night lamps as Jonas takes the watch.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-10"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_01_001",
+      "scene": "SS-D25-01",
+      "speaker": "Narrator",
+      "zh": "Day 25。Gull Cut 已经落在船尾，Sherrard Sound 的岸线比昨天开阔了些，空气里带着潮湿的松木味。距离 Day 28 · 07:30 的交付目标只剩不到三天，今天的安排直接连着后段航程。",
+      "en": "Day 25. Gull Cut lies astern now, and Sherrard Sound widens slightly under damp pine-scented air. With less than three days left to the Day 28 · 07:30 delivery target, today's board feeds straight into the final run.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-01"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_01_005",
+      "scene": "SS-D25-01",
+      "speaker": "Narrator",
+      "zh": "Day 25。昨晚在 Gull Cut 外侧待航耗去了时间。船仍在等待合法通航窗口，今天的航程安排需要重新核对。",
+      "en": "Day 25. Holding outside Gull Cut overnight cost time. The ship is still awaiting a lawful passage window, and today’s run needs reassessing.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-01"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_01_002",
+      "scene": "SS-D25-01",
+      "speaker": "Claire",
+      "zh": "“航程现在按哪一版走，得和水量重新对一下。Sam 提过后舱有一批备用周转箱待洗；先核实用途和用水来源，能延期的再单列。”",
+      "en": "\"We need to match the latest passage estimate against our water. Sam mentioned a batch of spare transit boxes waiting to be washed. Check what they’re for and where the wash water comes from before putting anything on a deferral list.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-01"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_01_003",
+      "scene": "SS-D25-01",
+      "speaker": "Claire",
+      "zh": "“另外，近岸电台今早开始播最新一批地方通告。必要的航行通告驾驶台会照常收，但如果想把沿途作业点和地方信息理清，得专门派人盯一趟。”",
+      "en": "\"Also, coastal radio started airing the latest local notices. Essential navigation warnings still come through automatically, but if we want local work zones and callouts sorted cleanly, someone needs to sit on it.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-01"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_01_004",
+      "scene": "SS-D25-01",
+      "speaker": "Claire",
+      "zh": "“昨天甲板器材整理还没收完，剩下划出来的那片明天就到期了，别忘在板子上。”",
+      "en": "\"Yesterday's deck stowing isn't finished yet—the remaining zone hits its Day 26 deadline tomorrow, so keep it on your radar.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-01"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_02_001",
+      "scene": "SS-D25-02",
+      "speaker": "Sam",
+      "zh": "“照片里那道坡，比昨天看着小。”",
+      "en": "\"That slope looks smaller in the photo than it did yesterday.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-02"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_02_002",
+      "scene": "SS-D25-02",
+      "speaker": "UI / Choice",
+      "zh": "“站在船上看，是另一回事。”",
+      "en": "\"Always looks different from the rail.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-02"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_02_003",
+      "scene": "SS-D25-02",
+      "speaker": "UI / Choice",
+      "zh": "“至少这回地点写上了。”",
+      "en": "\"At least you wrote the place down this time.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-02"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_02_004",
+      "scene": "SS-D25-02",
+      "speaker": "Sam",
+      "zh": "“写了。免得过几天我们四个人说出四个地方。”",
+      "en": "\"Sure did. Saves the four of us from naming four different spots next week.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-02"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_02_005",
+      "scene": "SS-D25-02",
+      "speaker": "UI / Choice",
+      "zh": "只看照片，不说话。",
+      "en": "Just look at the print without saying anything.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-02"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_02_006",
+      "scene": "SS-D25-02",
+      "speaker": "Claire",
+      "zh": "“把 Cape Wren 贴在墙上，餐厅倒真有点像一路走过来的样子了。”",
+      "en": "\"Putting Cape Wren up there actually makes the mess feel like a real log of where we've been.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-02"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_02_009",
+      "scene": "SS-D25-02",
+      "speaker": "Narrator",
+      "zh": "软木板上安静地留着先前拍下的照片。",
+      "en": "Earlier prints sit quietly on the corkboard.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-02"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_02_007",
+      "scene": "SS-D25-02",
+      "speaker": "Narrator",
+      "zh": "门口架子上，昨天归位好的缆具和防水袋整整齐齐贴着标签，顺手就能拿取，再也不用翻找。",
+      "en": "On the doorway rack, yesterday's coiled lines and dry bags hang cleanly under fresh labels, right within easy reach.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-02"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_02_008",
+      "scene": "SS-D25-02",
+      "speaker": "UI / Choice",
+      "zh": "清晨水道薄雾",
+      "en": "Morning Channel Mist",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-02"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_03_001",
+      "scene": "SS-D25-03",
+      "speaker": "UI / Task Card Title",
+      "zh": "甲板整理收尾（25-C3 · Day 26 到期）",
+      "en": "Deck Gear Stowing Wrap-Up (25-C3 · Due Day 26)",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-03"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_03_002",
+      "scene": "SS-D25-03",
+      "speaker": "UI / Task Card Body",
+      "zh": "继续清理昨天标出的剩余甲板范围，完成收纳、固定与取用安排。",
+      "en": "Finish clearing, lashing, and marking the remaining deck scope left over from yesterday.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-03"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_03_003",
+      "scene": "SS-D25-03",
+      "speaker": "UI / Task Card Title",
+      "zh": "淡水储量与剩余航程安排（25-C4 · Day 27 到期）",
+      "en": "Freshwater Reserves & Passage Plan (25-C4 · Due Day 27)",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-03"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_03_004",
+      "scene": "SS-D25-03",
+      "speaker": "UI / Task Card Body",
+      "zh": "核实船上可用淡水储量、近期消耗与剩余航程需求，形成有依据的可执行用水安排。",
+      "en": "Verify usable freshwater reserves, recent consumption, and remaining passage needs to produce an actionable plan.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-03"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_03_005",
+      "scene": "SS-D25-03",
+      "speaker": "UI / Task Card Title",
+      "zh": "近岸电台最新通告（25-D1 · 仅今日）",
+      "en": "Latest Coastal Radio Notices (25-D1 · Today Only)",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-03"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_03_006",
+      "scene": "SS-D25-03",
+      "speaker": "UI / Task Card Body",
+      "zh": "接收并整理地方近岸电台通告，核对发布时间、适用区域与地方作业称呼。未派遣时必要航行通告仍照常接收。",
+      "en": "Monitor and sort local coastal radio notices, checking timestamps, active zones, and local work names. Essential safety notices are still received if unassigned.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-03"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_03_007",
+      "scene": "SS-D25-03",
+      "speaker": "UI / Task Card Title",
+      "zh": "沿途作业点资料整理（25-O1 · 运营候选）",
+      "en": "Route Work-Zone Notes Compilation (25-O1 · Operational Candidate)",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-03"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_03_008",
+      "scene": "SS-D25-03",
+      "speaker": "UI / Task Card Body",
+      "zh": "派工前已取得的沿途资料分散在不同记录里，需汇总并对照位置、时段与有效性形成参考。",
+      "en": "Existing route activity notes are scattered across several sheets. Consolidate positions, hours, and validity into a single reference.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-03"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_03_009",
+      "scene": "SS-D25-03",
+      "speaker": "UI / Task Card Title",
+      "zh": "物资取用记录核对（25-O2 · 运营候选）",
+      "en": "Supply Access Ledger Sync (25-O2 · Operational Candidate)",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-03"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_03_010",
+      "scene": "SS-D25-03",
+      "speaker": "UI / Task Card Body",
+      "zh": "甲板器材位置已调整但正式台账尚未同步，需对照新位置核清数量并更新记录。",
+      "en": "Gear locations shifted after stowing, but the formal ledger isn't synced yet. Check new positions and update counts.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-03"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_03_011",
+      "scene": "SS-D25-03",
+      "speaker": "UI / Task Card Title",
+      "zh": "货物附件与标签整理（25-O3 · 运营候选）",
+      "en": "Cargo Accessories & Tagging (25-O3 · Operational Candidate)",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-03"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_03_012",
+      "scene": "SS-D25-03",
+      "speaker": "UI / Task Card Body",
+      "zh": "现有记录显示仍有货物附件对应或标签工作未完，需核对归属并补齐存放记录，不打开仪器箱。",
+      "en": "Records show remaining loose cargo accessories and outer tags that need matching and logging—without opening instrument crates.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-03"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_03_013",
+      "scene": "SS-D25-03",
+      "speaker": "UI / Task Card Title",
+      "zh": "备用维修物资定位（25-O4 · 运营候选）",
+      "en": "Technical Spare Supplies Locator (25-O4 · Operational Candidate)",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-03"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_03_014",
+      "scene": "SS-D25-03",
+      "speaker": "UI / Task Card Body",
+      "zh": "仍有真实未完维修的偏技术规格备件待核对，需定位清点并区分可用与待确认项。",
+      "en": "Open technical maintenance still requires verifying specific spare specs, separating confirmed usable parts from unverified stock.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-03"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_04_001",
+      "scene": "SS-D25-04",
+      "speaker": "Marek (Intercom)",
+      "zh": "“二号货舱正在按步走，船长。打完横撑再把记录核一遍，签结前先不算完。”",
+      "en": "\"Working through Hold 2 step by step, Captain. Once the cross-brace is tight I'll double-check the sheet—nothing's signed until it's done.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-04"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_04_002",
+      "scene": "SS-D25-04",
+      "speaker": "Marek (Intercom)",
+      "zh": "“滤网先前已经清过，今天专门盯冷却水流读数。等整段跑稳了我再上来签字。”",
+      "en": "\"Filter was already cleared earlier, so I'm straight on the cooling-flow gauges. I'll come up to sign once the readings hold.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-04"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_04_003",
+      "scene": "SS-D25-04",
+      "speaker": "Marek (Intercom)",
+      "zh": "“滤网刚清完在复装，马上接水流测试。两步都跑完才给你签结。”",
+      "en": "\"Filter's clear and going back together now; cooling-flow check next. I'll sign off once both stages are through.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-04"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_04_006",
+      "scene": "SS-D25-04",
+      "speaker": "Marek (Intercom)",
+      "zh": "“滤网还在清理复装中，随后接冷却水流测试。等两步都跑完再签结。”",
+      "en": "\"Filter cleaning and reassembly are still underway—cooling-flow check follows right after. I'll sign once both stages are through.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-04"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_04_004",
+      "scene": "SS-D25-04",
+      "speaker": "Narrator",
+      "zh": "海图桌一角摊开了储量读数、近期消耗单和航程表，纸角压着一个水杯留下的浅圆印，核对还在进行中。",
+      "en": "Reserve gauge logs, consumption sheets, and passage tables spread across one corner of the chart table, a faint mug ring marking the paper edge as the numbers come together.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-04"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_04_005",
+      "scene": "SS-D25-04",
+      "speaker": "Narrator",
+      "zh": "听筒里断断续续传来地方地名、作业时段和呼号，笔尖在记录本上沙沙划过。",
+      "en": "Local place names, work hours, and call signs drift intermittently from the handset while a pen scratches steadily across the pad.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-04"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_05_029",
+      "scene": "SS-D25-05",
+      "speaker": "Marek",
+      "zh": "“之前清好的滤网不用再拆。今天我把冷却水流核查完、把整项签结了，船长。明天不用再挂着这活了。”",
+      "en": "\"The filter was already cleared earlier, so no need to pull it again. I finished the cooling-flow check and signed the whole job off, Captain. Won't be hanging over us tomorrow.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_05_001",
+      "scene": "SS-D25-05",
+      "speaker": "Sam",
+      "zh": "“昨天剩下的那片也清利索了。常用器材都在顺手的位置，甲板通道和系泊区全腾出来了。”",
+      "en": "\"Cleared the rest of yesterday's section. Everyday gear's right within reach and the working lanes are wide open.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_05_002",
+      "scene": "SS-D25-05",
+      "speaker": "Marek",
+      "zh": "“剩下的器材全上绳固定好了，工作区留得够宽。明天靠泊准备不会绊手绊脚。”",
+      "en": "\"Everything left is lashed down tight with plenty of working room. Won't be tripping over stray crates during arrival prep.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_05_003",
+      "scene": "SS-D25-05",
+      "speaker": "Narrator",
+      "zh": "你按优先级把昨天留下的剩余范围收尾固定，顺手更新了甲板存放清单。",
+      "en": "You finish stowing and lashing the leftover zone by priority and update the deck list.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_05_004",
+      "scene": "SS-D25-05",
+      "speaker": "Claire",
+      "zh": "“照着昨天的遗留清单逐件补齐贴号了。整片范围现在都对得上账。”",
+      "en": "\"Worked straight down yesterday's remaining list, tagged and logged every piece. Everything matches the sheet now.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_05_005",
+      "scene": "SS-D25-05",
+      "speaker": "Narrator",
+      "zh": "剩余甲板整理范围继续保留进度，将于明天 Day 26 到期。",
+      "en": "Progress on the remaining deck section is saved; the task reaches its Day 26 deadline tomorrow.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_05_030",
+      "scene": "SS-D25-05",
+      "speaker": "Narrator",
+      "zh": "今日未安排淡水储量与剩余航程核对，该项保持未完成状态（Day 27 到期）。",
+      "en": "No one was assigned to reconcile freshwater reserves today; the task remains open (Due Day 27).",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_05_022",
+      "scene": "SS-D25-05",
+      "speaker": "Narrator",
+      "zh": "桌上的记录仍缺关键核对项。你把已经查清的读数与缺口一并留存，暂不签发完整方案，明天继续补齐（Day 27 到期）。",
+      "en": "Key verification figures are still missing from the table. You log what's confirmed alongside the gaps and hold off signing a complete plan; work carries forward (Due Day 27).",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_05_006",
+      "scene": "SS-D25-05",
+      "speaker": "Narrator",
+      "zh": "你把实际储量读数与现有航程资料并排放开，逐项划去重复计算的部分。桌上已经摆出有依据的核对结果，只差把执行方案定下来。",
+      "en": "You lay the tank gauges beside the passage tables and cross out the double-counted entries one by one. The verified figures are ready—all that remains is signing off the operating plan.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_05_007",
+      "scene": "SS-D25-05",
+      "speaker": "Sam",
+      "zh": "“我把用途分开记了。那批备用周转箱的用途和清洗计划也核过，能不能延后看这张单子。”",
+      "en": "\"I separated the uses. The spare boxes and their cleaning plan have been checked too. The sheet shows whether they can wait.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_05_008",
+      "scene": "SS-D25-05",
+      "speaker": "Marek",
+      "zh": "“水舱读数和用水记录核过了。实测值和航程估算分开写，免得混在一起。”",
+      "en": "\"Tank readings and usage records are checked. Measured values go in one column and passage estimates in another.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_05_009",
+      "scene": "SS-D25-05",
+      "speaker": "Claire",
+      "zh": "“清洁这笔预算重复加了。我找到原单，已经改过，这张才是核对后的。”",
+      "en": "\"The cleaning allowance was counted twice. I found the original sheet and corrected it. This is the checked version.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_05_010",
+      "scene": "SS-D25-05",
+      "speaker": "Narrator",
+      "zh": "她在旧稿上划了一道清晰的标记，没有把它塞到新稿下面假装没有发生。",
+      "en": "She draws a clean revision mark across the old draft rather than slipping it out of sight beneath the new one.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_05_011",
+      "scene": "SS-D25-05",
+      "speaker": "UI / Info Card",
+      "zh": "已确认可用储量：{{waterConfirmedReserve}} | 已核对近期消耗：{{waterRecentUsage}} | 剩余航程估算依据：{{waterPassageBasis}} | 需重新核对的触发条件：{{waterRecheckTriggers}}",
+      "en": "Confirmed Reserve: {{waterConfirmedReserve}} | Recent Consumption: {{waterRecentUsage}} | Passage Basis: {{waterPassageBasis}} | Recheck Triggers: {{waterRecheckTriggers}}",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [
+        "waterConfirmedReserve",
+        "waterPassageBasis",
+        "waterRecentUsage",
+        "waterRecheckTriggers"
+      ],
+      "scenes": [
+        "SS-D25-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_05_031",
+      "scene": "SS-D25-05",
+      "speaker": "Narrator",
+      "zh": "核对结果显示当前仅有一项可执行方案：{{waterSinglePlanSummary}}。",
+      "en": "Verification supports one workable operating plan: {{waterSinglePlanSummary}}.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [
+        "waterSinglePlanSummary"
+      ],
+      "scenes": [
+        "SS-D25-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_05_032",
+      "scene": "SS-D25-05",
+      "speaker": "UI / Choice",
+      "zh": "确认该用水安排并签结归档",
+      "en": "Confirm this freshwater plan and sign off",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_05_012",
+      "scene": "SS-D25-05",
+      "speaker": "UI / Choice",
+      "zh": "保持原安排，按写明的条件复核。",
+      "en": "Keep the original plan and review when the listed conditions change.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_05_013",
+      "scene": "SS-D25-05",
+      "speaker": "Sam",
+      "zh": "“那就把用途写清楚。大家知道按什么用，比只说一句‘省着点’有用。”",
+      "en": "\"Then let's write out the actual uses. People follow a clear sheet better than a vague 'go easy on the tap.'\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_05_014",
+      "scene": "SS-D25-05",
+      "speaker": "Marek",
+      "zh": "“行。条件变了就重算，不拿今天这张单子一直硬套到最后。”",
+      "en": "\"Works for me. If conditions shift, we recalculate—no pretending today's sheet is carved in stone.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_05_015",
+      "scene": "SS-D25-05",
+      "speaker": "Claire",
+      "zh": "“我会把需要重新核对的条件清清楚楚写在结尾。”",
+      "en": "\"I'll list the exact recheck triggers cleanly at the bottom.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_05_016",
+      "scene": "SS-D25-05",
+      "speaker": "Narrator",
+      "zh": "你把正常用水安排与复核条件一并落进日志。",
+      "en": "You enter the normal plan and its recheck triggers into the log together.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_05_017",
+      "scene": "SS-D25-05",
+      "speaker": "UI / Choice",
+      "zh": "这批备用周转箱清洗延后，标好待办。",
+      "en": "Defer this batch of spare-box cleaning and mark it as outstanding.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_05_018",
+      "scene": "SS-D25-05",
+      "speaker": "Sam",
+      "zh": "“行。箱子单放着，别当成已经洗好的备用箱。交接时把待办带过去。”",
+      "en": "\"All right. Keep the boxes separate; don’t count them as clean spares. Carry the job into the handover.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_05_019",
+      "scene": "SS-D25-05",
+      "speaker": "Marek",
+      "zh": "“只推迟这一批箱子。必要的饮用、卫生和安全用水照旧。”",
+      "en": "\"Just defer this batch. Essential drinking, hygiene and safety uses stay as planned.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_05_020",
+      "scene": "SS-D25-05",
+      "speaker": "Claire",
+      "zh": "“我把暂缓范围和之后重新放开的触发条件分开记好。”",
+      "en": "\"I'll keep the deferred list and the conditions for lifting it in two separate columns.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_05_021",
+      "scene": "SS-D25-05",
+      "speaker": "Narrator",
+      "zh": "你在安排旁写清了暂缓范围，没有把它扩大成笼统禁令。",
+      "en": "You note the exact deferrals beside the plan without turning it into a blanket restriction.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_05_023",
+      "scene": "SS-D25-05",
+      "speaker": "Sam",
+      "zh": "“电台上说的是‘旧棚屋’。我对了船上的地方资料，就是北岸作业点。不是新地点。”",
+      "en": "\"They called it the Old Shed on the radio. Our local notes match it to the North Shore work site. It’s not a new site.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_05_024",
+      "scene": "SS-D25-05",
+      "speaker": "Narrator",
+      "zh": "他在原称呼旁注上正式海图名，没有删掉广播里的原话。",
+      "en": "He writes the chart name beside the local callout without erasing the original phrasing.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_05_025",
+      "scene": "SS-D25-05",
+      "speaker": "Claire",
+      "zh": "“原通告到15:00；10:40收到的更新改到17:00。我留了原文，摘要按最新记录写。”",
+      "en": "\"The original notice ran until 15:00. The 10:40 update extends it to 17:00. I kept the original and used the latest record in the summary.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_05_026",
+      "scene": "SS-D25-05",
+      "speaker": "Marek",
+      "zh": "“收到的记录里，跟本船有关的时段和作业范围都摘出来了。其他信息没展开。”",
+      "en": "\"I pulled the relevant working hours and scope from the records we actually received. Kept the rest brief.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_05_027",
+      "scene": "SS-D25-05",
+      "speaker": "Narrator",
+      "zh": "你发现摘要仍沿用15:00的旧时段，将它改为10:40更新中的17:00，保留原始记录。",
+      "en": "You find the summary still uses the original 15:00 cutoff. You replace it with 17:00 from the 10:40 update, retaining the original record.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_05_028",
+      "scene": "SS-D25-05",
+      "speaker": "Narrator",
+      "zh": "今天没有专人整理近岸地方通告，不生成额外地方线索；必要航行安全通告仍按常规流程正常接收。",
+      "en": "No one was assigned to sort local coastal broadcasts today, so no extra local clues are logged; mandatory navigation safety warnings continue arriving normally.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_OP_D25_O1_INTRO",
+      "scene": "SS-D25-06",
+      "speaker": "Narrator",
+      "zh": "派工前散落在多份记录里的沿途作业点信息需要汇总对照，绝不预支今天尚未完成的电台结果。",
+      "en": "Route activity notes gathered before dispatch are scattered across separate logs and need consolidating—without prematurely pulling in today's unfinished radio results.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_OP_D25_O1_CLA",
+      "scene": "SS-D25-06",
+      "speaker": "Claire",
+      "zh": "“来源、时段和适用海域全对清了，拿来做参考不会串台。”",
+      "en": "\"Sources, hours, and active boundaries are all reconciled—no risk of mixing up stretches.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_OP_D25_O1_SAM",
+      "scene": "SS-D25-06",
+      "speaker": "Sam",
+      "zh": "“把地方作业习惯和潮汐时段合在一起看，哪儿什么点有人忙活一下就清楚了。”",
+      "en": "\"Put the local work habits next to the tide windows—makes it clear at a glance who's actually out there and when.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_OP_D25_O1_CAP",
+      "scene": "SS-D25-06",
+      "speaker": "Narrator",
+      "zh": "你把紧贴本船航线的几处作业点择出来汇成一页，其余沿岸背景没多铺陈。",
+      "en": "You pull the work zones closest to the Cormorant's track onto one reference page, skipping broader shore context.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_OP_D25_O1_MAR",
+      "scene": "SS-D25-06",
+      "speaker": "Marek",
+      "zh": "“有操作限制和净空要求的地方我都标红了，其余资料记的比较简略。”",
+      "en": "\"Red-flagged every clearance limit and handling restriction. Kept the rest of the notes short.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_OP_D25_O2_INTRO",
+      "scene": "SS-D25-06",
+      "speaker": "Narrator",
+      "zh": "甲板器材挪了新位置，正式台账还没跟上，需要核对数量与实际取用点。",
+      "en": "Deck gear moved during stowing, and the formal supply ledger needs bringing in line with the new racks.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_OP_D25_O2_CLA",
+      "scene": "SS-D25-06",
+      "speaker": "Claire",
+      "zh": "“实际位置、数量和台账现在全对上了。昨天已经同步过的那几栏没重做。”",
+      "en": "\"Actual positions, counts, and ledger entries match down the line. Skipped repeating the rows already synced yesterday.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_OP_D25_O2_SAM",
+      "scene": "SS-D25-06",
+      "speaker": "Sam",
+      "zh": "“按大家平时真会怎么拿东西顺手改了台账，翻开一眼就能找到。”",
+      "en": "\"Reordered the ledger around how people actually pull gear on shift—one glance and you know where to walk.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_OP_D25_O2_CAP",
+      "scene": "SS-D25-06",
+      "speaker": "Narrator",
+      "zh": "你把变动最大的几项主器材位置和数量更新进了台账，细节留待后续补充。",
+      "en": "You update the main gear positions and counts in the ledger, leaving minor items for later.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_OP_D25_O2_MAR",
+      "scene": "SS-D25-06",
+      "speaker": "Marek",
+      "zh": "“工具和维修器材对应的台账全对准了，非技术类的日用物资我只顺手勾了一下。”",
+      "en": "\"Tools and repair gear are matched accurately on the books; just ticked off the general supplies.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_OP_D25_O3_INTRO",
+      "scene": "SS-D25-06",
+      "speaker": "Narrator",
+      "zh": "清单里仍有部分货物附件与外箱标签未完全对应，需补齐归属记录，不拆开科研仪器箱。",
+      "en": "Manifests still show unmatched cargo accessories and outer tags that need reconciling—without opening the instrument crates.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_OP_D25_O3_CLA",
+      "scene": "SS-D25-06",
+      "speaker": "Claire",
+      "zh": "“附件、标签和货箱编号逐项对上了。仪器内部情况保持未开箱记录。”",
+      "en": "\"Every accessory, tag, and crate number is paired cleanly. Instrument interiors remain logged as unopened.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_OP_D25_O3_SAM",
+      "scene": "SS-D25-06",
+      "speaker": "Sam",
+      "zh": "“按卸货和用途把附件归了位，还写清了取用顺序，靠岸卸货时省得抓瞎。”",
+      "en": "\"Grouped the accessories by unloading order and purpose so nobody's scrambling at the pier.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_OP_D25_O3_CAP",
+      "scene": "SS-D25-06",
+      "speaker": "Narrator",
+      "zh": "你按卸货优先级把要紧的附件和标签归了类，关联说明写得比较紧凑。",
+      "en": "You sort the high-priority accessories and tags first, keeping cross-reference notes brief.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_OP_D25_O3_MAR",
+      "scene": "SS-D25-06",
+      "speaker": "Marek",
+      "zh": "“带接口和支架的技术附件我都核准归箱了，普通打包件归类粗了点。”",
+      "en": "\"Matched all the mounting brackets and technical fittings to their crates; grouped the plain packing gear roughly.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_OP_D25_O4_INTRO",
+      "scene": "SS-D25-06",
+      "speaker": "Narrator",
+      "zh": "针对仍未解决的维修需求，还有一批偏技术规格的备件需要核清可用与待确认项。",
+      "en": "Open maintenance still calls for verifying technical-grade spares and separating confirmed stock from unverified parts.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_OP_D25_O4_CLA",
+      "scene": "SS-D25-06",
+      "speaker": "Claire",
+      "zh": "“按清单逐条核对了标记和实际存放格，缺的规格也单独列出来了。”",
+      "en": "\"Checked markings against actual shelf bins down the list and flagged the missing specs separately.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_OP_D25_O4_MAR",
+      "scene": "SS-D25-06",
+      "speaker": "Marek",
+      "zh": "“尺寸、耐压等级和维修需求全对上号了，能直接顶用的放最前面，待确认的单独隔开。”",
+      "en": "\"Matched sizes and pressure ratings to the open jobs—ready-to-use stock is up front, unverified parts set aside.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_OP_D25_O4_SAM",
+      "scene": "SS-D25-06",
+      "speaker": "Sam",
+      "zh": "“箱子和工具都搬到顺手的位置准备好了，有两件技术规格我没把握，留着标了待确认。”",
+      "en": "\"Staged the boxes and tools within easy reach; left two technical specs flagged for verification rather than guessing.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_OP_D25_O4_CAP",
+      "scene": "SS-D25-06",
+      "speaker": "Narrator",
+      "zh": "你把清单上的主要备件位置找齐标出，详细技术参数留待开工核验。",
+      "en": "You locate and mark the primary spares on the list, leaving detailed spec checks for when tools come out.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_REC_R1_001",
+      "scene": "SS-D25-06",
+      "speaker": "Narrator",
+      "zh": "收班后的餐厅里，{{recoveryExecutor}} 和 {{recoveryPartner}} 把话落回那件事：{{incidentSummary}}。",
+      "en": "After shift in the mess, {{recoveryExecutor}} and {{recoveryPartner}} return to what happened: {{incidentSummary}}.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [
+        "incidentSummary",
+        "recoveryExecutor",
+        "recoveryPartner"
+      ],
+      "scenes": [
+        "SS-D25-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_REC_R1_002",
+      "scene": "SS-D25-06",
+      "speaker": "{{recoveryPartner}}",
+      "zh": "“我想把当时的情况说清楚。”",
+      "en": "\"I’d like to clear up what happened.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-06"
+      ],
+      "speakerPlaceholders": [
+        "recoveryPartner"
+      ]
+    },
+    {
+      "id": "NL_SS_REC_R1_003",
+      "scene": "SS-D25-06",
+      "speaker": "Narrator",
+      "zh": "两人对照当时的记录，把仍有分歧的地方说清楚，并确认下一步的做法。",
+      "en": "They compare the record of what happened, clarify what remains disputed, and agree on the next step.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_REC_R1_004",
+      "scene": "SS-D25-06",
+      "speaker": "{{recoveryPartner}}",
+      "zh": "“好。后面的活照常往下走。”",
+      "en": "\"All right. Let’s get back to the work.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-06"
+      ],
+      "speakerPlaceholders": [
+        "recoveryPartner"
+      ]
+    },
+    {
+      "id": "NL_SS_REC_R2_001",
+      "scene": "SS-D25-06",
+      "speaker": "Narrator",
+      "zh": "趁着交班后的空档，{{recoveryExecutor}} 找来 {{involvedActorA}} 与 {{involvedActorB}}，在海图桌旁把先前的争执摊开重看：{{incidentSummary}}。",
+      "en": "During a quiet gap after shift change, {{recoveryExecutor}} brings {{involvedActorA}} and {{involvedActorB}} to the chart table to revisit the friction directly: {{incidentSummary}}.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [
+        "incidentSummary",
+        "involvedActorA",
+        "involvedActorB",
+        "recoveryExecutor"
+      ],
+      "scenes": [
+        "SS-D25-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_REC_R2_002",
+      "scene": "SS-D25-06",
+      "speaker": "{{recoveryExecutor}}",
+      "zh": "“先别急着辩对错。当时各自盯着的是哪一块，又以为对方在否定什么？”",
+      "en": "\"Hold off on who was right. Tell me what each of you was watching for—and what you thought the other one was brushing off.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-06"
+      ],
+      "speakerPlaceholders": [
+        "recoveryExecutor"
+      ]
+    },
+    {
+      "id": "NL_SS_REC_R2_003",
+      "scene": "SS-D25-06",
+      "speaker": "Narrator",
+      "zh": "他们对照当时的记录，分别说明自己的判断和需要澄清的地方，并确认下一步的做法。",
+      "en": "They compare the record, explain their respective judgments, clarify the disagreement, and agree on the next step.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_REC_R2_004",
+      "scene": "SS-D25-06",
+      "speaker": "{{involvedActorA}}",
+      "zh": "“早这么说清就省事多了。下回遇上类似的事，先把各自的前提对一遍。”",
+      "en": "\"Would've saved us both a headache if we'd laid that out earlier. Next time we check assumptions before pushing back.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-06"
+      ],
+      "speakerPlaceholders": [
+        "involvedActorA"
+      ]
+    },
+    {
+      "id": "NL_SS_D25_07_001",
+      "scene": "SS-D25-07",
+      "speaker": "Sam",
+      "zh": "“昨天在 Cape Wren 那会儿聊起相机，这盒相纸现在还剩 {{sharedFilmRemaining}} 张，够留给北光站了。”",
+      "en": "\"Like we said out by Cape Wren yesterday, we still have {{sharedFilmRemaining}} sheets left—plenty to save for Northlight.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [
+        "sharedFilmRemaining"
+      ],
+      "scenes": [
+        "SS-D25-07"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_07_002",
+      "scene": "SS-D25-07",
+      "speaker": "Sam",
+      "zh": "“昨天在灯塔边还说挑着拍，现在就剩 {{sharedFilmRemaining}} 张相纸了，最后得留一张给北光站。”",
+      "en": "\"Yesterday by the lighthouse we said we'd pick our shots—down to {{sharedFilmRemaining}} sheets now. Better keep at least one for Northlight.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [
+        "sharedFilmRemaining"
+      ],
+      "scenes": [
+        "SS-D25-07"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_07_003",
+      "scene": "SS-D25-07",
+      "speaker": "Sam",
+      "zh": "“记得昨天在 Cape Wren 聊相纸吗？现在真就只剩最后一张了，留着拍北光站吧。”",
+      "en": "\"Remember talking film by Cape Wren yesterday? Down to the very last sheet now—let's save it for Northlight.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-07"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_07_004",
+      "scene": "SS-D25-07",
+      "speaker": "Narrator",
+      "zh": "Marek 结束工作后经过餐厅，把红保温杯稳稳放在桌上，拉出椅子坐下。",
+      "en": "Marek comes through the mess after shift, sets his red thermos squarely on the table, and pulls out a chair.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-07"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_07_005",
+      "scene": "SS-D25-07",
+      "speaker": "Marek",
+      "zh": "“今天没留半截维修。”",
+      "en": "\"No half-finished repair left on the books tonight.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-07"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_07_006",
+      "scene": "SS-D25-07",
+      "speaker": "Narrator",
+      "zh": "Marek 擦干手从餐厅门口经过，手里拎着红保温杯，神色平静。",
+      "en": "Marek pauses by the mess doorway, wiping his hands dry with his red thermos tucked under one arm, matter-of-fact.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-07"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_07_007",
+      "scene": "SS-D25-07",
+      "speaker": "Marek",
+      "zh": "“今天这项做完了。下一项还在日志上，明天接着来。”",
+      "en": "\"Today's job is done. The next one's still in the log—I'll pick it up tomorrow.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-07"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_07_010",
+      "scene": "SS-D25-07",
+      "speaker": "Narrator",
+      "zh": "Marek 端着红保温杯经过餐厅，神色沉稳：“今天的进度都记在日志里了，没签结的部分明天接着收。”",
+      "en": "Marek passes through the mess with his red thermos, steady and matter-of-fact: \"Today's progress is in the log. Whatever wasn't signed off stays open for tomorrow.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-07"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_07_008",
+      "scene": "SS-D25-07",
+      "speaker": "Narrator",
+      "zh": "过道角落的备用缆扣和防水灯都挂在腾出来的钩子上，随手就能取下，不必翻箱倒柜。",
+      "en": "Spare line clips and waterproof lamps hang neatly on the cleared companionway hooks, ready to grab without digging through crates.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-07"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_07_009",
+      "scene": "SS-D25-07",
+      "speaker": "Jonas",
+      "zh": "“同一段岸线，白天看全是山坡和树，到了夜里就只剩水声和几处零星灯火。你早点歇着吧，船长。”",
+      "en": "\"Same coastline—all trees and rock in daylight, then after dark it's just water noise and a couple of scattered lights. Get some sleep, Captain.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-07"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_08_001",
+      "scene": "SS-D25-08",
+      "speaker": "Captain's Log",
+      "zh": "Day 25 · 夜间 · Sherrard Sound — 水道趋于宽阔，两岸暗影平稳向船尾退去。Cormorant 保持向北航向，距离 Day 28 · 07:30 交付目标还有最后两天多。",
+      "en": "Day 25 · Night · Sherrard Sound — The channel widens as dark shore shadows slide steadily astern. The Cormorant holds her northerly heading with just over two days remaining to the Day 28 · 07:30 delivery target.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-08"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_08_002",
+      "scene": "SS-D25-08",
+      "speaker": "Captain's Log",
+      "zh": "底舱维修：{{d25WorkSummary}}",
+      "en": "Below-Decks Maintenance: {{d25WorkSummary}}",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [
+        "d25WorkSummary"
+      ],
+      "scenes": [
+        "SS-D25-08"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_08_003",
+      "scene": "SS-D25-08",
+      "speaker": "Captain's Log",
+      "zh": "甲板整理：{{d25DeckSummary}}",
+      "en": "Deck Gear Stowing: {{d25DeckSummary}}",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [
+        "d25DeckSummary"
+      ],
+      "scenes": [
+        "SS-D25-08"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_08_004",
+      "scene": "SS-D25-08",
+      "speaker": "Captain's Log",
+      "zh": "淡水安排：{{d25WaterSummary}}",
+      "en": "Freshwater Plan: {{d25WaterSummary}}",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [
+        "d25WaterSummary"
+      ],
+      "scenes": [
+        "SS-D25-08"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_08_005",
+      "scene": "SS-D25-08",
+      "speaker": "Captain's Log",
+      "zh": "近岸电台与沿途记录：{{d25RadioSummary}}",
+      "en": "Coastal Radio & Route Notes: {{d25RadioSummary}}",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [
+        "d25RadioSummary"
+      ],
+      "scenes": [
+        "SS-D25-08"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_08_006",
+      "scene": "SS-D25-08",
+      "speaker": "Captain's Log",
+      "zh": "Gull Cut 航迹：{{d25GullCutSummary}}",
+      "en": "Gull Cut Transit: {{d25GullCutSummary}}",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [
+        "d25GullCutSummary"
+      ],
+      "scenes": [
+        "SS-D25-08"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_08_007",
+      "scene": "SS-D25-08",
+      "speaker": "Captain's Log",
+      "zh": "{{queuedCoreName}} 已进入逾期队列并带入 Day 26，须优先处理并承担后续运营影响。",
+      "en": "{{queuedCoreName}} enters the overdue queue carrying into Day 26 and must be prioritized with downstream operational consequences.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [
+        "queuedCoreName"
+      ],
+      "scenes": [
+        "SS-D25-08"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_08_008",
+      "scene": "SS-D25-08",
+      "speaker": "Captain's Log",
+      "zh": "甲板器材整理将于明天 Day 26 到期，须完成剩余范围。",
+      "en": "Non-essential deck gear stowing hits its Day 26 deadline tomorrow; finish the remaining scope.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-08"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_08_009",
+      "scene": "SS-D25-08",
+      "speaker": "Captain's Log",
+      "zh": "淡水储量与剩余航程安排尚未齐备，须在 Day 27 到期前补全。",
+      "en": "Freshwater reserve and passage plan remains incomplete; finish before the Day 27 deadline.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-08"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_08_010",
+      "scene": "SS-D25-08",
+      "speaker": "Captain's Log",
+      "zh": "船上仍有未收尾的人际或受挫记录留在待处理队列，可在后续合适时机安排沟通。",
+      "en": "Open crew recovery item(s) remain in the ledger for follow-up when a shift allows.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-08"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_08_011",
+      "scene": "SS-D25-08",
+      "speaker": "Captain's Log",
+      "zh": "前两天的核心工作都已签结归档，明天可以轻装进入最后一段近岸航程。",
+      "en": "Current core jobs are signed off and filed; the ship enters the final coastal stretch with a clean board.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-08"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_03_015",
+      "scene": "SS-D24-03",
+      "speaker": "Narrator",
+      "zh": "软木板上只有几枚空图钉和一张旧航线备忘条。",
+      "en": "A few empty pushpins and an old routing note sit on the corkboard.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-03"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_02_010",
+      "scene": "SS-D25-02",
+      "speaker": "Narrator",
+      "zh": "软木板上只有几枚空图钉和一张旧航线备忘条。",
+      "en": "A few empty pushpins and an old routing note sit on the corkboard.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-02"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_09_013",
+      "scene": "SS-D24-09",
+      "speaker": "Narrator",
+      "zh": "船已经通过 Gull Cut。现在不具备灯塔观景条件，你可以去餐厅休息。",
+      "en": "Gull Cut is astern. The lighthouse is not available to view now; you can take a break in the mess.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D24-09"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_07_011",
+      "scene": "SS-D25-07",
+      "speaker": "Jonas",
+      "zh": "“Marek 的红杯子倒是一直跟着他。活忙完了，才有空喝口热的。”",
+      "en": "\"That red mug of Marek’s goes wherever he does. A hot drink has to wait until the work’s done.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-07"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_07_012",
+      "scene": "SS-D25-07",
+      "speaker": "Jonas",
+      "zh": "“今天底舱没那么多旧活压着了。希望他能喝上口热茶。”",
+      "en": "\"Not as much old work hanging over the engine room today. Hope he gets a hot cup of tea.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-07"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_REC_R2_005",
+      "scene": "SS-D25-06",
+      "speaker": "Narrator",
+      "zh": "收班后，{{recoveryExecutor}} 找到 {{recoveryPartner}}，提起先前的分歧：{{incidentSummary}}。",
+      "en": "After shift, {{recoveryExecutor}} finds {{recoveryPartner}} and brings up their earlier disagreement: {{incidentSummary}}.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [
+        "incidentSummary",
+        "recoveryExecutor",
+        "recoveryPartner"
+      ],
+      "scenes": [
+        "SS-D25-06"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_REC_R2_006",
+      "scene": "SS-D25-06",
+      "speaker": "{{recoveryExecutor}}",
+      "zh": "“我想听听你当时是怎么判断的，也把我那边的情况说清楚。”",
+      "en": "\"I’d like to hear how you saw it, and explain what was happening on my side.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-06"
+      ],
+      "speakerPlaceholders": [
+        "recoveryExecutor"
+      ]
+    },
+    {
+      "id": "NL_SS_D25_01_006",
+      "scene": "SS-D25-01",
+      "speaker": "UI / Info Card",
+      "zh": "当前通航条件：{{gullCutConfirmedConditions}}。仍未确认：{{gullCutUnknowns}}。",
+      "en": "Current passage conditions: {{gullCutConfirmedConditions}}. Still unconfirmed: {{gullCutUnknowns}}.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [
+        "gullCutConfirmedConditions",
+        "gullCutUnknowns"
+      ],
+      "scenes": [
+        "SS-D25-01"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_01_007",
+      "scene": "SS-D25-01",
+      "speaker": "Choice",
+      "zh": "按现已核实的条件通过 Gull Cut。",
+      "en": "Proceed through Gull Cut on the verified conditions.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-01"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_01_009",
+      "scene": "SS-D25-01",
+      "speaker": "Choice",
+      "zh": "继续待航；记录延期，按新的船位安排今日工作。",
+      "en": "Remain on hold; log the delay and plan today’s work from the actual position.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-01"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_01_010",
+      "scene": "SS-D25-01",
+      "speaker": "Narrator",
+      "zh": "通航完成，船头转向下一段水道。你在日志中记下实际通过时间。",
+      "en": "Passage complete. The bow turns toward the next reach, and you record the actual transit time.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-01"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_08_012",
+      "scene": "SS-D25-08",
+      "speaker": "Narrator",
+      "zh": "Day 25 · 夜间 · Sherrard Sound — 船仍在 Gull Cut 外待航。实际位置与延误已记入日志，交付目标仍是 Day 28 · 07:30。",
+      "en": "Day 25 · Night · Sherrard Sound — Still holding outside Gull Cut. Position and delay are logged; the delivery target remains Day 28 · 07:30.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-08"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_08_013",
+      "scene": "SS-D25-08",
+      "speaker": "Narrator",
+      "zh": "你合上日志本，关掉海图桌上的小灯。Jonas 接过值守，船仍留在待航水域。",
+      "en": "You close the log and switch off the chart-table lamp. Jonas takes the watch; the ship remains in the holding area.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-08"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_08_014",
+      "scene": "SS-D25-08",
+      "speaker": "Choice",
+      "zh": "结束 Day 25，进入 Day 26",
+      "en": "End Day 25, advance to Day 26",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-08"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D25_05_033",
+      "scene": "SS-D25-05",
+      "speaker": "Narrator",
+      "zh": "储量、用量和剩余航程已经核对，但当前没有满足储备目标的可行方案。记录预计缺口，留待后续处理。",
+      "en": "Reserve, usage and remaining passage have been checked, but no available plan currently meets the reserve target. Log the projected shortfall and keep the task open.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [],
+      "scenes": [
+        "SS-D25-05"
+      ],
+      "speakerPlaceholders": []
+    },
+    {
+      "id": "NL_SS_D24_07_024",
+      "scene": "SS-D24-07",
+      "speaker": "Claire",
+      "scenes": [
+        "SS-D24-07"
+      ],
+      "speakerPlaceholders": [],
+      "zh": "“现在这份观察还不够，原来的进法暂时用不了。先留在这里。”",
+      "en": "\"The observations aren’t enough to support the original plan yet. Let’s stay here.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": []
+    },
+    {
+      "id": "NL_SS_D24_07_025",
+      "scene": "SS-D24-07",
+      "speaker": "Claire",
+      "scenes": [
+        "SS-D24-07"
+      ],
+      "speakerPlaceholders": [],
+      "zh": "“可以在这里再看一轮变化。有新情况马上报，不过也可能还是这样。”",
+      "en": "\"We can watch for another twenty minutes. I’ll report changes straight away, though we may learn nothing new.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": []
+    },
+    {
+      "id": "NL_SS_D24_07_026",
+      "scene": "SS-D24-07",
+      "speaker": "Claire",
+      "scenes": [
+        "SS-D24-07"
+      ],
+      "speakerPlaceholders": [],
+      "zh": "“又看过一次，还没补齐。”",
+      "en": "\"We’ve checked again. Still not enough.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": []
+    },
+    {
+      "id": "NL_SS_D24_07_027",
+      "scene": "SS-D24-07",
+      "speaker": "Claire",
+      "scenes": [
+        "SS-D24-07"
+      ],
+      "speakerPlaceholders": [],
+      "zh": "“按现在核到的情况，可以走。弯后看不全是地形挡着，没有新的限制。”",
+      "en": "\"The current check supports passage. The bend blocks our view, but we have no new restriction.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": []
+    },
+    {
+      "id": "NL_SS_D24_07_028",
+      "scene": "SS-D24-07",
+      "speaker": "Choice",
+      "scenes": [
+        "SS-D24-07"
+      ],
+      "speakerPlaceholders": [],
+      "zh": "展开当前来源与未知",
+      "en": "Review sources and unknowns",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": []
+    },
+    {
+      "id": "NL_SS_D24_07_029",
+      "scene": "SS-D24-07",
+      "speaker": "Narrator",
+      "scenes": [
+        "SS-D24-07"
+      ],
+      "speakerPlaceholders": [],
+      "zh": "继续待航将推迟航程；下一次计划复核为 Day 25 07:30。与正常航程相比，若届时可通过，将晚至少15小时10分钟。",
+      "en": "Remaining here delays passage. The next planned review is Day 25 at 07:30; if passage is then possible, the crossing will be at least 15 hours 10 minutes later than the baseline.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": []
+    },
+    {
+      "id": "NL_SS_D25_02_011",
+      "scene": "SS-D25-02",
+      "speaker": "Narrator",
+      "scenes": [
+        "SS-D25-02"
+      ],
+      "speakerPlaceholders": [],
+      "zh": "工具箱里有个装旧零件的小盒子。Marek 顺手把盖子按住。",
+      "en": "A small box of old parts sits in the toolbox. Marek rests his hand on the lid.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": []
+    },
+    {
+      "id": "NL_SS_D25_02_012",
+      "scene": "SS-D25-02",
+      "speaker": "Captain",
+      "scenes": [
+        "SS-D25-02"
+      ],
+      "speakerPlaceholders": [],
+      "zh": "“这些还用得上？”",
+      "en": "\"Are those still useful?\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": []
+    },
+    {
+      "id": "NL_SS_D25_02_013",
+      "scene": "SS-D25-02",
+      "speaker": "Marek",
+      "scenes": [
+        "SS-D25-02"
+      ],
+      "speakerPlaceholders": [],
+      "zh": "“有的。”",
+      "en": "\"Some of them.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": []
+    },
+    {
+      "id": "NL_SS_D25_02_014",
+      "scene": "SS-D25-02",
+      "speaker": "Captain",
+      "scenes": [
+        "SS-D25-02"
+      ],
+      "speakerPlaceholders": [],
+      "zh": "“剩下的呢？”",
+      "en": "\"And the rest?\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": []
+    },
+    {
+      "id": "NL_SS_D25_02_015",
+      "scene": "SS-D25-02",
+      "speaker": "Marek",
+      "scenes": [
+        "SS-D25-02"
+      ],
+      "speakerPlaceholders": [],
+      "zh": "“等我想起来扔。”",
+      "en": "\"Till I remember to throw them out.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": []
+    },
+    {
+      "id": "NL_SS_D25_02_016",
+      "scene": "SS-D25-02",
+      "speaker": "Captain",
+      "scenes": [
+        "SS-D25-02"
+      ],
+      "speakerPlaceholders": [],
+      "zh": "“看来今天也想不起来。”",
+      "en": "\"Not today, then.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": []
+    },
+    {
+      "id": "NL_SS_D25_02_017",
+      "scene": "SS-D25-02",
+      "speaker": "Marek",
+      "scenes": [
+        "SS-D25-02"
+      ],
+      "speakerPlaceholders": [],
+      "zh": "“先干活吧。”",
+      "en": "\"Let’s get to work.\"",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": []
+    },
+    {
+      "id": "NL_SS_D25_05_034",
+      "scene": "SS-D25-05",
+      "speaker": "UI",
+      "scenes": [
+        "SS-D25-05"
+      ],
+      "speakerPlaceholders": [],
+      "zh": "正常预计抵达余量：{{normalArrivalReserve}}｜延期清洗预计余量：{{deferredArrivalReserve}}｜储备目标：{{arrivalReserveTarget}}",
+      "en": "Projected reserve, normal: {{normalArrivalReserve}} | With cleaning deferred: {{deferredArrivalReserve}} | Target: {{arrivalReserveTarget}}",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": [
+        "arrivalReserveTarget",
+        "deferredArrivalReserve",
+        "normalArrivalReserve"
+      ]
+    },
+    {
+      "id": "NL_SS_D25_05_035",
+      "scene": "SS-D25-05",
+      "speaker": "Choice",
+      "scenes": [
+        "SS-D25-05"
+      ],
+      "speakerPlaceholders": [],
+      "zh": "暂不确认，保留核对成果。",
+      "en": "Leave the plan unconfirmed; keep the verified figures.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": []
+    },
+    {
+      "id": "NL_SS_D25_05_036",
+      "scene": "SS-D25-05",
+      "speaker": "Narrator",
+      "scenes": [
+        "SS-D25-05"
+      ],
+      "speakerPlaceholders": [],
+      "zh": "目前只有已收到的原始记录；尚未核实的地名或时段仍留作待核。",
+      "en": "Only the received records are available. Unverified names or time windows remain open.",
+      "when": "See scene definition and typed selectors; localization only.",
+      "placeholders": []
+    }
+  ]
+}

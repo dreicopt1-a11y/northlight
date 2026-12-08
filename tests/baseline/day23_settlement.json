@@ -1,0 +1,752 @@
+{
+ "A+": {
+  "cards": [
+   "EV_BRIEFING",
+   "EV_WX_CAPTAIN",
+   "EV_RADIO_CLAIRE",
+   "EV_HOLD2_FOUND",
+   "EV_NIGHT_LOG",
+   "EV_OLD_FAX"
+  ],
+  "confirm_run": "Start the day’s work? Radio: call ships offshore Claire Hold 2 inspection and securing Sam Sea-chest maintenance Marek Local weather log Captain Once work starts, the crew get on with it. Assignments change only if something important comes up. Back to the chart Start the Day’s Work",
+  "crew": [
+   "Captain You Command navigation can assist Assigned · Weather",
+   "Claire Navigation radio weather Assigned · Radio",
+   "Marek Engineering repairs carpentry Assigned · Hold 2",
+   "Sam Scientific cargo instruments Assigned · Hold 2"
+  ],
+  "decision": [
+   {
+    "commitments_changed": [
+     {
+      "crew": "MAREK",
+      "from": "SEA_CHEST"
+     }
+    ],
+    "crew_changes": [
+     {
+      "change": "left_confirmed_work",
+      "crew": "MAREK",
+      "dispatch_used_today": true,
+      "from": "SEA_CHEST",
+      "to": "HOLD2"
+     }
+    ],
+    "displaced": null,
+    "from": "SEA_CHEST",
+    "kept": false,
+    "kind": "INTERRUPT",
+    "lang": "en",
+    "moved": "MAREK",
+    "reassignment_quota_used": true,
+    "scene": "d23_1400",
+    "to": "HOLD2",
+    "type": "revision_decision"
+   }
+  ],
+  "flags": {
+   "cargo_resecured": true,
+   "hold2_slack_found": true,
+   "plan_committed": true,
+   "radio_checkin": true,
+   "radio_ns": true,
+   "reassignment_used": true,
+   "revision_available": true,
+   "revision_interrupt": true,
+   "revision_moved": true,
+   "sc_interrupted": true,
+   "seen_EV_BRIEFING": true,
+   "seen_EV_HOLD2_FOUND": true,
+   "seen_EV_RADIO_CLAIRE": true,
+   "seen_EV_WX_CAPTAIN": true,
+   "wx_log_done": true
+  },
+  "journal": null,
+  "morale": {
+   "events": [],
+   "value": 6
+  },
+  "offered": true,
+  "persistent": {
+   "crew_morale": 6,
+   "morale_events": [],
+   "reassignment_used": true,
+   "sam_film_remaining": 6
+  },
+  "quota_notice": "quota_a",
+  "report_end": "Today’s Work Records & Log 4 DAY 23 · 17:30 ST Task outcomes Where things stand before Point Meridian. Radio: call ships offshore COMPLETED Try to reach ships further out for recent sea and weather reports. Claire can do Radio: Northern Star NEW RESULT Radio report logged. Hold 2 inspection and securing INSPECTION FINISHED Loose support re-secured Inspect the instrument supports. Secure whatever needs it. Sam lead Marek heavy work Hold 2 support check NEW RESULT About 6 mm of side-to-side movement found at a rack 3 support. Re-secured: deck fitting refastened, tensioners re-tightened, extra lashing. Sea-chest maintenance STOPPED AFTER STAGE 1 Cooling flow not checked Stage 1: clean the seawater filter. Stage 2: check the cooling flow. Empty RESULT Stage 1 · seawater filter: cleaned and refitted. Stage 2 · cooling flow: not checked. Marek moved to Hold 2 at 14:10. Local weather log COMPLETED Log our own pressure and humidity readings on the bridge through the morning. Captain can do Pressure log NEW RESULT Pressure log kept from 09:00 to 13:00. The crew Rules · What each of you did today. Captain You Command navigation can assist Assigned · Weather Claire Navigation radio weather Assigned · Radio Marek Engineering repairs carpentry Assigned · Hold 2 Sam Scientific cargo instruments Assigned · Hold 2 Jonas · Off Duty · asleep after the night watch Reserve Assignments change only if something important comes up. Commitment: Day 24, 06:30 ST: scheduled radio check-in with F/V Northern Star. Continue",
+  "report_mid": "Today’s Work Records & Log 4 DAY 23 · 14:00 ST 14:00 report What has happened since nine. STILL OPEN AT 14:00 2 Hold 2 inspection and securing SECURING INCOMPLETE Inspect the instrument supports. Secure whatever needs it. WHAT WAS FOUND Sam found a loose support at 13:50. WHAT WAS DONE Strap tensioners hand-tightened; the deck fitting still needs tools. STILL OPEN Support not fully secured CREW Sam lead Hold 2 support check Evidence card · Hold 2 · 13:50 · Sam NEW Sea-chest maintenance STAGE 1 DONE Stage 1: clean the seawater filter. Stage 2: check the cooling flow. WHAT WAS DONE Stage 1 · seawater filter: cleaned and refitted. STILL OPEN Stage 2 · cooling-flow check: this afternoon. CREW Marek specialist FINISHED THIS MORNING 2 Radio: call ships offshore COMPLETED Claire reached F/V Northern Star at 13:10. Claire can do Radio: Northern Star NEW Local weather log COMPLETED Pressure log finished after the 13:00 reading. Captain can do Pressure log NEW The crew Rules Captain You Command navigation can assist Assigned · Weather Claire Navigation radio weather Assigned · Radio Marek Engineering repairs carpentry Assigned · Sea chest Sam Scientific cargo instruments Assigned · Hold 2 Jonas · Off Duty · asleep after the night watch Reserve Assignments change only if something important comes up. Continue",
+  "revise_moved": "Today’s Work Records & Log 4 DAY 23 · 14:00 ST Review crew reassignment Keep the current plan or move Marek to Hold 2. STILL OPEN AT 14:00 2 Hold 2 inspection and securing SECURING INCOMPLETE Inspect the instrument supports. Secure whatever needs it. Sam lead Marek heavy work WHAT WAS FOUND Sam found a loose support at 13:50. WHAT WAS DONE Strap tensioners hand-tightened; the deck fitting still needs tools. STILL OPEN Support not fully secured Hold 2 support check Evidence card · Hold 2 · 13:50 · Sam NEW Sea-chest maintenance IF CONFIRMED: INTERRUPTED Stage 1: clean the seawater filter. Stage 2: check the cooling flow. Empty if confirmed WHAT WAS DONE Stage 1 · seawater filter: cleaned and refitted. STILL OPEN Stage 2 · cooling-flow check: this afternoon. FINISHED THIS MORNING 2 Radio: call ships offshore COMPLETED Claire reached F/V Northern Star at 13:10. Claire can do Radio: Northern Star NEW Local weather log COMPLETED Pressure log finished after the 13:00 reading. Captain can do Pressure log NEW The crew Rules · You can make one reassignment or keep the current plan. Work already completed will be kept. Captain Assigned · Weather Claire Assigned · Radio Marek Moving to Hold 2 · not confirmed Sam Assigned · Hold 2 Jonas · Off Duty · asleep after the night watch AVAILABLE RECORDS Hold 2 support check Records & Log Opening a record leaves this board as it is. Nothing is confirmed until you choose below. Not confirmed yet. Drag Marek back to Sea chest to keep the plan. DECISION CONSEQUENCES Move Marek Hold 2 securing can continue. Sea-chest Stage 1 is preserved; Stage 2 remains unfinished today. Keep the plan Marek continues Sea-chest maintenance. The Hold 2 support remains not fully secured today. This is your only reassignment for Days 23–24. Keep Current Plan Confirm Reassignment",
+  "revise_open": "Today’s Work Records & Log 4 DAY 23 · 14:00 ST Review crew reassignment Keep the current plan or move Marek to Hold 2. STILL OPEN AT 14:00 2 Hold 2 inspection and securing SECURING INCOMPLETE Inspect the instrument supports. Secure whatever needs it. Sam lead + Assign WHAT WAS FOUND Sam found a loose support at 13:50. WHAT WAS DONE Strap tensioners hand-tightened; the deck fitting still needs tools. STILL OPEN Support not fully secured Hold 2 support check Evidence card · Hold 2 · 13:50 · Sam NEW Sea-chest maintenance STAGE 1 DONE Stage 1: clean the seawater filter. Stage 2: check the cooling flow. Marek specialist WHAT WAS DONE Stage 1 · seawater filter: cleaned and refitted. STILL OPEN Stage 2 · cooling-flow check: this afternoon. FINISHED THIS MORNING 2 Radio: call ships offshore COMPLETED Claire reached F/V Northern Star at 13:10. Claire can do Radio: Northern Star NEW Local weather log COMPLETED Pressure log finished after the 13:00 reading. Captain can do Pressure log NEW The crew Rules · You can make one reassignment or keep the current plan. Work already completed will be kept. Captain Assigned · Weather Claire Assigned · Radio Marek Assigned · Sea chest Sam Assigned · Hold 2 Jonas · Off Duty · asleep after the night watch AVAILABLE RECORDS Hold 2 support check Records & Log Opening a record leaves this board as it is. Nothing is confirmed until you choose below. Drag Marek to Hold 2 (or tap Marek, then the empty place), or keep the current plan. DECISION CONSEQUENCES Move Marek Hold 2 securing can continue. Sea-chest Stage 1 is preserved; Stage 2 remains unfinished today. Keep the plan Marek continues Sea-chest maintenance. The Hold 2 support remains not fully secured today. This is your only reassignment for Days 23–24. Keep Current Plan Confirm Reassignment",
+  "world": "LATENT_SLACK"
+ },
+ "A+ [zh]": {
+  "cards": [
+   "EV_BRIEFING",
+   "EV_WX_CAPTAIN",
+   "EV_RADIO_CLAIRE",
+   "EV_HOLD2_FOUND",
+   "EV_NIGHT_LOG",
+   "EV_OLD_FAX"
+  ],
+  "confirm_run": "开始今天的工作？ 电台：联系外海船只 Claire 2 号货舱检查与加固 Sam 海底门维护 Marek 本地天气记录 船长 一开工，船员就按安排干活。只有出现重要情况，才会调整安排。 回到海图桌 开始今天的工作",
+  "crew": [
+   "船长 你 指挥 航行决策 可以协助 已安排 · 天气",
+   "Claire 航海 电台 天气 已安排 · 电台",
+   "Marek 轮机 维修 木工 已安排 · 2 号货舱",
+   "Sam 科学货物 仪器 已安排 · 2 号货舱"
+  ],
+  "decision": [
+   {
+    "commitments_changed": [
+     {
+      "crew": "MAREK",
+      "from": "SEA_CHEST"
+     }
+    ],
+    "crew_changes": [
+     {
+      "change": "left_confirmed_work",
+      "crew": "MAREK",
+      "dispatch_used_today": true,
+      "from": "SEA_CHEST",
+      "to": "HOLD2"
+     }
+    ],
+    "displaced": null,
+    "from": "SEA_CHEST",
+    "kept": false,
+    "kind": "INTERRUPT",
+    "lang": "zh",
+    "moved": "MAREK",
+    "reassignment_quota_used": true,
+    "scene": "d23_1400",
+    "to": "HOLD2",
+    "type": "revision_decision"
+   }
+  ],
+  "flags": {
+   "cargo_resecured": true,
+   "hold2_slack_found": true,
+   "plan_committed": true,
+   "radio_checkin": true,
+   "radio_ns": true,
+   "reassignment_used": true,
+   "revision_available": true,
+   "revision_interrupt": true,
+   "revision_moved": true,
+   "sc_interrupted": true,
+   "seen_EV_BRIEFING": true,
+   "seen_EV_HOLD2_FOUND": true,
+   "seen_EV_RADIO_CLAIRE": true,
+   "seen_EV_WX_CAPTAIN": true,
+   "wx_log_done": true
+  },
+  "journal": null,
+  "morale": {
+   "events": [],
+   "value": 6
+  },
+  "offered": true,
+  "persistent": {
+   "crew_morale": 6,
+   "morale_events": [],
+   "reassignment_used": true,
+   "sam_film_remaining": 6
+  },
+  "quota_notice": "quota_a",
+  "report_end": "今天的工作 记录与日志 4 第 23 天 · 船时 17:30 任务结果 到达 Meridian 岬之前的情况。 电台：联系外海船只 已完成 设法联系更远处的船只，获取最新的海况和天气报告。 Claire 可以做 电台：Northern Star 号 新 结果 电台报告已记录。 2 号货舱检查与加固 检查已结束 松动的支架已重新固定 检查仪器支架。需要加固的就加固。 Sam 负责 Marek 做重活 2 号货舱支架检查 新 结果 3 号货架的一个支架发现约 6 毫米的左右晃动。已重新加固：甲板固定件重新紧固，紧固器重新拧紧，并加了绑扎。 海底门维护 第一步后中止 冷却水流量没有检查 第一步：清洗海水滤网。第二步：检查冷却水流量。 空 结果 第一步 · 海水滤网：已清洗装回。 第二步 · 冷却水流量：没有检查。Marek 在 14:10 被调到 2 号货舱。 本地天气记录 已完成 上午在驾驶台记录我们自己的气压和湿度读数。 船长 可以做 气压记录 新 结果 09:00 至 13:00 的气压记录已完成。 船员 规则 · 每个人今天做了什么。 船长 你 指挥 航行决策 可以协助 已安排 · 天气 Claire 航海 电台 天气 已安排 · 电台 Marek 轮机 维修 木工 已安排 · 2 号货舱 Sam 科学货物 仪器 已安排 · 2 号货舱 Jonas · 休息中 · 值完夜班在睡觉 预备 只有出现重要情况，才会调整安排。 约定：第 24 天，船时 06:30：与渔船 Northern Star 号约定的电台联络。 继续",
+  "report_mid": "今天的工作 记录与日志 4 第 23 天 · 船时 14:00 14:00 报告 九点以后发生了什么。 14:00 还没做完的工作 2 2 号货舱检查与加固 加固未完成 检查仪器支架。需要加固的就加固。 发现了什么 13:50，Sam 发现一个支架松动。 做了什么 绑带紧固器已用手拧紧；甲板固定件还需要工具。 还没做完 支架没有完全固定 每个人做的 Sam 负责 2 号货舱支架检查 证据卡 · 2 号货舱 · 13:50 · Sam 新 海底门维护 第一步已完成 第一步：清洗海水滤网。第二步：检查冷却水流量。 做了什么 第一步 · 海水滤网：已清洗装回。 还没做完 第二步 · 检查冷却水流量：下午进行。 每个人做的 Marek 专人负责 上午已经完成的工作 2 电台：联系外海船只 已完成 Claire 在 13:10 联系上了渔船 Northern Star 号。 Claire 可以做 电台：Northern Star 号 新 本地天气记录 已完成 13:00 读数之后，气压记录已完成。 船长 可以做 气压记录 新 船员 规则 船长 你 指挥 航行决策 可以协助 已安排 · 天气 Claire 航海 电台 天气 已安排 · 电台 Marek 轮机 维修 木工 已安排 · 海底门 Sam 科学货物 仪器 已安排 · 2 号货舱 Jonas · 休息中 · 值完夜班在睡觉 预备 只有出现重要情况，才会调整安排。 继续",
+  "revise_moved": "今天的工作 记录与日志 4 第 23 天 · 船时 14:00 重新考虑人员安排 保持原计划，或把 Marek 调去 2 号货舱。 14:00 还没做完的工作 2 2 号货舱检查与加固 加固未完成 检查仪器支架。需要加固的就加固。 Sam 负责 Marek 做重活 发现了什么 13:50，Sam 发现一个支架松动。 做了什么 绑带紧固器已用手拧紧；甲板固定件还需要工具。 还没做完 支架没有完全固定 2 号货舱支架检查 证据卡 · 2 号货舱 · 13:50 · Sam 新 海底门维护 确认后：将被中断 第一步：清洗海水滤网。第二步：检查冷却水流量。 确认后空出 做了什么 第一步 · 海水滤网：已清洗装回。 还没做完 第二步 · 检查冷却水流量：下午进行。 上午已经完成的工作 2 电台：联系外海船只 已完成 Claire 在 13:10 联系上了渔船 Northern Star 号。 Claire 可以做 电台：Northern Star 号 新 本地天气记录 已完成 13:00 读数之后，气压记录已完成。 船长 可以做 气压记录 新 船员 规则 · 可以改派一次，也可以保持原计划。已经完成的工作会保留。 船长 已安排 · 天气 Claire 已安排 · 电台 Marek 改去2 号货舱 · 尚未确认 Sam 已安排 · 2 号货舱 Jonas · 休息中 · 值完夜班在睡觉 可查阅的记录 2 号货舱支架检查 记录与日志 打开记录不会改动这里的安排。在下面做出选择之前，什么都不会确认。 尚未确认。把 Marek 拖回海底门即可维持原计划。 两种选择的结果 调 Marek 2 号货舱的加固可以继续。海底门第一步的成果保留；第二步今天做不完。 保持原计划 Marek 继续做海底门维护。2 号货舱的支架今天仍然没有完全固定。 这是第 23–24 天唯一的一次改派机会。 保持原计划 确认改派",
+  "revise_open": "今天的工作 记录与日志 4 第 23 天 · 船时 14:00 重新考虑人员安排 保持原计划，或把 Marek 调去 2 号货舱。 14:00 还没做完的工作 2 2 号货舱检查与加固 加固未完成 检查仪器支架。需要加固的就加固。 Sam 负责 + 安排 发现了什么 13:50，Sam 发现一个支架松动。 做了什么 绑带紧固器已用手拧紧；甲板固定件还需要工具。 还没做完 支架没有完全固定 2 号货舱支架检查 证据卡 · 2 号货舱 · 13:50 · Sam 新 海底门维护 第一步已完成 第一步：清洗海水滤网。第二步：检查冷却水流量。 Marek 专人负责 做了什么 第一步 · 海水滤网：已清洗装回。 还没做完 第二步 · 检查冷却水流量：下午进行。 上午已经完成的工作 2 电台：联系外海船只 已完成 Claire 在 13:10 联系上了渔船 Northern Star 号。 Claire 可以做 电台：Northern Star 号 新 本地天气记录 已完成 13:00 读数之后，气压记录已完成。 船长 可以做 气压记录 新 船员 规则 · 可以改派一次，也可以保持原计划。已经完成的工作会保留。 船长 已安排 · 天气 Claire 已安排 · 电台 Marek 已安排 · 海底门 Sam 已安排 · 2 号货舱 Jonas · 休息中 · 值完夜班在睡觉 可查阅的记录 2 号货舱支架检查 记录与日志 打开记录不会改动这里的安排。在下面做出选择之前，什么都不会确认。 把 Marek 拖到 2 号货舱（或先点 Marek，再点空位），也可以保持原计划。 两种选择的结果 调 Marek 2 号货舱的加固可以继续。海底门第一步的成果保留；第二步今天做不完。 保持原计划 Marek 继续做海底门维护。2 号货舱的支架今天仍然没有完全固定。 这是第 23–24 天唯一的一次改派机会。 保持原计划 确认改派",
+  "world": "LATENT_SLACK"
+ },
+ "A-": {
+  "cards": [
+   "EV_BRIEFING",
+   "EV_WX_CAPTAIN",
+   "EV_RADIO_CLAIRE",
+   "EV_HOLD2_FOUND",
+   "EV_NIGHT_LOG",
+   "EV_OLD_FAX"
+  ],
+  "confirm_run": "Start the day’s work? Radio: call ships offshore Claire Hold 2 inspection and securing Sam Sea-chest maintenance Marek Local weather log Captain Once work starts, the crew get on with it. Assignments change only if something important comes up. Back to the chart Start the Day’s Work",
+  "crew": [
+   "Captain You Command navigation can assist Assigned · Weather",
+   "Claire Navigation radio weather Assigned · Radio",
+   "Marek Engineering repairs carpentry Assigned · Sea chest",
+   "Sam Scientific cargo instruments Assigned · Hold 2"
+  ],
+  "decision": [
+   {
+    "commitments_changed": [],
+    "crew_changes": [],
+    "kept": true,
+    "kind": "INTERRUPT",
+    "lang": "en",
+    "reassignment_quota_used": false,
+    "scene": "d23_1400",
+    "type": "revision_decision"
+   }
+  ],
+  "flags": {
+   "cargo_unsecured": true,
+   "hold2_slack_found": true,
+   "plan_committed": true,
+   "radio_checkin": true,
+   "radio_ns": true,
+   "revision_available": true,
+   "revision_interrupt": true,
+   "revision_kept": true,
+   "sc_done": true,
+   "seen_EV_BRIEFING": true,
+   "seen_EV_HOLD2_FOUND": true,
+   "seen_EV_RADIO_CLAIRE": true,
+   "seen_EV_WX_CAPTAIN": true,
+   "wx_log_done": true
+  },
+  "journal": null,
+  "morale": {
+   "events": [],
+   "value": 6
+  },
+  "offered": true,
+  "persistent": {
+   "crew_morale": 6,
+   "morale_events": [],
+   "sam_film_remaining": 6
+  },
+  "report_end": "Today’s Work Records & Log 4 DAY 23 · 17:30 ST Task outcomes Where things stand before Point Meridian. Radio: call ships offshore COMPLETED Try to reach ships further out for recent sea and weather reports. Claire can do Radio: Northern Star NEW RESULT Radio report logged. Hold 2 inspection and securing INSPECTION FINISHED Support not fully secured Inspect the instrument supports. Secure whatever needs it. Sam lead Empty Hold 2 support check NEW RESULT About 6 mm of side-to-side movement found at a rack 3 support. Tensioners hand-tightened; the deck fitting still needs tools. Not fully secured. Sea-chest maintenance BOTH STAGES DONE Filter cleaned · cooling flow checked Stage 1: clean the seawater filter. Stage 2: check the cooling flow. Marek specialist RESULT Stage 1 · seawater filter: cleaned and refitted. Stage 2 · cooling flow: checked, finished at 17:10. Local weather log COMPLETED Log our own pressure and humidity readings on the bridge through the morning. Captain can do Pressure log NEW RESULT Pressure log kept from 09:00 to 13:00. The crew Rules · What each of you did today. Captain You Command navigation can assist Assigned · Weather Claire Navigation radio weather Assigned · Radio Marek Engineering repairs carpentry Assigned · Sea chest Sam Scientific cargo instruments Assigned · Hold 2 Jonas · Off Duty · asleep after the night watch Reserve Assignments change only if something important comes up. Commitment: Day 24, 06:30 ST: scheduled radio check-in with F/V Northern Star. Continue",
+  "report_mid": "Today’s Work Records & Log 4 DAY 23 · 14:00 ST 14:00 report What has happened since nine. STILL OPEN AT 14:00 2 Hold 2 inspection and securing SECURING INCOMPLETE Inspect the instrument supports. Secure whatever needs it. WHAT WAS FOUND Sam found a loose support at 13:50. WHAT WAS DONE Strap tensioners hand-tightened; the deck fitting still needs tools. STILL OPEN Support not fully secured CREW Sam lead Hold 2 support check Evidence card · Hold 2 · 13:50 · Sam NEW Sea-chest maintenance STAGE 1 DONE Stage 1: clean the seawater filter. Stage 2: check the cooling flow. WHAT WAS DONE Stage 1 · seawater filter: cleaned and refitted. STILL OPEN Stage 2 · cooling-flow check: this afternoon. CREW Marek specialist FINISHED THIS MORNING 2 Radio: call ships offshore COMPLETED Claire reached F/V Northern Star at 13:10. Claire can do Radio: Northern Star NEW Local weather log COMPLETED Pressure log finished after the 13:00 reading. Captain can do Pressure log NEW The crew Rules Captain You Command navigation can assist Assigned · Weather Claire Navigation radio weather Assigned · Radio Marek Engineering repairs carpentry Assigned · Sea chest Sam Scientific cargo instruments Assigned · Hold 2 Jonas · Off Duty · asleep after the night watch Reserve Assignments change only if something important comes up. Continue",
+  "revise_open": "Today’s Work Records & Log 4 DAY 23 · 14:00 ST Review crew reassignment Keep the current plan or move Marek to Hold 2. STILL OPEN AT 14:00 2 Hold 2 inspection and securing SECURING INCOMPLETE Inspect the instrument supports. Secure whatever needs it. Sam lead + Assign WHAT WAS FOUND Sam found a loose support at 13:50. WHAT WAS DONE Strap tensioners hand-tightened; the deck fitting still needs tools. STILL OPEN Support not fully secured Hold 2 support check Evidence card · Hold 2 · 13:50 · Sam NEW Sea-chest maintenance STAGE 1 DONE Stage 1: clean the seawater filter. Stage 2: check the cooling flow. Marek specialist WHAT WAS DONE Stage 1 · seawater filter: cleaned and refitted. STILL OPEN Stage 2 · cooling-flow check: this afternoon. FINISHED THIS MORNING 2 Radio: call ships offshore COMPLETED Claire reached F/V Northern Star at 13:10. Claire can do Radio: Northern Star NEW Local weather log COMPLETED Pressure log finished after the 13:00 reading. Captain can do Pressure log NEW The crew Rules · You can make one reassignment or keep the current plan. Work already completed will be kept. Captain Assigned · Weather Claire Assigned · Radio Marek Assigned · Sea chest Sam Assigned · Hold 2 Jonas · Off Duty · asleep after the night watch AVAILABLE RECORDS Hold 2 support check Records & Log Opening a record leaves this board as it is. Nothing is confirmed until you choose below. Drag Marek to Hold 2 (or tap Marek, then the empty place), or keep the current plan. DECISION CONSEQUENCES Move Marek Hold 2 securing can continue. Sea-chest Stage 1 is preserved; Stage 2 remains unfinished today. Keep the plan Marek continues Sea-chest maintenance. The Hold 2 support remains not fully secured today. This is your only reassignment for Days 23–24. Keep Current Plan Confirm Reassignment",
+  "world": "LATENT_SLACK"
+ },
+ "A/nominal": {
+  "cards": [
+   "EV_BRIEFING",
+   "EV_WX_CAPTAIN",
+   "EV_RADIO_CLAIRE",
+   "EV_HOLD2_OK",
+   "EV_NIGHT_LOG",
+   "EV_OLD_FAX"
+  ],
+  "confirm_run": "Start the day’s work? Radio: call ships offshore Claire Hold 2 inspection and securing Sam Sea-chest maintenance Marek Local weather log Captain Once work starts, the crew get on with it. Assignments change only if something important comes up. Back to the chart Start the Day’s Work",
+  "crew": [
+   "Captain You Command navigation can assist Assigned · Weather",
+   "Claire Navigation radio weather Assigned · Radio",
+   "Marek Engineering repairs carpentry Assigned · Sea chest",
+   "Sam Scientific cargo instruments Assigned · Hold 2"
+  ],
+  "decision": [],
+  "flags": {
+   "cargo_ok": true,
+   "hold2_ok_sam": true,
+   "plan_committed": true,
+   "radio_checkin": true,
+   "radio_ns": true,
+   "sc_done": true,
+   "seen_EV_BRIEFING": true,
+   "seen_EV_HOLD2_OK": true,
+   "seen_EV_RADIO_CLAIRE": true,
+   "seen_EV_WX_CAPTAIN": true,
+   "wx_log_done": true
+  },
+  "journal": null,
+  "morale": {
+   "events": [],
+   "value": 6
+  },
+  "offered": false,
+  "persistent": {
+   "crew_morale": 6,
+   "morale_events": [],
+   "sam_film_remaining": 6
+  },
+  "report_end": "Today’s Work Records & Log 4 DAY 23 · 17:30 ST Task outcomes Where things stand before Point Meridian. Radio: call ships offshore COMPLETED Try to reach ships further out for recent sea and weather reports. Claire can do Radio: Northern Star NEW RESULT Radio report logged. Hold 2 inspection and securing INSPECTION FINISHED Nothing loose found Inspect the instrument supports. Secure whatever needs it. Sam lead Empty Hold 2 support check NEW RESULT Checked. Supports holding, straps at normal tension; nothing had moved. Sea-chest maintenance BOTH STAGES DONE Filter cleaned · cooling flow checked Stage 1: clean the seawater filter. Stage 2: check the cooling flow. Marek specialist RESULT Stage 1 · seawater filter: cleaned and refitted. Stage 2 · cooling flow: checked, finished at 17:10. Local weather log COMPLETED Log our own pressure and humidity readings on the bridge through the morning. Captain can do Pressure log NEW RESULT Pressure log kept from 09:00 to 13:00. The crew Rules · What each of you did today. Captain You Command navigation can assist Assigned · Weather Claire Navigation radio weather Assigned · Radio Marek Engineering repairs carpentry Assigned · Sea chest Sam Scientific cargo instruments Assigned · Hold 2 Jonas · Off Duty · asleep after the night watch Reserve Assignments change only if something important comes up. Commitment: Day 24, 06:30 ST: scheduled radio check-in with F/V Northern Star. Continue",
+  "report_mid": "Today’s Work Records & Log 4 DAY 23 · 14:00 ST 14:00 report What has happened since nine. STILL OPEN AT 14:00 1 Sea-chest maintenance STAGE 1 DONE Stage 1: clean the seawater filter. Stage 2: check the cooling flow. WHAT WAS DONE Stage 1 · seawater filter: cleaned and refitted. STILL OPEN Stage 2 · cooling-flow check: this afternoon. CREW Marek specialist FINISHED THIS MORNING 3 Radio: call ships offshore COMPLETED Claire reached F/V Northern Star at 13:10. Claire can do Radio: Northern Star NEW Hold 2 inspection and securing INSPECTION FINISHED Every support and strap checked. Nothing loose. Nothing loose found Sam lead Hold 2 support check NEW Local weather log COMPLETED Pressure log finished after the 13:00 reading. Captain can do Pressure log NEW The crew Rules Captain You Command navigation can assist Assigned · Weather Claire Navigation radio weather Assigned · Radio Marek Engineering repairs carpentry Assigned · Sea chest Sam Scientific cargo instruments Assigned · Hold 2 Jonas · Off Duty · asleep after the night watch Reserve Assignments change only if something important comes up. Continue",
+  "world": "NOMINAL_TENSION"
+ },
+ "B+": {
+  "cards": [
+   "EV_BRIEFING",
+   "EV_RADIO_CLAIRE",
+   "EV_HOLD2_FOUND_CAPT",
+   "EV_NIGHT_LOG",
+   "EV_OLD_FAX"
+  ],
+  "confirm_run": "Start the day’s work? Radio: call ships offshore Claire Hold 2 inspection and securing Sam + Captain Sea-chest maintenance Marek Local weather log Nobody. No pressure log today. Once work starts, the crew get on with it. Assignments change only if something important comes up. Back to the chart Start the Day’s Work",
+  "crew": [
+   "Captain You Command navigation can assist Reserve",
+   "Claire Navigation radio weather Assigned · Radio",
+   "Marek Engineering repairs carpentry Assigned · Hold 2",
+   "Sam Scientific cargo instruments Assigned · Hold 2"
+  ],
+  "decision": [
+   {
+    "commitments_changed": [
+     {
+      "crew": "CAPTAIN",
+      "from": "HOLD2"
+     },
+     {
+      "crew": "MAREK",
+      "from": "SEA_CHEST"
+     }
+    ],
+    "crew_changes": [
+     {
+      "change": "left_confirmed_work",
+      "crew": "CAPTAIN",
+      "dispatch_used_today": true,
+      "from": "HOLD2",
+      "to": null
+     },
+     {
+      "change": "left_confirmed_work",
+      "crew": "MAREK",
+      "dispatch_used_today": true,
+      "from": "SEA_CHEST",
+      "to": "HOLD2"
+     }
+    ],
+    "displaced": "CAPTAIN",
+    "from": "SEA_CHEST",
+    "kept": false,
+    "kind": "INTERRUPT",
+    "lang": "en",
+    "moved": "MAREK",
+    "reassignment_quota_used": true,
+    "scene": "d23_1400",
+    "to": "HOLD2",
+    "type": "revision_decision"
+   }
+  ],
+  "flags": {
+   "captain_in_hold2": true,
+   "cargo_resecured": true,
+   "hold2_slack_found": true,
+   "plan_committed": true,
+   "radio_checkin": true,
+   "radio_ns": true,
+   "reassignment_used": true,
+   "revision_available": true,
+   "revision_displaced": true,
+   "revision_interrupt": true,
+   "revision_moved": true,
+   "sc_interrupted": true,
+   "seen_EV_BRIEFING": true,
+   "seen_EV_HOLD2_FOUND_CAPT": true,
+   "seen_EV_RADIO_CLAIRE": true
+  },
+  "journal": null,
+  "morale": {
+   "events": [],
+   "value": 6
+  },
+  "offered": true,
+  "persistent": {
+   "crew_morale": 6,
+   "morale_events": [],
+   "reassignment_used": true,
+   "sam_film_remaining": 6
+  },
+  "quota_notice": "quota_b",
+  "report_end": "Today’s Work Records & Log 3 DAY 23 · 17:30 ST Task outcomes Where things stand before Point Meridian. Radio: call ships offshore COMPLETED Try to reach ships further out for recent sea and weather reports. Claire can do Radio: Northern Star NEW RESULT Radio report logged. Hold 2 inspection and securing INSPECTION FINISHED Loose support re-secured Inspect the instrument supports. Secure whatever needs it. Sam lead Marek heavy work Hold 2 support check NEW RESULT About 6 mm of side-to-side movement found at a rack 3 support. Re-secured: deck fitting refastened, tensioners re-tightened, extra lashing. Sea-chest maintenance STOPPED AFTER STAGE 1 Cooling flow not checked Stage 1: clean the seawater filter. Stage 2: check the cooling flow. Empty RESULT Stage 1 · seawater filter: cleaned and refitted. Stage 2 · cooling flow: not checked. Marek moved to Hold 2 at 14:10. Local weather log NOT ASSIGNED TODAY Log our own pressure and humidity readings on the bridge through the morning. Empty RESULT Not done today. The crew Rules · What each of you did today. Captain You Command navigation can assist Reserve Claire Navigation radio weather Assigned · Radio Marek Engineering repairs carpentry Assigned · Hold 2 Sam Scientific cargo instruments Assigned · Hold 2 Jonas · Off Duty · asleep after the night watch Reserve Assignments change only if something important comes up. Commitment: Day 24, 06:30 ST: scheduled radio check-in with F/V Northern Star. Continue",
+  "report_mid": "Today’s Work Records & Log 3 DAY 23 · 14:00 ST 14:00 report What has happened since nine. STILL OPEN AT 14:00 3 Hold 2 inspection and securing SECURING INCOMPLETE Inspect the instrument supports. Secure whatever needs it. WHAT WAS FOUND Sam found a loose support at 13:50. WHAT WAS DONE Hand-tightened only. STILL OPEN Support not fully secured CREW Sam lead Captain assist only Hold 2 support check Evidence card · Hold 2 · 13:50 · Sam and Captain NEW Sea-chest maintenance STAGE 1 DONE Stage 1: clean the seawater filter. Stage 2: check the cooling flow. WHAT WAS DONE Stage 1 · seawater filter: cleaned and refitted. STILL OPEN Stage 2 · cooling-flow check: this afternoon. CREW Marek specialist Local weather log NOT ASSIGNED TODAY Log our own pressure and humidity readings on the bridge through the morning. Nobody assigned. FINISHED THIS MORNING 1 Radio: call ships offshore COMPLETED Claire reached F/V Northern Star at 13:10. Claire can do Radio: Northern Star NEW The crew Rules Captain You Command navigation can assist Assigned · Hold 2 Claire Navigation radio weather Assigned · Radio Marek Engineering repairs carpentry Assigned · Sea chest Sam Scientific cargo instruments Assigned · Hold 2 Jonas · Off Duty · asleep after the night watch Reserve Assignments change only if something important comes up. Continue",
+  "revise_moved": "Today’s Work Records & Log 3 DAY 23 · 14:00 ST Review crew reassignment Keep the current plan or move Marek to Hold 2. STILL OPEN AT 14:00 3 Hold 2 inspection and securing SECURING INCOMPLETE Inspect the instrument supports. Secure whatever needs it. Sam lead Marek heavy work WHAT WAS FOUND Sam found a loose support at 13:50. WHAT WAS DONE Hand-tightened only. STILL OPEN Support not fully secured Hold 2 support check Evidence card · Hold 2 · 13:50 · Sam and Captain NEW Sea-chest maintenance IF CONFIRMED: INTERRUPTED Stage 1: clean the seawater filter. Stage 2: check the cooling flow. Empty if confirmed WHAT WAS DONE Stage 1 · seawater filter: cleaned and refitted. STILL OPEN Stage 2 · cooling-flow check: this afternoon. Local weather log NOT ASSIGNED TODAY Log our own pressure and humidity readings on the bridge through the morning. Nobody assigned. FINISHED THIS MORNING 1 Radio: call ships offshore COMPLETED Claire reached F/V Northern Star at 13:10. Claire can do Radio: Northern Star NEW The crew Rules · You can make one reassignment or keep the current plan. Work already completed will be kept. Captain Reserve Claire Assigned · Radio Marek Moving to Hold 2 · not confirmed Sam Assigned · Hold 2 Jonas · Off Duty · asleep after the night watch AVAILABLE RECORDS Hold 2 support check Records & Log Opening a record leaves this board as it is. Nothing is confirmed until you choose below. Not confirmed yet. Drag Marek back to Sea chest to keep the plan. DECISION CONSEQUENCES Move Marek Hold 2 securing can continue. Sea-chest Stage 1 is preserved; Stage 2 remains unfinished today. Keep the plan Marek continues Sea-chest maintenance. The Hold 2 support remains not fully secured today. This is your only reassignment for Days 23–24. Keep Current Plan Confirm Reassignment",
+  "revise_open": "Today’s Work Records & Log 3 DAY 23 · 14:00 ST Review crew reassignment Keep the current plan or move Marek to Hold 2. STILL OPEN AT 14:00 3 Hold 2 inspection and securing SECURING INCOMPLETE Inspect the instrument supports. Secure whatever needs it. Sam lead Captain assist only Marek can take this place WHAT WAS FOUND Sam found a loose support at 13:50. WHAT WAS DONE Hand-tightened only. STILL OPEN Support not fully secured Hold 2 support check Evidence card · Hold 2 · 13:50 · Sam and Captain NEW Sea-chest maintenance STAGE 1 DONE Stage 1: clean the seawater filter. Stage 2: check the cooling flow. Marek specialist WHAT WAS DONE Stage 1 · seawater filter: cleaned and refitted. STILL OPEN Stage 2 · cooling-flow check: this afternoon. Local weather log NOT ASSIGNED TODAY Log our own pressure and humidity readings on the bridge through the morning. Nobody assigned. FINISHED THIS MORNING 1 Radio: call ships offshore COMPLETED Claire reached F/V Northern Star at 13:10. Claire can do Radio: Northern Star NEW The crew Rules · You can make one reassignment or keep the current plan. Work already completed will be kept. Captain Assigned · Hold 2 Claire Assigned · Radio Marek Assigned · Sea chest Sam Assigned · Hold 2 Jonas · Off Duty · asleep after the night watch AVAILABLE RECORDS Hold 2 support check Records & Log Opening a record leaves this board as it is. Nothing is confirmed until you choose below. Drag Marek onto your place in Hold 2 (or tap Marek, then that place), or keep the current plan. DECISION CONSEQUENCES Move Marek Hold 2 securing can continue. Sea-chest Stage 1 is preserved; Stage 2 remains unfinished today. Keep the plan Marek continues Sea-chest maintenance. The Hold 2 support remains not fully secured today. This is your only reassignment for Days 23–24. Keep Current Plan Confirm Reassignment",
+  "world": "LATENT_SLACK"
+ },
+ "B-": {
+  "cards": [
+   "EV_BRIEFING",
+   "EV_RADIO_CLAIRE",
+   "EV_HOLD2_FOUND_CAPT",
+   "EV_NIGHT_LOG",
+   "EV_OLD_FAX"
+  ],
+  "confirm_run": "Start the day’s work? Radio: call ships offshore Claire Hold 2 inspection and securing Sam + Captain Sea-chest maintenance Marek Local weather log Nobody. No pressure log today. Once work starts, the crew get on with it. Assignments change only if something important comes up. Back to the chart Start the Day’s Work",
+  "crew": [
+   "Captain You Command navigation can assist Assigned · Hold 2",
+   "Claire Navigation radio weather Assigned · Radio",
+   "Marek Engineering repairs carpentry Assigned · Sea chest",
+   "Sam Scientific cargo instruments Assigned · Hold 2"
+  ],
+  "decision": [
+   {
+    "commitments_changed": [],
+    "crew_changes": [],
+    "kept": true,
+    "kind": "INTERRUPT",
+    "lang": "en",
+    "reassignment_quota_used": false,
+    "scene": "d23_1400",
+    "type": "revision_decision"
+   }
+  ],
+  "flags": {
+   "captain_in_hold2": true,
+   "cargo_unsecured": true,
+   "hold2_slack_found": true,
+   "plan_committed": true,
+   "radio_checkin": true,
+   "radio_ns": true,
+   "revision_available": true,
+   "revision_interrupt": true,
+   "revision_kept": true,
+   "sc_done": true,
+   "seen_EV_BRIEFING": true,
+   "seen_EV_HOLD2_FOUND_CAPT": true,
+   "seen_EV_RADIO_CLAIRE": true
+  },
+  "journal": null,
+  "morale": {
+   "events": [],
+   "value": 6
+  },
+  "offered": true,
+  "persistent": {
+   "crew_morale": 6,
+   "morale_events": [],
+   "sam_film_remaining": 6
+  },
+  "report_end": "Today’s Work Records & Log 3 DAY 23 · 17:30 ST Task outcomes Where things stand before Point Meridian. Radio: call ships offshore COMPLETED Try to reach ships further out for recent sea and weather reports. Claire can do Radio: Northern Star NEW RESULT Radio report logged. Hold 2 inspection and securing INSPECTION FINISHED Support not fully secured Inspect the instrument supports. Secure whatever needs it. Sam lead Captain assist only Hold 2 support check NEW RESULT About 6 mm of side-to-side movement found at a rack 3 support. Tensioners hand-tightened and one lashing added; the deck fitting still needs tools. Not fully secured. Sea-chest maintenance BOTH STAGES DONE Filter cleaned · cooling flow checked Stage 1: clean the seawater filter. Stage 2: check the cooling flow. Marek specialist RESULT Stage 1 · seawater filter: cleaned and refitted. Stage 2 · cooling flow: checked, finished at 17:10. Local weather log NOT ASSIGNED TODAY Log our own pressure and humidity readings on the bridge through the morning. Empty RESULT Not done today. The crew Rules · What each of you did today. Captain You Command navigation can assist Assigned · Hold 2 Claire Navigation radio weather Assigned · Radio Marek Engineering repairs carpentry Assigned · Sea chest Sam Scientific cargo instruments Assigned · Hold 2 Jonas · Off Duty · asleep after the night watch Reserve Assignments change only if something important comes up. Commitment: Day 24, 06:30 ST: scheduled radio check-in with F/V Northern Star. Continue",
+  "report_mid": "Today’s Work Records & Log 3 DAY 23 · 14:00 ST 14:00 report What has happened since nine. STILL OPEN AT 14:00 3 Hold 2 inspection and securing SECURING INCOMPLETE Inspect the instrument supports. Secure whatever needs it. WHAT WAS FOUND Sam found a loose support at 13:50. WHAT WAS DONE Hand-tightened only. STILL OPEN Support not fully secured CREW Sam lead Captain assist only Hold 2 support check Evidence card · Hold 2 · 13:50 · Sam and Captain NEW Sea-chest maintenance STAGE 1 DONE Stage 1: clean the seawater filter. Stage 2: check the cooling flow. WHAT WAS DONE Stage 1 · seawater filter: cleaned and refitted. STILL OPEN Stage 2 · cooling-flow check: this afternoon. CREW Marek specialist Local weather log NOT ASSIGNED TODAY Log our own pressure and humidity readings on the bridge through the morning. Nobody assigned. FINISHED THIS MORNING 1 Radio: call ships offshore COMPLETED Claire reached F/V Northern Star at 13:10. Claire can do Radio: Northern Star NEW The crew Rules Captain You Command navigation can assist Assigned · Hold 2 Claire Navigation radio weather Assigned · Radio Marek Engineering repairs carpentry Assigned · Sea chest Sam Scientific cargo instruments Assigned · Hold 2 Jonas · Off Duty · asleep after the night watch Reserve Assignments change only if something important comes up. Continue",
+  "revise_open": "Today’s Work Records & Log 3 DAY 23 · 14:00 ST Review crew reassignment Keep the current plan or move Marek to Hold 2. STILL OPEN AT 14:00 3 Hold 2 inspection and securing SECURING INCOMPLETE Inspect the instrument supports. Secure whatever needs it. Sam lead Captain assist only Marek can take this place WHAT WAS FOUND Sam found a loose support at 13:50. WHAT WAS DONE Hand-tightened only. STILL OPEN Support not fully secured Hold 2 support check Evidence card · Hold 2 · 13:50 · Sam and Captain NEW Sea-chest maintenance STAGE 1 DONE Stage 1: clean the seawater filter. Stage 2: check the cooling flow. Marek specialist WHAT WAS DONE Stage 1 · seawater filter: cleaned and refitted. STILL OPEN Stage 2 · cooling-flow check: this afternoon. Local weather log NOT ASSIGNED TODAY Log our own pressure and humidity readings on the bridge through the morning. Nobody assigned. FINISHED THIS MORNING 1 Radio: call ships offshore COMPLETED Claire reached F/V Northern Star at 13:10. Claire can do Radio: Northern Star NEW The crew Rules · You can make one reassignment or keep the current plan. Work already completed will be kept. Captain Assigned · Hold 2 Claire Assigned · Radio Marek Assigned · Sea chest Sam Assigned · Hold 2 Jonas · Off Duty · asleep after the night watch AVAILABLE RECORDS Hold 2 support check Records & Log Opening a record leaves this board as it is. Nothing is confirmed until you choose below. Drag Marek onto your place in Hold 2 (or tap Marek, then that place), or keep the current plan. DECISION CONSEQUENCES Move Marek Hold 2 securing can continue. Sea-chest Stage 1 is preserved; Stage 2 remains unfinished today. Keep the plan Marek continues Sea-chest maintenance. The Hold 2 support remains not fully secured today. This is your only reassignment for Days 23–24. Keep Current Plan Confirm Reassignment",
+  "world": "LATENT_SLACK"
+ },
+ "C+": {
+  "cards": [
+   "EV_BRIEFING",
+   "EV_WX_CAPTAIN",
+   "EV_RADIO_CLAIRE",
+   "EV_HOLD2_FOUND",
+   "EV_NIGHT_LOG",
+   "EV_OLD_FAX"
+  ],
+  "confirm_run": "Start the day’s work? Radio: call ships offshore Claire Hold 2 inspection and securing Sam Sea-chest maintenance Nobody. Filter not cleaned and cooling flow not checked today. Local weather log Captain In reserve: Marek. Once work starts, the crew get on with it. Assignments change only if something important comes up. Back to the chart Start the Day’s Work",
+  "crew": [
+   "Captain You Command navigation can assist Assigned · Weather",
+   "Claire Navigation radio weather Assigned · Radio",
+   "Marek Engineering repairs carpentry Assigned · Hold 2",
+   "Sam Scientific cargo instruments Assigned · Hold 2"
+  ],
+  "decision": [
+   {
+    "commitments_changed": [],
+    "crew_changes": [
+     {
+      "change": "first_assignment",
+      "crew": "MAREK",
+      "dispatch_used_today": true,
+      "from": null,
+      "to": "HOLD2"
+     }
+    ],
+    "displaced": null,
+    "extra_work_requested": true,
+    "from": null,
+    "kept": false,
+    "kind": "EXTRA_WORK",
+    "lang": "en",
+    "moved": "MAREK",
+    "reassignment_quota_used": false,
+    "scene": "d23_1400",
+    "to": "HOLD2",
+    "type": "revision_decision"
+   }
+  ],
+  "flags": {
+   "cargo_resecured": true,
+   "extra_work_done": true,
+   "extra_work_requested": true,
+   "hold2_slack_found": true,
+   "plan_committed": true,
+   "radio_checkin": true,
+   "radio_ns": true,
+   "revision_available": true,
+   "revision_extra": true,
+   "revision_moved": true,
+   "sc_none": true,
+   "seen_EV_BRIEFING": true,
+   "seen_EV_HOLD2_FOUND": true,
+   "seen_EV_RADIO_CLAIRE": true,
+   "seen_EV_WX_CAPTAIN": true,
+   "wx_log_done": true
+  },
+  "journal": null,
+  "morale": {
+   "events": [],
+   "value": 6
+  },
+  "offered": true,
+  "persistent": {
+   "crew_morale": 6,
+   "morale_events": [],
+   "sam_film_remaining": 6
+  },
+  "quota_notice": null,
+  "report_end": "Today’s Work Records & Log 4 DAY 23 · 17:30 ST Task outcomes Where things stand before Point Meridian. Radio: call ships offshore COMPLETED Try to reach ships further out for recent sea and weather reports. Claire can do Radio: Northern Star NEW RESULT Radio report logged. Hold 2 inspection and securing INSPECTION FINISHED Loose support re-secured Inspect the instrument supports. Secure whatever needs it. Sam lead Marek heavy work Hold 2 support check NEW RESULT About 6 mm of side-to-side movement found at a rack 3 support. Re-secured: deck fitting refastened, tensioners re-tightened, extra lashing. Sea-chest maintenance NOT STARTED Engine maintenance outstanding Stage 1: clean the seawater filter. Stage 2: check the cooling flow. Empty RESULT Not started: filter not cleaned, cooling flow not checked. Local weather log COMPLETED Log our own pressure and humidity readings on the bridge through the morning. Captain can do Pressure log NEW RESULT Pressure log kept from 09:00 to 13:00. The crew Rules · What each of you did today. Captain You Command navigation can assist Assigned · Weather Claire Navigation radio weather Assigned · Radio Marek Engineering repairs carpentry Assigned · Hold 2 Sam Scientific cargo instruments Assigned · Hold 2 Jonas · Off Duty · asleep after the night watch Reserve Assignments change only if something important comes up. Commitment: Day 24, 06:30 ST: scheduled radio check-in with F/V Northern Star. Continue",
+  "report_mid": "Today’s Work Records & Log 4 DAY 23 · 14:00 ST 14:00 report What has happened since nine. STILL OPEN AT 14:00 2 Hold 2 inspection and securing SECURING INCOMPLETE Inspect the instrument supports. Secure whatever needs it. WHAT WAS FOUND Sam found a loose support at 13:50. WHAT WAS DONE Strap tensioners hand-tightened; the deck fitting still needs tools. STILL OPEN Support not fully secured CREW Sam lead Hold 2 support check Evidence card · Hold 2 · 13:50 · Sam NEW Sea-chest maintenance NOT STARTED Stage 1: clean the seawater filter. Stage 2: check the cooling flow. Nobody assigned. STILL OPEN Engine maintenance outstanding FINISHED THIS MORNING 2 Radio: call ships offshore COMPLETED Claire reached F/V Northern Star at 13:10. Claire can do Radio: Northern Star NEW Local weather log COMPLETED Pressure log finished after the 13:00 reading. Captain can do Pressure log NEW The crew Rules Captain You Command navigation can assist Assigned · Weather Claire Navigation radio weather Assigned · Radio Marek Engineering repairs carpentry Reserve Sam Scientific cargo instruments Assigned · Hold 2 Jonas · Off Duty · asleep after the night watch Reserve Assignments change only if something important comes up. Continue",
+  "revise_moved": "Today’s Work Records & Log 4 DAY 23 · 14:00 ST Assign Marek to Hold 2? Marek has not been given a task today. He is on routine duties. STILL OPEN AT 14:00 2 Hold 2 inspection and securing SECURING INCOMPLETE Inspect the instrument supports. Secure whatever needs it. Sam lead Marek heavy work WHAT WAS FOUND Sam found a loose support at 13:50. WHAT WAS DONE Strap tensioners hand-tightened; the deck fitting still needs tools. STILL OPEN Support not fully secured Hold 2 support check Evidence card · Hold 2 · 13:50 · Sam NEW Sea-chest maintenance NOT STARTED Stage 1: clean the seawater filter. Stage 2: check the cooling flow. Nobody assigned. STILL OPEN Engine maintenance outstanding FINISHED THIS MORNING 2 Radio: call ships offshore COMPLETED Claire reached F/V Northern Star at 13:10. Claire can do Radio: Northern Star NEW Local weather log COMPLETED Pressure log finished after the 13:00 reading. Captain can do Pressure log NEW The crew Rules · Only Marek can be moved now. Captain Assigned · Weather Claire Assigned · Radio Marek Moving to Hold 2 · not confirmed Sam Assigned · Hold 2 Jonas · Off Duty · asleep after the night watch AVAILABLE RECORDS Hold 2 support check Records & Log Opening a record leaves this board as it is. Nothing is confirmed until you choose below. Not confirmed yet. Drag Marek back to short_null to keep the plan. DECISION CONSEQUENCES Assign Marek to Hold 2 Marek works with Sam in Hold 2 this afternoon and securing can continue. This is his one task for today; his routine rounds run late. Don’t Send Marek Marek stays on routine duties. The Hold 2 support remains not fully secured today. Don’t Send Marek Assign Marek to Hold 2",
+  "revise_open": "Today’s Work Records & Log 4 DAY 23 · 14:00 ST Assign Marek to Hold 2? Marek has not been given a task today. He is on routine duties. STILL OPEN AT 14:00 2 Hold 2 inspection and securing SECURING INCOMPLETE Inspect the instrument supports. Secure whatever needs it. Sam lead + Assign WHAT WAS FOUND Sam found a loose support at 13:50. WHAT WAS DONE Strap tensioners hand-tightened; the deck fitting still needs tools. STILL OPEN Support not fully secured Hold 2 support check Evidence card · Hold 2 · 13:50 · Sam NEW Sea-chest maintenance NOT STARTED Stage 1: clean the seawater filter. Stage 2: check the cooling flow. Nobody assigned. STILL OPEN Engine maintenance outstanding FINISHED THIS MORNING 2 Radio: call ships offshore COMPLETED Claire reached F/V Northern Star at 13:10. Claire can do Radio: Northern Star NEW Local weather log COMPLETED Pressure log finished after the 13:00 reading. Captain can do Pressure log NEW The crew Rules · Only Marek can be moved now. Captain Assigned · Weather Claire Assigned · Radio Marek Reserve Sam Assigned · Hold 2 Jonas · Off Duty · asleep after the night watch AVAILABLE RECORDS Hold 2 support check Records & Log Opening a record leaves this board as it is. Nothing is confirmed until you choose below. Drag Marek to Hold 2 to assign him (or tap Marek, then the place), or leave him on routine duties. DECISION CONSEQUENCES Assign Marek to Hold 2 Marek works with Sam in Hold 2 this afternoon and securing can continue. This is his one task for today; his routine rounds run late. Don’t Send Marek Marek stays on routine duties. The Hold 2 support remains not fully secured today. Don’t Send Marek Assign Marek to Hold 2",
+  "world": "LATENT_SLACK"
+ },
+ "C-": {
+  "cards": [
+   "EV_BRIEFING",
+   "EV_WX_CAPTAIN",
+   "EV_RADIO_CLAIRE",
+   "EV_HOLD2_FOUND",
+   "EV_NIGHT_LOG",
+   "EV_OLD_FAX"
+  ],
+  "confirm_run": "Start the day’s work? Radio: call ships offshore Claire Hold 2 inspection and securing Sam Sea-chest maintenance Nobody. Filter not cleaned and cooling flow not checked today. Local weather log Captain In reserve: Marek. Once work starts, the crew get on with it. Assignments change only if something important comes up. Back to the chart Start the Day’s Work",
+  "crew": [
+   "Captain You Command navigation can assist Assigned · Weather",
+   "Claire Navigation radio weather Assigned · Radio",
+   "Marek Engineering repairs carpentry Reserve",
+   "Sam Scientific cargo instruments Assigned · Hold 2"
+  ],
+  "decision": [
+   {
+    "commitments_changed": [],
+    "crew_changes": [],
+    "extra_work_requested": false,
+    "kept": true,
+    "kind": "EXTRA_WORK",
+    "lang": "en",
+    "reassignment_quota_used": false,
+    "scene": "d23_1400",
+    "type": "revision_decision"
+   }
+  ],
+  "flags": {
+   "cargo_unsecured": true,
+   "extra_work_declined": true,
+   "hold2_slack_found": true,
+   "plan_committed": true,
+   "radio_checkin": true,
+   "radio_ns": true,
+   "revision_available": true,
+   "revision_extra": true,
+   "revision_kept": true,
+   "sc_none": true,
+   "seen_EV_BRIEFING": true,
+   "seen_EV_HOLD2_FOUND": true,
+   "seen_EV_RADIO_CLAIRE": true,
+   "seen_EV_WX_CAPTAIN": true,
+   "wx_log_done": true
+  },
+  "journal": null,
+  "morale": {
+   "events": [],
+   "value": 6
+  },
+  "offered": true,
+  "persistent": {
+   "crew_morale": 6,
+   "morale_events": [],
+   "sam_film_remaining": 6
+  },
+  "report_end": "Today’s Work Records & Log 4 DAY 23 · 17:30 ST Task outcomes Where things stand before Point Meridian. Radio: call ships offshore COMPLETED Try to reach ships further out for recent sea and weather reports. Claire can do Radio: Northern Star NEW RESULT Radio report logged. Hold 2 inspection and securing INSPECTION FINISHED Support not fully secured Inspect the instrument supports. Secure whatever needs it. Sam lead Empty Hold 2 support check NEW RESULT About 6 mm of side-to-side movement found at a rack 3 support. Tensioners hand-tightened; the deck fitting still needs tools. Not fully secured. Sea-chest maintenance NOT STARTED Engine maintenance outstanding Stage 1: clean the seawater filter. Stage 2: check the cooling flow. Empty RESULT Not started: filter not cleaned, cooling flow not checked. Local weather log COMPLETED Log our own pressure and humidity readings on the bridge through the morning. Captain can do Pressure log NEW RESULT Pressure log kept from 09:00 to 13:00. The crew Rules · What each of you did today. Captain You Command navigation can assist Assigned · Weather Claire Navigation radio weather Assigned · Radio Marek Engineering repairs carpentry Reserve Sam Scientific cargo instruments Assigned · Hold 2 Jonas · Off Duty · asleep after the night watch Reserve Assignments change only if something important comes up. Commitment: Day 24, 06:30 ST: scheduled radio check-in with F/V Northern Star. Continue",
+  "report_mid": "Today’s Work Records & Log 4 DAY 23 · 14:00 ST 14:00 report What has happened since nine. STILL OPEN AT 14:00 2 Hold 2 inspection and securing SECURING INCOMPLETE Inspect the instrument supports. Secure whatever needs it. WHAT WAS FOUND Sam found a loose support at 13:50. WHAT WAS DONE Strap tensioners hand-tightened; the deck fitting still needs tools. STILL OPEN Support not fully secured CREW Sam lead Hold 2 support check Evidence card · Hold 2 · 13:50 · Sam NEW Sea-chest maintenance NOT STARTED Stage 1: clean the seawater filter. Stage 2: check the cooling flow. Nobody assigned. STILL OPEN Engine maintenance outstanding FINISHED THIS MORNING 2 Radio: call ships offshore COMPLETED Claire reached F/V Northern Star at 13:10. Claire can do Radio: Northern Star NEW Local weather log COMPLETED Pressure log finished after the 13:00 reading. Captain can do Pressure log NEW The crew Rules Captain You Command navigation can assist Assigned · Weather Claire Navigation radio weather Assigned · Radio Marek Engineering repairs carpentry Reserve Sam Scientific cargo instruments Assigned · Hold 2 Jonas · Off Duty · asleep after the night watch Reserve Assignments change only if something important comes up. Continue",
+  "revise_open": "Today’s Work Records & Log 4 DAY 23 · 14:00 ST Assign Marek to Hold 2? Marek has not been given a task today. He is on routine duties. STILL OPEN AT 14:00 2 Hold 2 inspection and securing SECURING INCOMPLETE Inspect the instrument supports. Secure whatever needs it. Sam lead + Assign WHAT WAS FOUND Sam found a loose support at 13:50. WHAT WAS DONE Strap tensioners hand-tightened; the deck fitting still needs tools. STILL OPEN Support not fully secured Hold 2 support check Evidence card · Hold 2 · 13:50 · Sam NEW Sea-chest maintenance NOT STARTED Stage 1: clean the seawater filter. Stage 2: check the cooling flow. Nobody assigned. STILL OPEN Engine maintenance outstanding FINISHED THIS MORNING 2 Radio: call ships offshore COMPLETED Claire reached F/V Northern Star at 13:10. Claire can do Radio: Northern Star NEW Local weather log COMPLETED Pressure log finished after the 13:00 reading. Captain can do Pressure log NEW The crew Rules · Only Marek can be moved now. Captain Assigned · Weather Claire Assigned · Radio Marek Reserve Sam Assigned · Hold 2 Jonas · Off Duty · asleep after the night watch AVAILABLE RECORDS Hold 2 support check Records & Log Opening a record leaves this board as it is. Nothing is confirmed until you choose below. Drag Marek to Hold 2 to assign him (or tap Marek, then the place), or leave him on routine duties. DECISION CONSEQUENCES Assign Marek to Hold 2 Marek works with Sam in Hold 2 this afternoon and securing can continue. This is his one task for today; his routine rounds run late. Don’t Send Marek Marek stays on routine duties. The Hold 2 support remains not fully secured today. Don’t Send Marek Assign Marek to Hold 2",
+  "world": "LATENT_SLACK"
+ },
+ "D+": {
+  "cards": [
+   "EV_BRIEFING",
+   "EV_RADIO_CLAIRE",
+   "EV_HOLD2_FOUND_CAPT",
+   "EV_NIGHT_LOG",
+   "EV_OLD_FAX"
+  ],
+  "confirm_run": "Start the day’s work? Radio: call ships offshore Claire Hold 2 inspection and securing Sam + Captain Sea-chest maintenance Nobody. Filter not cleaned and cooling flow not checked today. Local weather log Nobody. No pressure log today. In reserve: Marek. Once work starts, the crew get on with it. Assignments change only if something important comes up. Back to the chart Start the Day’s Work",
+  "crew": [
+   "Captain You Command navigation can assist Reserve",
+   "Claire Navigation radio weather Assigned · Radio",
+   "Marek Engineering repairs carpentry Assigned · Hold 2",
+   "Sam Scientific cargo instruments Assigned · Hold 2"
+  ],
+  "decision": [
+   {
+    "commitments_changed": [
+     {
+      "crew": "CAPTAIN",
+      "from": "HOLD2"
+     }
+    ],
+    "crew_changes": [
+     {
+      "change": "left_confirmed_work",
+      "crew": "CAPTAIN",
+      "dispatch_used_today": true,
+      "from": "HOLD2",
+      "to": null
+     },
+     {
+      "change": "first_assignment",
+      "crew": "MAREK",
+      "dispatch_used_today": true,
+      "from": null,
+      "to": "HOLD2"
+     }
+    ],
+    "displaced": "CAPTAIN",
+    "extra_work_requested": true,
+    "from": null,
+    "kept": false,
+    "kind": "EXTRA_WORK",
+    "lang": "en",
+    "moved": "MAREK",
+    "reassignment_quota_used": true,
+    "scene": "d23_1400",
+    "to": "HOLD2",
+    "type": "revision_decision"
+   }
+  ],
+  "flags": {
+   "captain_in_hold2": true,
+   "cargo_resecured": true,
+   "extra_work_done": true,
+   "extra_work_requested": true,
+   "hold2_slack_found": true,
+   "plan_committed": true,
+   "radio_checkin": true,
+   "radio_ns": true,
+   "reassignment_used": true,
+   "revision_available": true,
+   "revision_displaced": true,
+   "revision_extra": true,
+   "revision_moved": true,
+   "sc_none": true,
+   "seen_EV_BRIEFING": true,
+   "seen_EV_HOLD2_FOUND_CAPT": true,
+   "seen_EV_RADIO_CLAIRE": true
+  },
+  "journal": null,
+  "morale": {
+   "events": [],
+   "value": 6
+  },
+  "offered": true,
+  "persistent": {
+   "crew_morale": 6,
+   "morale_events": [],
+   "reassignment_used": true,
+   "sam_film_remaining": 6
+  },
+  "quota_notice": "quota_d",
+  "report_end": "Today’s Work Records & Log 3 DAY 23 · 17:30 ST Task outcomes Where things stand before Point Meridian. Radio: call ships offshore COMPLETED Try to reach ships further out for recent sea and weather reports. Claire can do Radio: Northern Star NEW RESULT Radio report logged. Hold 2 inspection and securing INSPECTION FINISHED Loose support re-secured Inspect the instrument supports. Secure whatever needs it. Sam lead Marek heavy work Hold 2 support check NEW RESULT About 6 mm of side-to-side movement found at a rack 3 support. Re-secured: deck fitting refastened, tensioners re-tightened, extra lashing. Sea-chest maintenance NOT STARTED Engine maintenance outstanding Stage 1: clean the seawater filter. Stage 2: check the cooling flow. Empty RESULT Not started: filter not cleaned, cooling flow not checked. Local weather log NOT ASSIGNED TODAY Log our own pressure and humidity readings on the bridge through the morning. Empty RESULT Not done today. The crew Rules · What each of you did today. Captain You Command navigation can assist Reserve Claire Navigation radio weather Assigned · Radio Marek Engineering repairs carpentry Assigned · Hold 2 Sam Scientific cargo instruments Assigned · Hold 2 Jonas · Off Duty · asleep after the night watch Reserve Assignments change only if something important comes up. Commitment: Day 24, 06:30 ST: scheduled radio check-in with F/V Northern Star. Continue",
+  "report_mid": "Today’s Work Records & Log 3 DAY 23 · 14:00 ST 14:00 report What has happened since nine. STILL OPEN AT 14:00 3 Hold 2 inspection and securing SECURING INCOMPLETE Inspect the instrument supports. Secure whatever needs it. WHAT WAS FOUND Sam found a loose support at 13:50. WHAT WAS DONE Hand-tightened only. STILL OPEN Support not fully secured CREW Sam lead Captain assist only Hold 2 support check Evidence card · Hold 2 · 13:50 · Sam and Captain NEW Sea-chest maintenance NOT STARTED Stage 1: clean the seawater filter. Stage 2: check the cooling flow. Nobody assigned. STILL OPEN Engine maintenance outstanding Local weather log NOT ASSIGNED TODAY Log our own pressure and humidity readings on the bridge through the morning. Nobody assigned. FINISHED THIS MORNING 1 Radio: call ships offshore COMPLETED Claire reached F/V Northern Star at 13:10. Claire can do Radio: Northern Star NEW The crew Rules Captain You Command navigation can assist Assigned · Hold 2 Claire Navigation radio weather Assigned · Radio Marek Engineering repairs carpentry Reserve Sam Scientific cargo instruments Assigned · Hold 2 Jonas · Off Duty · asleep after the night watch Reserve Assignments change only if something important comes up. Continue",
+  "revise_moved": "Today’s Work Records & Log 3 DAY 23 · 14:00 ST Assign Marek to Hold 2? Marek has not been given a task today. He is on routine duties. STILL OPEN AT 14:00 3 Hold 2 inspection and securing SECURING INCOMPLETE Inspect the instrument supports. Secure whatever needs it. Sam lead Marek heavy work WHAT WAS FOUND Sam found a loose support at 13:50. WHAT WAS DONE Hand-tightened only. STILL OPEN Support not fully secured Hold 2 support check Evidence card · Hold 2 · 13:50 · Sam and Captain NEW Sea-chest maintenance NOT STARTED Stage 1: clean the seawater filter. Stage 2: check the cooling flow. Nobody assigned. STILL OPEN Engine maintenance outstanding Local weather log NOT ASSIGNED TODAY Log our own pressure and humidity readings on the bridge through the morning. Nobody assigned. FINISHED THIS MORNING 1 Radio: call ships offshore COMPLETED Claire reached F/V Northern Star at 13:10. Claire can do Radio: Northern Star NEW The crew Rules · Only Marek can be moved now. Captain Reserve Claire Assigned · Radio Marek Moving to Hold 2 · not confirmed Sam Assigned · Hold 2 Jonas · Off Duty · asleep after the night watch AVAILABLE RECORDS Hold 2 support check Records & Log Opening a record leaves this board as it is. Nothing is confirmed until you choose below. Not confirmed yet. Drag Marek back to short_null to keep the plan. DECISION CONSEQUENCES Assign Marek to Hold 2 Hold 2 securing can continue. This is Marek’s one task for today; his routine rounds run late. Don’t Send Marek Marek stays on routine duties. The Hold 2 support remains not fully secured today. This is your only reassignment for Days 23–24. Don’t Send Marek Assign Marek to Hold 2",
+  "revise_open": "Today’s Work Records & Log 3 DAY 23 · 14:00 ST Assign Marek to Hold 2? Marek has not been given a task today. He is on routine duties. STILL OPEN AT 14:00 3 Hold 2 inspection and securing SECURING INCOMPLETE Inspect the instrument supports. Secure whatever needs it. Sam lead Captain assist only Marek can take this place WHAT WAS FOUND Sam found a loose support at 13:50. WHAT WAS DONE Hand-tightened only. STILL OPEN Support not fully secured Hold 2 support check Evidence card · Hold 2 · 13:50 · Sam and Captain NEW Sea-chest maintenance NOT STARTED Stage 1: clean the seawater filter. Stage 2: check the cooling flow. Nobody assigned. STILL OPEN Engine maintenance outstanding Local weather log NOT ASSIGNED TODAY Log our own pressure and humidity readings on the bridge through the morning. Nobody assigned. FINISHED THIS MORNING 1 Radio: call ships offshore COMPLETED Claire reached F/V Northern Star at 13:10. Claire can do Radio: Northern Star NEW The crew Rules · Only Marek can be moved now. Captain Assigned · Hold 2 Claire Assigned · Radio Marek Reserve Sam Assigned · Hold 2 Jonas · Off Duty · asleep after the night watch AVAILABLE RECORDS Hold 2 support check Records & Log Opening a record leaves this board as it is. Nothing is confirmed until you choose below. Drag Marek onto your place in Hold 2 to assign him (or tap Marek, then that place), or leave him on routine duties. DECISION CONSEQUENCES Assign Marek to Hold 2 Hold 2 securing can continue. This is Marek’s one task for today; his routine rounds run late. Don’t Send Marek Marek stays on routine duties. The Hold 2 support remains not fully secured today. This is your only reassignment for Days 23–24. Don’t Send Marek Assign Marek to Hold 2",
+  "world": "LATENT_SLACK"
+ },
+ "D-": {
+  "cards": [
+   "EV_BRIEFING",
+   "EV_RADIO_CLAIRE",
+   "EV_HOLD2_FOUND_CAPT",
+   "EV_NIGHT_LOG",
+   "EV_OLD_FAX"
+  ],
+  "confirm_run": "Start the day’s work? Radio: call ships offshore Claire Hold 2 inspection and securing Sam + Captain Sea-chest maintenance Nobody. Filter not cleaned and cooling flow not checked today. Local weather log Nobody. No pressure log today. In reserve: Marek. Once work starts, the crew get on with it. Assignments change only if something important comes up. Back to the chart Start the Day’s Work",
+  "crew": [
+   "Captain You Command navigation can assist Assigned · Hold 2",
+   "Claire Navigation radio weather Assigned · Radio",
+   "Marek Engineering repairs carpentry Reserve",
+   "Sam Scientific cargo instruments Assigned · Hold 2"
+  ],
+  "decision": [
+   {
+    "commitments_changed": [],
+    "crew_changes": [],
+    "extra_work_requested": false,
+    "kept": true,
+    "kind": "EXTRA_WORK",
+    "lang": "en",
+    "reassignment_quota_used": false,
+    "scene": "d23_1400",
+    "type": "revision_decision"
+   }
+  ],
+  "flags": {
+   "captain_in_hold2": true,
+   "cargo_unsecured": true,
+   "extra_work_declined": true,
+   "hold2_slack_found": true,
+   "plan_committed": true,
+   "radio_checkin": true,
+   "radio_ns": true,
+   "revision_available": true,
+   "revision_extra": true,
+   "revision_kept": true,
+   "sc_none": true,
+   "seen_EV_BRIEFING": true,
+   "seen_EV_HOLD2_FOUND_CAPT": true,
+   "seen_EV_RADIO_CLAIRE": true
+  },
+  "journal": null,
+  "morale": {
+   "events": [],
+   "value": 6
+  },
+  "offered": true,
+  "persistent": {
+   "crew_morale": 6,
+   "morale_events": [],
+   "sam_film_remaining": 6
+  },
+  "report_end": "Today’s Work Records & Log 3 DAY 23 · 17:30 ST Task outcomes Where things stand before Point Meridian. Radio: call ships offshore COMPLETED Try to reach ships further out for recent sea and weather reports. Claire can do Radio: Northern Star NEW RESULT Radio report logged. Hold 2 inspection and securing INSPECTION FINISHED Support not fully secured Inspect the instrument supports. Secure whatever needs it. Sam lead Captain assist only Hold 2 support check NEW RESULT About 6 mm of side-to-side movement found at a rack 3 support. Tensioners hand-tightened and one lashing added; the deck fitting still needs tools. Not fully secured. Sea-chest maintenance NOT STARTED Engine maintenance outstanding Stage 1: clean the seawater filter. Stage 2: check the cooling flow. Empty RESULT Not started: filter not cleaned, cooling flow not checked. Local weather log NOT ASSIGNED TODAY Log our own pressure and humidity readings on the bridge through the morning. Empty RESULT Not done today. The crew Rules · What each of you did today. Captain You Command navigation can assist Assigned · Hold 2 Claire Navigation radio weather Assigned · Radio Marek Engineering repairs carpentry Reserve Sam Scientific cargo instruments Assigned · Hold 2 Jonas · Off Duty · asleep after the night watch Reserve Assignments change only if something important comes up. Commitment: Day 24, 06:30 ST: scheduled radio check-in with F/V Northern Star. Continue",
+  "report_mid": "Today’s Work Records & Log 3 DAY 23 · 14:00 ST 14:00 report What has happened since nine. STILL OPEN AT 14:00 3 Hold 2 inspection and securing SECURING INCOMPLETE Inspect the instrument supports. Secure whatever needs it. WHAT WAS FOUND Sam found a loose support at 13:50. WHAT WAS DONE Hand-tightened only. STILL OPEN Support not fully secured CREW Sam lead Captain assist only Hold 2 support check Evidence card · Hold 2 · 13:50 · Sam and Captain NEW Sea-chest maintenance NOT STARTED Stage 1: clean the seawater filter. Stage 2: check the cooling flow. Nobody assigned. STILL OPEN Engine maintenance outstanding Local weather log NOT ASSIGNED TODAY Log our own pressure and humidity readings on the bridge through the morning. Nobody assigned. FINISHED THIS MORNING 1 Radio: call ships offshore COMPLETED Claire reached F/V Northern Star at 13:10. Claire can do Radio: Northern Star NEW The crew Rules Captain You Command navigation can assist Assigned · Hold 2 Claire Navigation radio weather Assigned · Radio Marek Engineering repairs carpentry Reserve Sam Scientific cargo instruments Assigned · Hold 2 Jonas · Off Duty · asleep after the night watch Reserve Assignments change only if something important comes up. Continue",
+  "revise_open": "Today’s Work Records & Log 3 DAY 23 · 14:00 ST Assign Marek to Hold 2? Marek has not been given a task today. He is on routine duties. STILL OPEN AT 14:00 3 Hold 2 inspection and securing SECURING INCOMPLETE Inspect the instrument supports. Secure whatever needs it. Sam lead Captain assist only Marek can take this place WHAT WAS FOUND Sam found a loose support at 13:50. WHAT WAS DONE Hand-tightened only. STILL OPEN Support not fully secured Hold 2 support check Evidence card · Hold 2 · 13:50 · Sam and Captain NEW Sea-chest maintenance NOT STARTED Stage 1: clean the seawater filter. Stage 2: check the cooling flow. Nobody assigned. STILL OPEN Engine maintenance outstanding Local weather log NOT ASSIGNED TODAY Log our own pressure and humidity readings on the bridge through the morning. Nobody assigned. FINISHED THIS MORNING 1 Radio: call ships offshore COMPLETED Claire reached F/V Northern Star at 13:10. Claire can do Radio: Northern Star NEW The crew Rules · Only Marek can be moved now. Captain Assigned · Hold 2 Claire Assigned · Radio Marek Reserve Sam Assigned · Hold 2 Jonas · Off Duty · asleep after the night watch AVAILABLE RECORDS Hold 2 support check Records & Log Opening a record leaves this board as it is. Nothing is confirmed until you choose below. Drag Marek onto your place in Hold 2 to assign him (or tap Marek, then that place), or leave him on routine duties. DECISION CONSEQUENCES Assign Marek to Hold 2 Hold 2 securing can continue. This is Marek’s one task for today; his routine rounds run late. Don’t Send Marek Marek stays on routine duties. The Hold 2 support remains not fully secured today. This is your only reassignment for Days 23–24. Don’t Send Marek Assign Marek to Hold 2",
+  "world": "LATENT_SLACK"
+ },
+ "TEAM-": {
+  "cards": [
+   "EV_BRIEFING",
+   "EV_WX_CAPTAIN",
+   "EV_RADIO_CLAIRE",
+   "EV_HOLD2_TEAM",
+   "EV_NIGHT_LOG",
+   "EV_OLD_FAX"
+  ],
+  "confirm_run": "Start the day’s work? Radio: call ships offshore Claire Hold 2 inspection and securing Sam + Marek Sea-chest maintenance Nobody. Filter not cleaned and cooling flow not checked today. Local weather log Captain Once work starts, the crew get on with it. Assignments change only if something important comes up. Back to the chart Start the Day’s Work",
+  "crew": [
+   "Captain You Command navigation can assist Assigned · Weather",
+   "Claire Navigation radio weather Assigned · Radio",
+   "Marek Engineering repairs carpentry Assigned · Hold 2",
+   "Sam Scientific cargo instruments Assigned · Hold 2"
+  ],
+  "decision": [],
+  "flags": {
+   "cargo_resecured": true,
+   "h2_team_slack": true,
+   "plan_committed": true,
+   "radio_checkin": true,
+   "radio_ns": true,
+   "sc_none": true,
+   "seen_EV_BRIEFING": true,
+   "seen_EV_HOLD2_TEAM": true,
+   "seen_EV_RADIO_CLAIRE": true,
+   "seen_EV_WX_CAPTAIN": true,
+   "wx_log_done": true
+  },
+  "journal": null,
+  "morale": {
+   "events": [],
+   "value": 6
+  },
+  "offered": false,
+  "persistent": {
+   "crew_morale": 6,
+   "morale_events": [],
+   "sam_film_remaining": 6
+  },
+  "report_end": "Today’s Work Records & Log 4 DAY 23 · 17:30 ST Task outcomes Where things stand before Point Meridian. Radio: call ships offshore COMPLETED Try to reach ships further out for recent sea and weather reports. Claire can do Radio: Northern Star NEW RESULT Radio report logged. Hold 2 inspection and securing INSPECTION FINISHED Loose support re-secured Inspect the instrument supports. Secure whatever needs it. Sam lead Marek heavy work Hold 2 support check NEW RESULT About 6 mm of side-to-side movement found at a rack 3 support. Re-secured: deck fitting refastened, tensioners re-tightened, extra lashing. Sea-chest maintenance NOT STARTED Engine maintenance outstanding Stage 1: clean the seawater filter. Stage 2: check the cooling flow. Empty RESULT Not started: filter not cleaned, cooling flow not checked. Local weather log COMPLETED Log our own pressure and humidity readings on the bridge through the morning. Captain can do Pressure log NEW RESULT Pressure log kept from 09:00 to 13:00. The crew Rules · What each of you did today. Captain You Command navigation can assist Assigned · Weather Claire Navigation radio weather Assigned · Radio Marek Engineering repairs carpentry Assigned · Hold 2 Sam Scientific cargo instruments Assigned · Hold 2 Jonas · Off Duty · asleep after the night watch Reserve Assignments change only if something important comes up. Commitment: Day 24, 06:30 ST: scheduled radio check-in with F/V Northern Star. Continue",
+  "report_mid": "Today’s Work Records & Log 4 DAY 23 · 14:00 ST 14:00 report What has happened since nine. STILL OPEN AT 14:00 1 Sea-chest maintenance NOT STARTED Stage 1: clean the seawater filter. Stage 2: check the cooling flow. Nobody assigned. STILL OPEN Engine maintenance outstanding FINISHED THIS MORNING 3 Radio: call ships offshore COMPLETED Claire reached F/V Northern Star at 13:10. Claire can do Radio: Northern Star NEW Hold 2 inspection and securing INSPECTION FINISHED Sam and Marek found a loose support and re-secured it. Loose support re-secured Sam lead Marek heavy work Hold 2 support check NEW Local weather log COMPLETED Pressure log finished after the 13:00 reading. Captain can do Pressure log NEW The crew Rules Captain You Command navigation can assist Assigned · Weather Claire Navigation radio weather Assigned · Radio Marek Engineering repairs carpentry Assigned · Hold 2 Sam Scientific cargo instruments Assigned · Hold 2 Jonas · Off Duty · asleep after the night watch Reserve Assignments change only if something important comes up. Continue",
+  "world": "LATENT_SLACK"
+ }
+}

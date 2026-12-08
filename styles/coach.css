@@ -1,0 +1,16 @@
+/* coach */
+/* Contextual hint: a small note hanging under the top-bar button it is about */
+#hud-hint { position: fixed; z-index: 60; max-width: min(320px, 80vw); padding: 8px 12px; border-radius: 8px; pointer-events: none;
+  background: #f6e7bf; color: #18272d; border: 2px solid #e0a83c; box-shadow: 0 12px 26px -10px #000; font: 700 14px/1.35 var(--f-body); }
+#hud-hint::before { content: ""; position: absolute; bottom: 100%; left: var(--ax, 50%); margin-left: -8px; border: 8px solid transparent; border-bottom-color: #e0a83c; }
+.has-hint { box-shadow: 0 0 0 2px #f2c14e, 0 0 18px 4px rgba(255, 196, 96, .55); border-radius: 6px; }
+/* Day 11 board: a steady gold edge on Marek's card and the empty place; no pulse, no ring */
+.cb.is-replay .cb-guide { outline: 0; box-shadow: 0 0 0 2px #d9a441; animation: none; }
+/* quiet inline note in the paper layout */
+.jb .jb-note { margin: 6px 0 0; font: italic 400 15px/1.35 Alegreya, Georgia, serif; color: #5e5743; }
+.cb #cb-title:focus { outline: none; }
+/* facilitator: playtest data */
+.pt-box { margin-top: 12px; padding-top: 10px; border-top: 1px solid #ffffff22; }
+.pt-box h4 { margin: 0 0 8px; font: 600 12px/1 var(--f-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--signal, #f2c14e); }
+.pt-code { display: flex; gap: 8px; } .pt-code input { width: 110px; padding: 7px 9px; border-radius: 6px; border: 1px solid #ffffff40; background: #0f161a; color: inherit; font: 600 14px var(--f-mono); text-transform: uppercase; }
+.pt-kv b { font-weight: 600; } .pt-fail { color: #ff8f7a; font-weight: 700; } .pt-msg { min-height: 1.2em; color: #bfe3c0; }

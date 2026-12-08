@@ -1,0 +1,212 @@
+{
+ "note": "Extract of the V3.3 bilingual catalogue (Northlight_D23Bridge_D24_D25_Bilingual_Strings_V3_3.json, Inner V1.4 handoff package): only the reused lines the inner generator cannot take from the corrected content/route-outer files. Unchanged entries. Also the two lines taken from the catalogue on purpose because they keep their live value ({{overdueSingleCoreName}}, {{queuedCoreName}}).",
+ "strings": [
+  {
+   "id": "NL_D24_02_020",
+   "scene": "D24-02",
+   "speaker": "UI / Choice",
+   "zh": "直接打开今日派工板（09:00）",
+   "en": "Open today's assignment board (09:00)",
+   "when": "`Always`",
+   "placeholders": "`—`"
+  },
+  {
+   "id": "NL_D24_04_001",
+   "scene": "D24-04",
+   "speaker": "UI / Task Card Title",
+   "zh": "二号货舱：检查与加固（`C23-H2`）",
+   "en": "Hold 2: Inspect & Secure (`C23-H2`)",
+   "when": "`c23H2 === 'NOT_INSPECTED'`",
+   "placeholders": "`—`"
+  },
+  {
+   "id": "NL_D24_04_002",
+   "scene": "D24-04",
+   "speaker": "UI / Task Card Body",
+   "zh": "二号货舱尚未正式检查，需确认货箱与支撑结构状态并按需加固。若今日未处理，明天须优先安排。可执行：Sam（检查与临时收紧，不可完成结构工具加固）/ Marek（结构检查与工具加固）；Hold 2 同时最多两人，可 Sam+Marek、Sam+Captain（Captain 仅协助）、Marek+Captain（Captain 仅协助）。",
+   "en": "Hold 2 has not had a formal inspection yet. Check the crates and support structure and secure as needed. If left unfinished today, it becomes mandatory tomorrow. Eligible: Sam (inspection and temporary securing; cannot complete structural tool securing) / Marek (structural inspection and tool securing); Hold 2 accepts up to 2 crew: Sam + Marek, Sam + Captain (Captain assist only), or Marek + Captain (Captain assist only).",
+   "when": "`c23H2 === 'NOT_INSPECTED'`",
+   "placeholders": "`—`"
+  },
+  {
+   "id": "NL_D24_04_003",
+   "scene": "D24-04",
+   "speaker": "UI / Task Card Title",
+   "zh": "二号货舱：支架工具加固（`C23-H2`）",
+   "en": "Hold 2: Tool-Secure Support Frame (`C23-H2`)",
+   "when": "`c23H2 === 'INSPECTED_UNRESOLVED'`",
+   "placeholders": "`—`"
+  },
+  {
+   "id": "NL_D24_04_004",
+   "scene": "D24-04",
+   "speaker": "UI / Task Card Body",
+   "zh": "昨天查出支架存在 6 毫米横向松动，尚未用工具加固。若今日未处理，明天须优先安排。工具加固必须由 Marek 完成（可携 Captain 作为第二人协助）。若当前记录还允许 `TEMPORARY_SECURE` 可选阶段，Sam 可以完成可选工作，但不能因此关闭 Core；资格以实际可做阶段为准。",
+   "en": "Yesterday's inspection found 6 mm of lateral looseness in the support frame, not yet tool-secured. If left unfinished today, it becomes mandatory tomorrow. Tool securing requires Marek (Captain may join as second crew to assist). If current records still allow the optional `TEMPORARY_SECURE` stage, Sam may perform that optional work, but it does not close the Core; eligibility follows available stages.",
+   "when": "`c23H2 === 'INSPECTED_UNRESOLVED'`",
+   "placeholders": "`—`"
+  },
+  {
+   "id": "NL_D24_04_005",
+   "scene": "D24-04",
+   "speaker": "UI / Task Card Title",
+   "zh": "海底阀箱维护（`C23-SC`）",
+   "en": "Sea-Chest Maintenance (`C23-SC`)",
+   "when": "`!c23Sc.resolved`",
+   "placeholders": "`—`"
+  },
+  {
+   "id": "NL_D24_04_006",
+   "scene": "D24-04",
+   "speaker": "UI / Task Card Body",
+   "zh": "滤网昨天已清理复装，还差冷却水流核查。若今日未收尾，明天须优先安排。可执行：仅 Marek。",
+   "en": "Filter was cleaned and reassembled yesterday; cooling-flow check still pending. If left unfinished today, it becomes mandatory tomorrow. Eligible: Marek only.",
+   "when": "`!c23Sc.resolved && sc.stage1`",
+   "placeholders": "`—`"
+  },
+  {
+   "id": "NL_D24_04_007",
+   "scene": "D24-04",
+   "speaker": "UI / Task Card Body",
+   "zh": "需完成滤网清理复装与冷却水流核查两阶段。若今日未处理，明天须优先安排。可执行：仅 Marek。",
+   "en": "Requires both filter cleaning/reassembly and cooling-flow check. If left unfinished today, it becomes mandatory tomorrow. Eligible: Marek only.",
+   "when": "`!c23Sc.resolved && !sc.stage1`",
+   "placeholders": "`—`"
+  },
+  {
+   "id": "NL_D24_04_012",
+   "scene": "D24-04",
+   "speaker": "UI / Button",
+   "zh": "确认派工，推进航程",
+   "en": "Confirm Assignments & Advance",
+   "when": "`Always`",
+   "placeholders": "`—`"
+  },
+  {
+   "id": "NL_D24_10_006",
+   "scene": "D24-10",
+   "speaker": "UI / Hotspot",
+   "zh": "和拿相机的 Sam 聊两句",
+   "en": "Talk with Sam (Holding the Camera)",
+   "when": "`Always`",
+   "placeholders": "`—`"
+  },
+  {
+   "id": "NL_D24_10_014",
+   "scene": "D24-10",
+   "speaker": "UI / Hotspot",
+   "zh": "去餐厅看看照片墙",
+   "en": "Check the Photo Wall in the Mess",
+   "when": "`Always`",
+   "placeholders": "`—`"
+  },
+  {
+   "id": "NL_D24_10_015",
+   "scene": "D24-10",
+   "speaker": "UI / Button",
+   "zh": "结束今日，进入夜班交接",
+   "en": "End Day, Hand Over to Night Watch",
+   "when": "`Always`",
+   "placeholders": "`—`"
+  },
+  {
+   "id": "NL_D24_UI_CORE_001",
+   "scene": "D24-08",
+   "speaker": "UI / Core Result Card",
+   "zh": "已完成 — Hold 2 已正式加固，Day 25 不再因本项强制占用 Marek。",
+   "en": "Completed — Hold 2 has been tool-secured; this Core will not lock Marek on Day 25.",
+   "when": "HOLD2 resolved",
+   "placeholders": "—"
+  },
+  {
+   "id": "NL_D24_UI_CORE_002",
+   "scene": "D24-08",
+   "speaker": "UI / Core Result Card",
+   "zh": "已完成检查 — 工具加固仍待 Marek；若 Day 24 末仍未解决，Day 25 将强制派工。",
+   "en": "Inspection complete — Marek's tool securing is still pending; if unresolved at day end, Day 25 mandatory assignment applies.",
+   "when": "HOLD2 inspected && !HOLD2.resolved",
+   "placeholders": "—"
+  },
+  {
+   "id": "NL_D24_UI_CORE_003",
+   "scene": "D24-08",
+   "speaker": "UI / Core Result Card",
+   "zh": "已完成 — 海底阀箱滤网与冷却水流核查均已签结。",
+   "en": "Completed — Sea-chest filter and cooling-flow stages are signed off.",
+   "when": "SEA_CHEST.resolved",
+   "placeholders": "—"
+  },
+  {
+   "id": "NL_D25_01_005",
+   "scene": "D25-01",
+   "speaker": "Marek",
+   "zh": "“{{overdueSingleCoreName}}今天到第三天了，船长。今天这项工作必须先排给我，具体能收完哪些阶段，得照实际检查和进度记。”",
+   "en": "\"{{overdueSingleCoreName}} is into day three now, Captain. That has to take my shift first today—what gets signed off depends on the actual check and work down there.\"",
+   "when": "`Single overdue Core (C23-H2 INSPECTED_UNRESOLVED or C23-SC)`",
+   "placeholders": "`{{overdueSingleCoreName}}`"
+  },
+  {
+   "id": "NL_D25_01_011",
+   "scene": "D25-01",
+   "speaker": "UI / Choice",
+   "zh": "直接打开 Day 25 派工板（09:00）",
+   "en": "Open Day 25 assignment board (09:00)",
+   "when": "`Always`",
+   "placeholders": "`—`"
+  },
+  {
+   "id": "NL_D25_03_001",
+   "scene": "D25-03",
+   "speaker": "UI / Mandatory Notice",
+   "zh": "这项旧维修今天已进入必须执行的班次。Marek 已被安排负责；完成情况将在下午按实际工作记录结算。",
+   "en": "This inherited maintenance task has entered its mandatory shift today. Marek is assigned to cover it; actual completion will be settled this afternoon based on work performed.",
+   "when": "`marekLockState === 'LOCKED_SINGLE'`",
+   "placeholders": "`{{overdueSingleCoreName}}`"
+  },
+  {
+   "id": "NL_D25_03_002",
+   "scene": "D25-03",
+   "speaker": "UI / Mandatory Prompt",
+   "zh": "二号货舱与海底阀箱今天都已进入必须执行的班次。Marek 一天只能承担一个主项，请决定今天先处理哪一个。",
+   "en": "Both Hold 2 and the sea-chest have entered their mandatory shift today. Marek can only take one primary job per day—choose which he prioritizes first.",
+   "when": "`marekLockState === 'LOCKED_DUAL_CHOOSE'`",
+   "placeholders": "`—`"
+  },
+  {
+   "id": "NL_D25_03_003",
+   "scene": "D25-03",
+   "speaker": "UI / Button",
+   "zh": "先处理二号货舱（Hold 2）",
+   "en": "Prioritize Hold 2",
+   "when": "`marekLockState === 'LOCKED_DUAL_CHOOSE'`",
+   "placeholders": "`—`"
+  },
+  {
+   "id": "NL_D25_03_004",
+   "scene": "D25-03",
+   "speaker": "UI / Button",
+   "zh": "先处理海底阀箱（Sea-chest）",
+   "en": "Prioritize Sea-Chest",
+   "when": "`marekLockState === 'LOCKED_DUAL_CHOOSE'`",
+   "placeholders": "`—`"
+  },
+  {
+   "id": "NL_D25_06_007",
+   "scene": "D25-06",
+   "speaker": "Narrator (Log)",
+   "zh": "日志底端安静记着：{{queuedCoreName}} 仍未解决，Day 25 结束时进入逾期队列，带入 Day 26。",
+   "en": "A quiet line sits at the foot of the log: {{queuedCoreName}} remains unresolved and enters the overdue queue at the end of Day 25, carrying into Day 26.",
+   "when": "`Dual-due && unselected Core unresolved`",
+   "placeholders": "`{{queuedCoreName}}`"
+  },
+  {
+   "id": "NL_D25_07_002",
+   "scene": "D25-07",
+   "speaker": "UI / Button",
+   "zh": "写夜班航行日志",
+   "en": "Write Night Log",
+   "when": "`Always`",
+   "placeholders": "`—`"
+  }
+ ]
+}

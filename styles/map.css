@@ -1,0 +1,50 @@
+/* map */
+.navmap { position: fixed; inset: var(--nm-top, 90px) 0 0 0; z-index: 120; display: grid; place-items: start center; padding: 0 max(16px, 2vw) 18px; background: rgba(6, 14, 18, .72); overflow: auto; }
+.nm-card { width: min(1240px, 100%); background: #132a31; border: 1px solid #c8922e; border-radius: 10px; box-shadow: 0 18px 48px rgba(0,0,0,.55); padding: 14px 18px 18px; color: #e9e3cf; }
+.nm-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; margin-bottom: 10px; }
+.nm-head h2 { margin: 0; font: 700 26px/1.15 Alegreya, Georgia, serif; color: #f3e9cc; }
+.nm-head p { margin: 2px 0 0; font: 500 12px/1.3 'IBM Plex Mono', ui-monospace, monospace; letter-spacing: .08em; text-transform: uppercase; color: #a9bcc0; }
+.nm-x { flex: none; background: #0f1d22; color: #f3e9cc; border: 1px solid #c8922e; border-radius: 6px; padding: 8px 12px; font: 600 14px/1 Inter, system-ui, sans-serif; cursor: pointer; }
+.nm-x:hover, .nm-go:hover { background: #1b3540; }
+.nm-body { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 16px; align-items: stretch; }
+.nm-chart { min-width: 0; }
+.nm-svg { display: block; width: 100%; height: auto; max-height: calc(100vh - var(--nm-top, 90px) - 120px); border-radius: 6px; }
+.nm-paper { fill: #efe3c4; } .nm-border { fill: none; stroke: #9b7b3f; stroke-width: 2; }
+.nm-grid line { stroke: #b9a77c; stroke-width: 1; opacity: .35; }
+.nm-rose circle { fill: none; stroke: #9b7b3f; stroke-width: 1.2; opacity: .7; } .nm-rose path { fill: #d9c79b; stroke: #9b7b3f; stroke-width: 1.2; } .nm-rose .nm-rose-n { fill: #9b7b3f; }
+.nm-rose text, .nm-small { font: 500 14px 'IBM Plex Mono', ui-monospace, monospace; fill: #6b5a3c; letter-spacing: .04em; }
+.nm-title { font: 700 22px Alegreya, Georgia, serif; fill: #2a3a40; }
+.nm-track { fill: none; stroke: #3a4a50; stroke-width: 2.5; stroke-dasharray: 3 7; stroke-linecap: round; opacity: .7; }
+.nm-track.nm-sailed { stroke-dasharray: none; opacity: .85; }
+.nm-route { cursor: pointer; outline: none; }
+.nm-hit { fill: none; stroke: transparent; stroke-width: 34; pointer-events: stroke; } circle.nm-hit { fill: transparent; stroke: none; pointer-events: all; }
+.nm-line { fill: none; stroke-width: 4; stroke-linecap: round; stroke-dasharray: 12 8; pointer-events: none; }
+.nm-outer .nm-line { stroke: #2f5f7a; } .nm-inner .nm-line { stroke: #4f7a5f; }
+.nm-chan { fill: none; stroke: #4f7a5f; stroke-width: 16; opacity: .16; stroke-linecap: round; pointer-events: none; }
+.nm-route:hover .nm-line, .nm-route:focus-visible .nm-line, .nm-route.is-sel .nm-line { stroke-width: 7; }
+.nm-route.is-sel .nm-line { filter: drop-shadow(0 0 5px rgba(200,146,46,.9)); }
+.nm-route.is-committed .nm-line { stroke-dasharray: none; stroke-width: 7; }
+.nm-route.is-other .nm-line { opacity: .45; }
+.nm-rname { font: 700 20px Alegreya, Georgia, serif; } .nm-rname.is-other { opacity: .6; }
+.nm-on-outer { fill: #2f5f7a; color: #9cc3d6; } .nm-on-inner { fill: #3f6a50; color: #a9d0b6; }
+.nm-rsub { font: 500 13px 'IBM Plex Mono', ui-monospace, monospace; fill: #6b5a3c; }
+.nm-place { cursor: pointer; outline: none; }
+.nm-dot { fill: #efe3c4; stroke: #2a3a40; stroke-width: 3; } .nm-dest { fill: #c8922e; }
+.nm-place:hover .nm-dot, .nm-place:focus-visible .nm-dot, .nm-place.is-sel .nm-dot { stroke: #c8922e; stroke-width: 5; }
+.nm-name { font: 700 19px Alegreya, Georgia, serif; fill: #1f2d33; }
+.nm-ship circle { fill: #1f3345; stroke: #f0b64a; stroke-width: 2.5; } .nm-ship path { fill: #f3e9cc; }
+.nm-shiplab { font: 600 14px Inter, system-ui, sans-serif; fill: #1f3345; paint-order: stroke; stroke: #efe3c4; stroke-width: 5px; }
+.nm-info { background: #0f2127; border: 1px solid #2c4650; border-radius: 8px; padding: 14px 16px; font: 400 15px/1.45 Inter, system-ui, sans-serif; display: flex; flex-direction: column; gap: 6px; }
+.nm-info p { margin: 0; } .nm-info h3 { margin: 0; font: 700 24px/1.15 Alegreya, Georgia, serif; color: #f3e9cc; } .nm-info h3.nm-on-outer { color: #9cc3d6; } .nm-info h3.nm-on-inner { color: #a9d0b6; }
+.nm-info h4 { margin: 8px 0 0; font: 600 11px/1 'IBM Plex Mono', ui-monospace, monospace; letter-spacing: .12em; text-transform: uppercase; color: #c8a25a; }
+.nm-info ul { margin: 0; padding-left: 18px; } .nm-kind { font: 600 11px/1 'IBM Plex Mono', ui-monospace, monospace; letter-spacing: .14em; text-transform: uppercase; color: #a9bcc0; }
+.nm-sub, .nm-later, .nm-pick, .nm-shipline span { color: #a9bcc0; } .nm-shipline { margin-top: 8px !important; }
+.nm-state { margin-top: 10px !important; padding: 8px 10px; border-radius: 6px; background: #17313a; border-left: 3px solid #7f97a0; font-size: 14px; }
+.nm-state.is-committed { border-left-color: #f0b64a; color: #f6dca0; font-weight: 600; } .nm-state.is-other { opacity: .8; }
+.nm-go { margin-top: auto; background: #0f1d22; color: #f3e9cc; border: 1px solid #c8922e; border-radius: 6px; padding: 9px 12px; font: 600 14px/1 Inter, system-ui, sans-serif; cursor: pointer; }
+.navmap button:focus-visible, .nm-route:focus-visible .nm-hit, .nm-place:focus-visible .nm-hit { outline: 2px solid #f0b64a; outline-offset: 2px; }
+@media (max-width: 900px) { .nm-body { grid-template-columns: 1fr; } }
+.nm-route text { pointer-events: all; }
+
+/* [12-01] small chart lettering keeps a paper halo, so a route line passing near it never strikes through it */
+.nm-small, .nm-rsub, .nm-rname, .nm-name { paint-order: stroke; stroke: #efe3c4; stroke-width: 4px; stroke-linejoin: round; }

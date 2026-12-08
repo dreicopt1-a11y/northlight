@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="styles/base.css">
+<title>Voyage Prototype V2.3</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Stencil+One&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&amp;display=swap">
+<link rel="stylesheet" href="styles/style.css">
+<link rel="stylesheet" href="styles/chart.css">
+<link rel="stylesheet" href="styles/shared-ui.css">
+<!-- Shell styles override the shared styles above. Feature styles follow. -->
+<link rel="stylesheet" href="styles/ui-shell.css">
+<link rel="stylesheet" href="styles/journal23.css">
+<link rel="stylesheet" href="styles/coach.css">
+<link rel="stylesheet" href="styles/map.css">
+<link rel="stylesheet" href="styles/evidence-and-board.css">
+</head>
+<body>
+<div id="app">
+  <header class="hud" id="hud">
+    <div class="hud-brand" aria-hidden="true">
+      <svg viewBox="0 0 64 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M2 36l14-17 7 8 9-21 11 17 5-6 14 19"/><path d="M27 17l5 5 4-4" stroke-width="1.6"/><path d="M8 36h48" stroke-width="1.4" opacity=".6"/></svg>
+      <div><b>NORTHLIGHT</b><span>M/S CORMORANT</span></div>
+    </div>
+    <span class="hud-sep"></span>
+    <div class="hud-place"><span class="hud-period" id="hud-period">Now</span><span class="hud-when" id="hud-when"></span><span class="hud-where" id="hud-where"></span></div>
+    <span class="hud-sep"></span>
+    <div class="hud-timeline" id="hud-timeline" role="img">
+      <span class="tl-lab" id="tl-first">Day 1</span>
+      <span class="tl-track" aria-hidden="true"><span class="tl-done" id="tl-done"></span><span class="tl-start"></span><span class="tl-end"></span>
+        <span class="tl-ship" id="tl-ship"><em id="tl-now"></em><svg viewBox="0 0 54 30"><path d="M27 2v12" stroke="#EAC48A" stroke-width="1.6"/><path d="M28 2.5h9l-2.2 3 2.2 3h-9z" fill="#EAC48A"/><path d="M19 14h14v5H19z" fill="#EAC48A"/><path d="M4 19h46l-6 9H10z" fill="#C2543F" stroke="#12282D" stroke-width="1"/><path d="M6.4 22.5h41.2" stroke="#F3E9D7" stroke-width="1.2" opacity=".8"/></svg></span>
+      </span>
+      <span class="tl-lab" id="tl-last">Day 28</span>
+    </div>
+    <span class="hud-sep s2"></span>
+    <div class="hud-status" id="hud-status"></div>
+    <div class="hud-actions">
+      <div class="hud-navset" id="hud-navset">
+        <button type="button" class="chip nav" id="btn-map" aria-haspopup="dialog" aria-expanded="false"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 6.2l5.5-2v14.6l-5.5 2zM10 4.2l4.5 1.8v14.6L10 18.8zM16 6l5-1.8v14.6l-5 1.8z"/></svg><span class="nav-l" data-i18n="hud_map">Map</span></button>
+        <button type="button" class="chip nav" id="btn-voyage" aria-haspopup="dialog" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="6.2"/><circle cx="12" cy="12" r="1.8" fill="currentColor"/><path d="M12 1.5v4.3M12 18.2v4.3M1.5 12h4.3M18.2 12h4.3M4.6 4.6l3 3M16.4 16.4l3 3M19.4 4.6l-3 3M7.6 16.4l-3 3"/></svg><span class="nav-l" data-i18n="hud_voyage">Voyage</span></button>
+        <button type="button" class="chip nav" id="btn-look"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M1.8 12s3.8-6.6 10.2-6.6S22.2 12 22.2 12s-3.8 6.6-10.2 6.6S1.8 12 1.8 12z"/><circle cx="12" cy="12" r="3.2" fill="currentColor" stroke="none"/></svg><span class="nav-l" data-i18n="look">Look around</span></button>
+      </div>
+      <button type="button" class="chip nav nav-icon" id="btn-sound" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 9.2h3.8L12.5 5v14l-5.2-4.2H3.5z" fill="currentColor"/><path class="snd-on" d="M15.6 9.1a4.2 4.2 0 010 5.8M18.3 6.4a8 8 0 010 11.2"/><path class="snd-off" d="M16 9.5l5 5M21 9.5l-5 5"/></svg><span class="nav-l">Sound on</span></button>
+      <button type="button" class="chip nav nav-icon nav-gear" id="btn-settings" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M10.3 2h3.4l.5 2.6 1.7.7 2.2-1.5 2.4 2.4-1.5 2.2.7 1.7 2.6.5v3.4l-2.6.5-.7 1.7 1.5 2.2-2.4 2.4-2.2-1.5-1.7.7-.5 2.6h-3.4l-.5-2.6-1.7-.7-2.2 1.5-2.4-2.4 1.5-2.2-.7-1.7L2 13.7v-3.4l2.6-.5.7-1.7-1.5-2.2 2.4-2.4 2.2 1.5 1.7-.7zM12 8.5a3.5 3.5 0 100 7 3.5 3.5 0 000-7z"/></svg><span class="nav-l" data-i18n="settings">Settings</span></button>
+      <button type="button" class="chip chip-test" id="btn-test" aria-haspopup="dialog" data-i18n="test_data" hidden>Test data</button>
+    </div>
+    <section class="hud-pop" id="hud-voyage" hidden role="dialog" aria-labelledby="hud-voyage-h"></section>
+    <section class="hud-pop" id="hud-map" hidden role="dialog" aria-labelledby="hud-map-h"></section>
+  </header>
+
+  <main class="frame" id="frame">
+    <div class="stage" id="stage">
+      <div class="scene-motion" id="scene-motion">
+        <div class="world" id="world">
+          <div class="art" id="art"></div>
+          <div class="actors" id="actors"></div>
+          <div class="art fg" id="fg" aria-hidden="true"></div>
+        </div>
+        <div class="fx" aria-hidden="true"></div>
+        <div class="markers" id="markers"></div>
+        <div class="hotspots" id="hotspots"></div>
+      </div>
+      <div class="stage-tag" id="stage-tag" aria-hidden="true"></div>
+      <div class="layer inspect" id="inspect" hidden></div>
+      <div class="layer note" id="note" hidden></div>
+      <div class="layer title" id="title" hidden></div>
+      <div class="veil" id="veil"></div>
+      <div class="layer start" id="start">
+        <div class="start-card">
+          <!-- Opening card: when we are (the date; the mission sentence says Day 22), game title, who the player is, one line of context, mission, stakes, and start button. Language is set in Settings. -->
+          <p class="start-when" data-i18n="start_when">July 1998</p>
+          <h1 class="start-title"><span data-i18n="start_title">NORTHLIGHT: </span><span class="start-title-2" data-i18n="start_title_2">THE FINAL PASSAGE</span></h1>
+          <p class="start-sub" data-i18n="start_sub">You are the captain of the M/S Cormorant.</p>
+          <p class="start-lead" data-i18n="start_lead">Three weeks into the voyage, the Cormorant is already far from home. Decisions made along the way still shape what lies ahead.</p>
+          <div class="start-brief">
+            <section class="start-block" aria-labelledby="start-h-mission">
+              <h2 class="start-h" id="start-h-mission" data-i18n="start_h_mission">Your mission</h2>
+              <p class="start-p" data-i18n="start_mission">Your story begins on Day 22 of the voyage. Your mission is to deliver medical and scientific supplies to Northlight Research Station by Day 28, 07:30 ST.</p>
+            </section>
+            <section class="start-block" aria-labelledby="start-h-stakes">
+              <h2 class="start-h" id="start-h-stakes" data-i18n="start_h_stakes">What’s at stake</h2>
+              <p class="start-p" data-i18n="start_stakes">With a small crew and uncertain seas ahead, every choice trades off:</p>
+              <ul class="start-tags">
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><span data-i18n="start_t_schedule">Schedule</span></li>
+                <li><svg viewBox="0 0 36 28" fill="currentColor" aria-hidden="true"><circle cx="18" cy="8" r="5"/><path d="M8 27c0-7 4.5-11 10-11s10 4 10 11z"/><circle cx="6.5" cy="11" r="3.6" opacity=".75"/><path d="M0 26c0-5 2.6-8 6.5-8 1 0 1.9.2 2.7.6C7 20.8 6 23.5 5.8 26z" opacity=".75"/><circle cx="29.5" cy="11" r="3.6" opacity=".75"/><path d="M36 26c0-5-2.6-8-6.5-8-1 0-1.9.2-2.7.6 2.2 2.2 3.2 4.9 3.4 7.4z" opacity=".75"/></svg><span data-i18n="start_t_morale">Crew morale</span></li>
+                <li><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M16 3l12 6v14l-12 6-12-6V9z"/><path d="M4 9l12 6 12-6M16 15v14"/></svg><span data-i18n="start_t_cargo">Cargo safety</span></li>
+              </ul>
+            </section>
+          </div>
+          <button type="button" class="btn-primary" id="btn-start" data-i18n="start">Meet Your Crew</button>
+        </div>
+      </div>
+    </div>
+
+    <p class="tut" id="tut" role="status" hidden></p>
+    <section class="dialogue" id="dialogue" hidden>
+      <div class="dlg-head"><span class="dlg-name" id="dlg-name"></span><span class="dlg-tag" id="dlg-tag" data-i18n="placeholder" hidden>Placeholder</span></div>
+      <p class="dlg-note" id="dlg-note" hidden></p>
+      <p class="dlg-text" id="dlg-text" aria-hidden="true"></p>
+      <p class="dlg-hint" id="dlg-hint" hidden></p>
+      <div class="dlg-choices" id="dlg-choices" hidden></div>
+      <div class="dlg-foot">
+        <button type="button" class="mini" id="btn-history" data-i18n="history">History</button>
+        <button type="button" class="mini" id="btn-auto" aria-pressed="false" data-i18n="auto">Auto</button>
+        <span class="dlg-next" aria-hidden="true" data-i18n="continue">Continue ▸</span>
+      </div>
+    </section>
+    <p class="sr" id="dlg-sr" aria-live="polite"></p>
+  </main>
+
+  <div class="panel" id="panel" hidden role="dialog" aria-modal="true" aria-labelledby="panel-title">
+    <div class="panel-card">
+      <div class="panel-head"><h2 id="panel-title"></h2><button type="button" class="chip" id="panel-close" data-i18n="close">Close</button></div>
+      <div id="panel-body"></div>
+    </div>
+  </div>
+</div>
+
+<!-- Content: pack.js first, meta.js last. Each content file can still be edited on its own. -->
+<script src="content/pack.js"></script>
+<script src="content/prologue.js"></script>
+<script src="content/prologue.zh.js"></script>
+<script src="content/day23.js"></script>
+<script src="content/day23.zh.js"></script>
+<script src="content/galley.js"></script>
+<script src="content/galley.zh.js"></script>
+<!-- Route content: one pair of files per route. A route's story changes only its own pair. -->
+<script src="content/route-outer.js"></script>
+<script src="content/route-outer.zh.js"></script>
+<script src="content/route-inner.js"></script>
+<script src="content/route-inner.zh.js"></script>
+<script src="content/meta.js"></script>
+<!-- Boot barrier: decides fresh or resume before anything below initializes (docs: save-load-architecture, 6.1) -->
+<script src="src/core/save.js"></script>
+<script src="src/core/boot.js"></script>
+<!-- Systems -->
+<script src="src/art/art.js"></script>
+<script src="src/art/route-outer.art.js"></script>
+<script src="src/art/route-inner.art.js"></script>
+<script src="src/core/engine.js"></script>
+<script src="src/audio/sfx.js"></script>
+<script src="src/art/card-art.js"></script>
+<script src="src/gameplay/cards.js"></script>
+<script src="src/gameplay/chart.text.js"></script>
+<script src="src/gameplay/chart.hold2.js"></script>
+<script src="src/gameplay/chart.weather.js"></script>
+<script src="src/gameplay/chart.trace.js"></script>
+<script src="src/gameplay/chart.js"></script>
+<script src="src/gameplay/morale.js"></script>
+<script src="src/gameplay/campaign-state.js"></script>
+<script src="src/gameplay/task-lifecycle.js"></script>
+<script src="src/gameplay/dayflow.js"></script>
+<script src="src/gameplay/galley.js"></script>
+<script src="src/ui/hud.js"></script>
+<script src="src/ui/map.js"></script>
+<script src="src/ui/coach.js"></script>
+<script src="src/audio/recordings.js"></script>
+<script src="src/audio/route-outer.recordings.js"></script>
+<script src="src/audio/route-inner.recordings.js"></script>
+<script src="src/audio/audio.js"></script>
+<script src="src/playtest/telemetry.js"></script>
+<!-- [Save/Load stage 4 · U1] The player's save interface. Last: it reads the boot record and the engine, and places its
+     note beside the facilitator line that telemetry.js adds to the start card. -->
+<script src="src/ui/save-ui.js"></script>
+
+</body>
+</html>

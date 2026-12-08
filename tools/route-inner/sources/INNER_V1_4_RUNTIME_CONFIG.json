@@ -1,0 +1,536 @@
+{
+  "id": "INNER_V14_IMPLEMENTATION_BASELINE",
+  "status": "IMPLEMENTATION_DEFAULT",
+  "teamApproved": false,
+  "sourceReview": "https://chatgpt.com/s/t_6b14c46569788191b5205746e55a26b7",
+  "integrationContractVerified": false,
+  "crew": {
+    "cards": [
+      "Captain",
+      "Claire",
+      "Marek",
+      "Sam"
+    ],
+    "primaryCommitmentsPerPersonPerDay": 1,
+    "routineOperations": "BACKGROUND_ABSTRACTION",
+    "realtimeWatchRoster": false,
+    "captainPermanentlyLockedToBridge": false,
+    "criticalNavigation": {
+      "bridgeCharacters": [
+        "Captain",
+        "Claire"
+      ],
+      "pauseIncompatibleWork": true,
+      "preserveStages": true,
+      "grantExtraPrimaryAssignment": false,
+      "interruptPolicy": "Pause only actual conflicting work; do not roll back settled stages."
+    }
+  },
+  "gull": {
+    "fictionalAuthoredScenario": true,
+    "realWorldNavigationData": false,
+    "defaultScenario": "A_NORMAL",
+    "nodes": [
+      "H0_HOLDING",
+      "E0_ENTRANCE",
+      "X0_EXIT",
+      "W0_CAPE_VIEW"
+    ],
+    "holdingNode": {
+      "newProposal": false,
+      "availableInTheseFixtures": true,
+      "dayAndNightConditionsAuthored": true,
+      "holdingMethod": "Authored holding reach with bounded station-keeping route; represent as H0 node, not a claim of stationary anchoring.",
+      "fictionalMapLabel": {
+        "zh": "Gull Cut 西侧待航水域 H0",
+        "en": "Gull Cut west holding reach H0"
+      }
+    },
+    "day24StartMinute": 980,
+    "holdingToEntranceMinutes": 10,
+    "mainTransitMinutes": 30,
+    "exitToViewMinutes": 45,
+    "waitStepMinutes": 20,
+    "maxActiveWaitRoundsDay24": 2,
+    "activeWaitEndMinuteDay24": 1020,
+    "photographySolarDeadline": null,
+    "localAlternativeEnabled": false,
+    "day25ReviewMinute": 450,
+    "day25BriefingAfterRecoveredTransitMinute": 500,
+    "scenarios": {
+      "A_NORMAL": [
+        {
+          "day": 24,
+          "minute": 980,
+          "mainAvailable": true,
+          "evidenceId": "EV_SS_GULL_A_NORMAL_24_980",
+          "node": "H0_HOLDING",
+          "source": "ROUTINE_BRIDGE_CHECK",
+          "observations": {
+            "zh": "两处入口导标均清楚可辨，最近船位核对与海图一致；入口雾带没有覆盖本次计划使用的参考标志。",
+            "en": "Both entrance reference marks are visible; the latest position check agrees with the chart. The local mist does not obscure the marks used by this passage plan."
+          },
+          "unknowns": {
+            "zh": "弯后未直接观察的局部情况；通航前仍需核对当前船位和推进状态。",
+            "en": "Conditions beyond the bend have not been directly observed; current position and propulsion still require a check before entry."
+          },
+          "innerMarkVisible": true,
+          "approachPositionVerified": true,
+          "materialChange": false
+        },
+        {
+          "day": 24,
+          "minute": 1000,
+          "mainAvailable": true,
+          "evidenceId": "EV_SS_GULL_A_NORMAL_24_1000",
+          "node": "H0_HOLDING",
+          "source": "ROUTINE_BRIDGE_CHECK",
+          "observations": {
+            "zh": "两处入口导标均清楚可辨，最近船位核对与海图一致；入口雾带没有覆盖本次计划使用的参考标志。",
+            "en": "Both entrance reference marks are visible; the latest position check agrees with the chart. The local mist does not obscure the marks used by this passage plan."
+          },
+          "unknowns": {
+            "zh": "弯后未直接观察的局部情况；通航前仍需核对当前船位和推进状态。",
+            "en": "Conditions beyond the bend have not been directly observed; current position and propulsion still require a check before entry."
+          },
+          "innerMarkVisible": true,
+          "approachPositionVerified": true,
+          "materialChange": false
+        },
+        {
+          "day": 24,
+          "minute": 1020,
+          "mainAvailable": true,
+          "evidenceId": "EV_SS_GULL_A_NORMAL_24_1020",
+          "node": "H0_HOLDING",
+          "source": "ROUTINE_BRIDGE_CHECK",
+          "observations": {
+            "zh": "两处入口导标均清楚可辨，最近船位核对与海图一致；入口雾带没有覆盖本次计划使用的参考标志。",
+            "en": "Both entrance reference marks are visible; the latest position check agrees with the chart. The local mist does not obscure the marks used by this passage plan."
+          },
+          "unknowns": {
+            "zh": "弯后未直接观察的局部情况；通航前仍需核对当前船位和推进状态。",
+            "en": "Conditions beyond the bend have not been directly observed; current position and propulsion still require a check before entry."
+          },
+          "innerMarkVisible": true,
+          "approachPositionVerified": true,
+          "materialChange": false
+        },
+        {
+          "day": 25,
+          "minute": 450,
+          "mainAvailable": true,
+          "evidenceId": "EV_SS_GULL_A_NORMAL_25_450",
+          "node": "H0_HOLDING",
+          "source": "ROUTINE_BRIDGE_CHECK",
+          "observations": {
+            "zh": "两处入口导标均清楚可辨，最近船位核对与海图一致；入口雾带没有覆盖本次计划使用的参考标志。",
+            "en": "Both entrance reference marks are visible; the latest position check agrees with the chart. The local mist does not obscure the marks used by this passage plan."
+          },
+          "unknowns": {
+            "zh": "弯后未直接观察的局部情况；通航前仍需核对当前船位和推进状态。",
+            "en": "Conditions beyond the bend have not been directly observed; current position and propulsion still require a check before entry."
+          },
+          "innerMarkVisible": true,
+          "approachPositionVerified": true,
+          "materialChange": false
+        }
+      ],
+      "B_TEMPORARY": [
+        {
+          "day": 24,
+          "minute": 980,
+          "mainAvailable": false,
+          "evidenceId": "EV_SS_GULL_B_TEMPORARY_24_980",
+          "node": "H0_HOLDING",
+          "source": "ROUTINE_BRIDGE_CHECK",
+          "observations": {
+            "zh": "入口的内侧导标被局部雾带遮住；外侧导标可见，但现有位置记录不足以核实本船的计划接近线。",
+            "en": "Local mist obscures the inner entrance mark. The outer mark is visible, but the available position record does not confirm the approach line used in this ship’s plan."
+          },
+          "unknowns": {
+            "zh": "弯后未直接观察的局部情况；通航前仍需核对当前船位和推进状态。",
+            "en": "Conditions beyond the bend have not been directly observed; current position and propulsion still require a check before entry."
+          },
+          "innerMarkVisible": false,
+          "approachPositionVerified": false,
+          "materialChange": false
+        },
+        {
+          "day": 24,
+          "minute": 1000,
+          "mainAvailable": false,
+          "evidenceId": "EV_SS_GULL_B_TEMPORARY_24_1000",
+          "node": "H0_HOLDING",
+          "source": "ROUTINE_BRIDGE_CHECK",
+          "observations": {
+            "zh": "外侧导标仍可见，内侧导标仍被雾遮住；新一轮位置核对未补足原计划所需的参考。",
+            "en": "The outer mark remains visible and the inner mark is still obscured. The latest position check has not supplied the missing reference for the original plan."
+          },
+          "unknowns": {
+            "zh": "弯后未直接观察的局部情况；通航前仍需核对当前船位和推进状态。",
+            "en": "Conditions beyond the bend have not been directly observed; current position and propulsion still require a check before entry."
+          },
+          "innerMarkVisible": false,
+          "approachPositionVerified": false,
+          "materialChange": false
+        },
+        {
+          "day": 24,
+          "minute": 1020,
+          "mainAvailable": true,
+          "evidenceId": "EV_SS_GULL_B_TEMPORARY_24_1020",
+          "node": "H0_HOLDING",
+          "source": "ROUTINE_BRIDGE_CHECK",
+          "observations": {
+            "zh": "雾带移出入口参考线，两处导标重新可见；新船位核对与计划接近线一致。",
+            "en": "The mist has moved off the entrance reference line. Both marks are visible again, and the fresh position check agrees with the planned approach."
+          },
+          "unknowns": {
+            "zh": "弯后未直接观察的局部情况；通航前仍需核对当前船位和推进状态。",
+            "en": "Conditions beyond the bend have not been directly observed; current position and propulsion still require a check before entry."
+          },
+          "innerMarkVisible": true,
+          "approachPositionVerified": true,
+          "materialChange": true
+        },
+        {
+          "day": 25,
+          "minute": 450,
+          "mainAvailable": true,
+          "evidenceId": "EV_SS_GULL_B_TEMPORARY_25_450",
+          "node": "H0_HOLDING",
+          "source": "ROUTINE_BRIDGE_CHECK",
+          "observations": {
+            "zh": "两处入口导标均清楚可辨，最近船位核对与海图一致；入口雾带没有覆盖本次计划使用的参考标志。",
+            "en": "Both entrance reference marks are visible; the latest position check agrees with the chart. The local mist does not obscure the marks used by this passage plan."
+          },
+          "unknowns": {
+            "zh": "弯后未直接观察的局部情况；通航前仍需核对当前船位和推进状态。",
+            "en": "Conditions beyond the bend have not been directly observed; current position and propulsion still require a check before entry."
+          },
+          "innerMarkVisible": true,
+          "approachPositionVerified": true,
+          "materialChange": false
+        }
+      ],
+      "C_RECOVER_NEXT_DAY": [
+        {
+          "day": 24,
+          "minute": 980,
+          "mainAvailable": false,
+          "evidenceId": "EV_SS_GULL_C_RECOVER_NEXT_DAY_24_980",
+          "node": "H0_HOLDING",
+          "source": "ROUTINE_BRIDGE_CHECK",
+          "observations": {
+            "zh": "入口的内侧导标被局部雾带遮住；外侧导标可见，但现有位置记录不足以核实本船的计划接近线。",
+            "en": "Local mist obscures the inner entrance mark. The outer mark is visible, but the available position record does not confirm the approach line used in this ship’s plan."
+          },
+          "unknowns": {
+            "zh": "弯后未直接观察的局部情况；通航前仍需核对当前船位和推进状态。",
+            "en": "Conditions beyond the bend have not been directly observed; current position and propulsion still require a check before entry."
+          },
+          "innerMarkVisible": false,
+          "approachPositionVerified": false,
+          "materialChange": false
+        },
+        {
+          "day": 24,
+          "minute": 1000,
+          "mainAvailable": false,
+          "evidenceId": "EV_SS_GULL_C_RECOVER_NEXT_DAY_24_1000",
+          "node": "H0_HOLDING",
+          "source": "ROUTINE_BRIDGE_CHECK",
+          "observations": {
+            "zh": "外侧导标仍可见，内侧导标仍被雾遮住；新一轮位置核对未补足原计划所需的参考。",
+            "en": "The outer mark remains visible and the inner mark is still obscured. The latest position check has not supplied the missing reference for the original plan."
+          },
+          "unknowns": {
+            "zh": "弯后未直接观察的局部情况；通航前仍需核对当前船位和推进状态。",
+            "en": "Conditions beyond the bend have not been directly observed; current position and propulsion still require a check before entry."
+          },
+          "innerMarkVisible": false,
+          "approachPositionVerified": false,
+          "materialChange": false
+        },
+        {
+          "day": 24,
+          "minute": 1020,
+          "mainAvailable": false,
+          "evidenceId": "EV_SS_GULL_C_RECOVER_NEXT_DAY_24_1020",
+          "node": "H0_HOLDING",
+          "source": "ROUTINE_BRIDGE_CHECK",
+          "observations": {
+            "zh": "外侧导标仍可见，内侧导标仍被雾遮住；新一轮位置核对未补足原计划所需的参考。",
+            "en": "The outer mark remains visible and the inner mark is still obscured. The latest position check has not supplied the missing reference for the original plan."
+          },
+          "unknowns": {
+            "zh": "弯后未直接观察的局部情况；通航前仍需核对当前船位和推进状态。",
+            "en": "Conditions beyond the bend have not been directly observed; current position and propulsion still require a check before entry."
+          },
+          "innerMarkVisible": false,
+          "approachPositionVerified": false,
+          "materialChange": false
+        },
+        {
+          "day": 25,
+          "minute": 450,
+          "mainAvailable": true,
+          "evidenceId": "EV_SS_GULL_C_RECOVER_NEXT_DAY_25_450",
+          "node": "H0_HOLDING",
+          "source": "ROUTINE_BRIDGE_CHECK",
+          "observations": {
+            "zh": "雾带移出入口参考线，两处导标重新可见；新船位核对与计划接近线一致。",
+            "en": "The mist has moved off the entrance reference line. Both marks are visible again, and the fresh position check agrees with the planned approach."
+          },
+          "unknowns": {
+            "zh": "弯后未直接观察的局部情况；通航前仍需核对当前船位和推进状态。",
+            "en": "Conditions beyond the bend have not been directly observed; current position and propulsion still require a check before entry."
+          },
+          "innerMarkVisible": true,
+          "approachPositionVerified": true,
+          "materialChange": true
+        }
+      ],
+      "C_PERSIST_NEXT_DAY": [
+        {
+          "day": 24,
+          "minute": 980,
+          "mainAvailable": false,
+          "evidenceId": "EV_SS_GULL_C_PERSIST_NEXT_DAY_24_980",
+          "node": "H0_HOLDING",
+          "source": "ROUTINE_BRIDGE_CHECK",
+          "observations": {
+            "zh": "入口的内侧导标被局部雾带遮住；外侧导标可见，但现有位置记录不足以核实本船的计划接近线。",
+            "en": "Local mist obscures the inner entrance mark. The outer mark is visible, but the available position record does not confirm the approach line used in this ship’s plan."
+          },
+          "unknowns": {
+            "zh": "弯后未直接观察的局部情况；通航前仍需核对当前船位和推进状态。",
+            "en": "Conditions beyond the bend have not been directly observed; current position and propulsion still require a check before entry."
+          },
+          "innerMarkVisible": false,
+          "approachPositionVerified": false,
+          "materialChange": false
+        },
+        {
+          "day": 24,
+          "minute": 1000,
+          "mainAvailable": false,
+          "evidenceId": "EV_SS_GULL_C_PERSIST_NEXT_DAY_24_1000",
+          "node": "H0_HOLDING",
+          "source": "ROUTINE_BRIDGE_CHECK",
+          "observations": {
+            "zh": "外侧导标仍可见，内侧导标仍被雾遮住；新一轮位置核对未补足原计划所需的参考。",
+            "en": "The outer mark remains visible and the inner mark is still obscured. The latest position check has not supplied the missing reference for the original plan."
+          },
+          "unknowns": {
+            "zh": "弯后未直接观察的局部情况；通航前仍需核对当前船位和推进状态。",
+            "en": "Conditions beyond the bend have not been directly observed; current position and propulsion still require a check before entry."
+          },
+          "innerMarkVisible": false,
+          "approachPositionVerified": false,
+          "materialChange": false
+        },
+        {
+          "day": 24,
+          "minute": 1020,
+          "mainAvailable": false,
+          "evidenceId": "EV_SS_GULL_C_PERSIST_NEXT_DAY_24_1020",
+          "node": "H0_HOLDING",
+          "source": "ROUTINE_BRIDGE_CHECK",
+          "observations": {
+            "zh": "外侧导标仍可见，内侧导标仍被雾遮住；新一轮位置核对未补足原计划所需的参考。",
+            "en": "The outer mark remains visible and the inner mark is still obscured. The latest position check has not supplied the missing reference for the original plan."
+          },
+          "unknowns": {
+            "zh": "弯后未直接观察的局部情况；通航前仍需核对当前船位和推进状态。",
+            "en": "Conditions beyond the bend have not been directly observed; current position and propulsion still require a check before entry."
+          },
+          "innerMarkVisible": false,
+          "approachPositionVerified": false,
+          "materialChange": false
+        },
+        {
+          "day": 25,
+          "minute": 450,
+          "mainAvailable": false,
+          "evidenceId": "EV_SS_GULL_C_PERSIST_NEXT_DAY_25_450",
+          "node": "H0_HOLDING",
+          "source": "ROUTINE_BRIDGE_CHECK",
+          "observations": {
+            "zh": "外侧导标仍可见，内侧导标仍被雾遮住；新一轮位置核对未补足原计划所需的参考。",
+            "en": "The outer mark remains visible and the inner mark is still obscured. The latest position check has not supplied the missing reference for the original plan."
+          },
+          "unknowns": {
+            "zh": "弯后未直接观察的局部情况；通航前仍需核对当前船位和推进状态。",
+            "en": "Conditions beyond the bend have not been directly observed; current position and propulsion still require a check before entry."
+          },
+          "innerMarkVisible": false,
+          "approachPositionVerified": false,
+          "materialChange": false
+        }
+      ]
+    },
+    "scenarioSelection": "A_NORMAL for ordinary new campaigns; other fixtures only explicit scenario selection before Day24 (QA/advanced optional); persisted once. No RNG.",
+    "viewAvailable": {
+      "A_NORMAL": true,
+      "B_TEMPORARY": true,
+      "C_RECOVER_NEXT_DAY": true,
+      "C_PERSIST_NEXT_DAY": false
+    },
+    "day25OnwardPolicy": "After D25 transit at 08:10, proceed toward W0 while briefing at 08:20 and board at 09:00; W0 at 08:55; no retroactive D24 photo. Routine operation, not critical segment.",
+    "day25HoldPolicy": "At review can choose HOLD_DAY25, no repeated interactive waits; persist H0, next review D26 07:30. No assumed travel.",
+    "factsSource": "Scripted routine bridge position/visibility check at H0, not optional 24-D1; author facts apply only to fictional Cormorant passage.",
+    "entryRecheck": {
+      "stableThroughoutConfiguredTransit": true,
+      "requires": [
+        "currentPositionVerified",
+        "propulsionReady",
+        "criticalCrewAvailable",
+        "holdingPlanValid",
+        "mainAvailable"
+      ],
+      "failureAtH0": "remain at H0; no transit; keep work state; use HOLD if wait cutoff reached",
+      "unexpectedMidLeg": "unsupported by authored scenarios; reject invalid fixture in development, do not teleport or invent safe continuation"
+    },
+    "visibilityFixtures": {
+      "shoreCabinDay24": true,
+      "capeViewAfterActualW0Day24": true,
+      "capeViewAfterActualW0Day25": true,
+      "channelMistDay25": true,
+      "capeBeamAsternDay24": false,
+      "note": "Authored scene facts; photo eligibility additionally requires actual location, safe exploration, camera and film. No solar-time cutoff."
+    }
+  },
+  "water": {
+    "fictionalTeachingInputs": true,
+    "measuredAvailableL": 800,
+    "measurementDay": 25,
+    "measurementMinute": 960,
+    "ongoingUseLPerDay": 216,
+    "remainingHours": 60,
+    "minimumArrivalReserveL": 120,
+    "oneOffCleaning": {
+      "id": "PATCH13_CLEAN_BATCH_01",
+      "estimatedUseL": 60,
+      "workStatus": "PENDING",
+      "planStatus": "UNDECIDED",
+      "withinForecastHorizon": true,
+      "deferrableInFixture": true,
+      "includedInOngoingUse": false,
+      "actualUseDebited": false,
+      "actualUseL": 60,
+      "estimatedWorkMinutes": 45,
+      "requiredFor": "DAY28_RECEIVING_SPARE_BOX_PREP",
+      "deferralConsequence": "PENDING_CLEANING; cannot use as clean spare until actual work; carry 45-minute preparation + 60 L once if needed, no automatic B loss."
+    },
+    "reviewProposals": {
+      "passageIncreaseHours": 6,
+      "sameTimeInventoryShortfallL": 50,
+      "belowMinimumReserve": true,
+      "materialAssumptionChange": true
+    },
+    "baselineForecast": {
+      "anchorDay": 24,
+      "anchorMinute": 1020,
+      "baselineExitDay": 24,
+      "baselineExitMinute": 1020,
+      "remainingTravelAtExitMinutes": 4980,
+      "note": "D24 17:00 X0 to D28 04:00 = 4980 minutes; includes 45-minute onward segment.",
+      "baselineArrivalDay": 28,
+      "baselineArrivalMinute": 240,
+      "measurementReferenceDay": 25,
+      "measurementReferenceMinute": 960,
+      "measurementReferenceL": 800,
+      "forecastSource": "AUTHORED_ROUTE_LEG_PLAN",
+      "forecastIfStillHolding": null
+    },
+    "measurementPolicy": "D25 16:00 authored verified reading is 800 L; at another actual measurement time use authored elapsed-use reading with explicit verified provenance; if no measurement occurs, estimate cannot alone confirm. Existing actual reading supersedes fixture; no repeated historical debit.",
+    "reviewPolicy": "Compare new forecast remaining hours with prior confirmed arrival timestamp projected at current time, or equivalent absolute arrival increase >= 6h; compare same-time predicted and actual stock shortfall >=50 L; reserve <120 L; material batch/route/source change. Preserve signed history, reopen reviewRequired, not old due dates."
+  },
+  "regressionEntry": {
+    "hold2FindingKnown": true,
+    "hold2Repaired": false,
+    "seaStage1Complete": true,
+    "seaStage2Complete": true,
+    "findingSourceCrew": "Sam"
+  },
+  "sharedStorySources": {
+    "marekOldTape": "LOCAL_TOPIC_AVAILABLE_ORIGINAL_FULL_DIALOGUE_MISSING",
+    "marek1991Prague": "ORIGINAL_REQUIRED",
+    "marekRedThermos": "LOCAL_OUTER_SOURCE_OBJECT_AVAILABLE",
+    "claireSketchbook": "LOCAL_TOPIC_AVAILABLE_ORIGINAL_FULL_DIALOGUE_MISSING",
+    "claireHalifaxPostcard": "ORIGINAL_REQUIRED",
+    "marekA2B2": "ORIGINAL_REQUIRED_DO_NOT_MAP_GULL_A2_B2"
+  },
+  "decisionAuthority": "Assistant-selected fictional gameplay defaults under user request to complete prework; owner may override. Not team sign-off.",
+  "localRadio": {
+    "enabled": true,
+    "source": "Fictional North Shore work-site shore service, preconfigured coverage H0/E0/X0/W0 and subsequent inner reach only; normal watch logs actual receipt, not optional task.",
+    "records": [
+      {
+        "id": "E25-LOCAL-01",
+        "day": 25,
+        "minute": 430,
+        "endMinute": 900,
+        "zh": "北岸作业点：今天补给作业预计15:00结束，变更另报。",
+        "en": "North Shore work site: supply work is expected to finish at 15:00 today; changes will be reported."
+      },
+      {
+        "id": "E25-LOCAL-02",
+        "day": 25,
+        "minute": 640,
+        "endMinute": 1020,
+        "supersedes": "E25-LOCAL-01",
+        "zh": "旧棚屋那边延至17:00，地点没变。",
+        "en": "Work at the Old Shed is extended to 17:00. Same location."
+      },
+      {
+        "id": "E25-ALIAS",
+        "day": 24,
+        "minute": 0,
+        "source": "Onboard local gazetteer",
+        "zh": "旧棚屋＝北岸作业点",
+        "en": "Old Shed = North Shore work site"
+      }
+    ]
+  },
+  "features": {
+    "GULL-01": "ENABLED",
+    "WATER-01": "ENABLED",
+    "COAST-01": "DISABLED_BY_DESIGN",
+    "DEC-05": "DISABLED_BY_DESIGN",
+    "localRadio": "ENABLED",
+    "newArtRequiredForDevelopment": false
+  },
+  "taskScheduling": {
+    "dispatchMinute": 540,
+    "d24LastWorkMinute": 975,
+    "d25LastWorkMinute": 1050,
+    "d24SettlementDefaultMinute": 945,
+    "d25WaterMeasurementMinute": 960,
+    "d25RadioSettlementMinute": 990,
+    "d25EodMinute": 1170,
+    "d24EodMinute": 1170,
+    "normalD25ReviewMinute": 450,
+    "d24CriticalSegment": [
+      "H0_DEPARTURE",
+      "X0_ARRIVAL"
+    ],
+    "workRule": "Preserve existing engine stage durations; if no current implementation use explicit stage fixture from task_windows.json; do not reroll or grant extra work. Day24 standard stages finish by 16:15 before H0. D25 recovered crossing finishes 08:10 before dispatch."
+  },
+  "handoffConsequences": {
+    "dualOverdue": {
+      "event": "SS_D26_LOST_PREP_WINDOW",
+      "trigger": "Both technical cores open at D25 lock, unchosen core still open at D25 EOD",
+      "effect": "Day26 reserved 60-minute advance receiving-preparation window is forfeited to mandatory revalidation of deferred technical work. Persist lostWindowMinutes=60 and receivingPrepOutstanding=true. Do not add 60 minutes to ETA unless actual later work delays departure; no B loss or damage. One-time key."
+    },
+    "deck": {
+      "effect": "If unresolved at D26 prep, remaining stow scope must be completed before optimized access available; no extra fabricated accident."
+    },
+    "cleaning": {
+      "effect": "If batch deferred, unclean spare boxes not available for receiving preparation until 45-minute work + actual 60 L debit; persist pending obligation to D26–28. No automatic extra primary dispatch."
+    }
+  },
+  "scope": "Inner D24–25 and D26 handoff only; Outer V3.3 original catalog unchanged; optional existing outer gates retain existing decisions."
+}
